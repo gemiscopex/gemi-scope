@@ -1,5 +1,838 @@
 [
 {
+"id": "6a4c2f47f69f",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Humareda y paro total: Pemex suspende actividades en la refinería Salina Cruz tras el sismo de 6.8 en Chiapas",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3FJVThoS2pEd0wyWU8tajBQVENWdjBHOXVWWENLbGVRYzNGTjZfSFNCdFR6ajBCdVJHSWtMTGZMZk1DeVo2alFCMFJGTmhITXQtR0xmMXhvRDRINk1hdjUyU3FmWm1mRVZXdWpfZ1Y5ei1ZbjRUajliSVJIcERKbEwtdng0OFR1X3V1V3ZxUzRkUjRnX0lFYWRUdHRDREhWam9R?oc=5",
+"fuente": "Cadena Politica",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Chiapas",
+"fecha": "2026-11-30"
+},
+{
+"id": "94402575dacc",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pemex realiza paro preventivo tras sismo",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalVvUUszRnBVeVdsdHVfcF9PX25IM0lVaWJHUkN3SVRKRUxVOW5Gc0Z3U3J4U01HMlliNngtNndDemZQbmtXejRWQjc0ZE9TNElXcFZvWFZPVDcyang3dzFXVXE1Y0NOZmlIc21fRHVOWlhNVXpneGdMWjhsMWVyR21DMDVDQ2t6TXhqeWZsMUs5R1k?oc=5",
+"fuente": "El Sol de México",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "74d03607bc27",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Cox, el socio integral de las empresas en energía y agua",
+"url": "https://energiahoy.com/electricidad/cox-el-socio-integral-de-las-empresas-en-energia-y-agua/",
+"fuente": "Energia Hoy",
+"resumen": "La compañía global impulsa la transición sostenible de sus clientes con un amplio portafolio. Contar con un suministro energético e hídrico confiable, seguro y… El cargo Cox, el socio integral de las empresas en energía y agua apareció primero en Energía Hoy .",
+"categoria": "agua",
+"categoria_nombre": "Agua",
+"categorias": [
+"agua"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "520567afc85b",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pemex activa paro total en la Refinería de Salina Cruz tras sismo de 6.8 en Chiapas",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUpLZGo1aGNCdjlrbjRlMWVlazJjRHJVVGtNdF9LMnp2X3N4UlpvYnJJNS1BQW9TRlI5VTJTc0Z1N1B4bGl0YnZ3NTlFSlVfM09pOFRCZ0VMeHozZ3JaY0N0VTFWamo1ZFhpV0xXZzhvelhMZXl3cnVmaXZSaWp2aTFMR2YyUXhMSm5ZejBSekU?oc=5",
+"fuente": "MAGMA Noticias",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Chiapas",
+"fecha": "2026-11-30"
+},
+{
+"id": "19d17159454d",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "México contiene el alza de combustibles: registra inflación de apenas 1.6%, frente al 17.4% promedio de la OCDE",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWUprNUFGNWNIam9uY3ZoTkZVWDlqaExSU3VqN3lnSGF4NldjR2ljWDBNalExM19FeHZRYjRtLU5CMy14YW5oNVNzQzB3aDAzcWpId2pQc1RsUXZkRE5pSzJpVjB5Sl9nbzRqRTBDZThyN243TjZENi1fTHNjMEZ4alE1Tm12d1pJbUNvM0hrMzdqdnRYYnh6V1FBVXNOTGJEdVROTWNQbzk3YVprcnRUa2NLWWJxd2xtUEVmUlFmNm11eWYxSnVhbTJmbmdqMnVp?oc=5",
+"fuente": "LJA.MX",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "f922db842ac9",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Sheinbaum compara precios de combustibles en México y la OCDE",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWZoaE80ZFpseEt3Y0c2RG5ZemRNclVUR21aT2pSVG15dkJBbXIzNFdBZDBoeThrN3FoNmRHaDVySjZLTktxMVN4T1k0bkV0VXZYcktsN00xQUVwNWE5MElNQTBYZHFmeS15ZUtJSnQwWlFZZ05VdWZGSE5TcXlyNEhZYzkwZEJxcC1HNmxSXy1FdERGT2RRTzQ4ZVhHYkRV0gGgAUFVX3lxTE5kdWNyZlFXS29kdGM3OENBMzVHcTdtTlRrd0w5dExnQ2xZbWt2V3JHMWgzTHFFWE0zWXF3eWZFcno2Zmd6NmNkTS12aGZjX1F0ZEtGMlBtQjZsQXozSkVoRExOSUduS01ub3hkMTkzMW1yLVNPNHhUUnFLMmE2dEdjOE1XdWxFaU42SkE0cV9IOWRic2w3WWJqTWhyOWg1LXE?oc=5",
+"fuente": "MILENIO",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "a5f7e6c071da",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pemex detiene plantas de Salina Cruz tras sismo de 6.8",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHZ1RzJ4Ml9oTVNGUnhKNTBlTjlZVk9NMV9telp3RFFSTm5xZEZYNTJiYV9NenhjVy1FclZKOXAtUEtaeUczVlVKRk9LMjVXOVJmYjdWenBZZ3lYaURCRUFLYlVMVjBXTlhTYUdpNEF4Mk1IeW1Ra2x2YlR3VXptLVpDMDBVVWllaVNkaEJzcEk1aDFIU04yRUVNS2RsUQ?oc=5",
+"fuente": "Aristegui Noticias",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "707e601bd77f",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "México registra menor alza en combustibles entre países de la OCDE",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWWxJci1RcTJ0WEdBN0pmR3U4R1VqSXFmOXh0b0t3cE1EWWFxRVpsZHRQdDQ3allJem9SVlIySlZxOEM5aWRqSVp2cGRiaXFWQTdodHRlalBvSTdGSUk0WDJyMC0yYTZuNl9RbHQ3YmZ4RHRNTUF3aDZ3bVY0QzlVQXdxNEJkMWtlSVpiRG1ZMXJ6TWxJYTlhUVAzUWpTRmU1YnY4?oc=5",
+"fuente": "Quintana Roo Hoy",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "3309547dd8b6",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "PEMEX detiene operaciones en Refinería Salina Cruz tras sismo de 6.8 en Chiapas",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdXhtMW15SEEtTjNrWGZpNEVHcjFlM3hfNG94TnR5VTlPaTVEQXlHLWlwZG9CLTZXZXQ5VXVYREYtTzRfLVUtYlctamF6UENEdjliZDh6elQ5M05WaWtuSVNVVHlWbXdHb05xU3RhQVNkNEU5TVpEWTlRQkNKUnpSR1JWWFBtaTRjQUxkV01hRHZZN29WcERGSFdpTEJXWDVLSmNhRHRyczV0UlF6VUpB?oc=5",
+"fuente": "gamavisión",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Chiapas",
+"fecha": "2026-11-30"
+},
+{
+"id": "fec5e205c756",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pemex suspende operaciones en la refinería de Salina Cruz tras sismo de magnitud 6.8",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNekNoS19BVU1HU2R3M3c0TnFMQkN6SHN6OUNuZHNhR0p4RjNPejJyX1h4ZlBIakxXVVVLWVZzRjhqbW9vYnRURU1uYWRzR3g0SmRfVEFMTG1RTmFJUjYyYWFCWmZQQ19OMDN2emp1SGhRTHR2eUdBbWlBXzhLTHA1dWY0U2xESFlmX3VUbzhIZnNJN0U1bU1KX3lGeVFZRlUteXlzT2dMd09HYndiYUtrajVfMk5mZFFySXI4RVFDMFZjbHdKVEE?oc=5",
+"fuente": "Sociedad 3.0",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "1688bef6a868",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "IMP y el IMPI firmaron un convenio de colaboración en propiedad industrial",
+"url": "https://energy21.com.mx/imp-y-el-mpi-firmaron-un-convenio/",
+"fuente": "Energy21",
+"resumen": "A través de un comunicado se dio a conocer que el IMP y el IMPI firmaron un convenio específico de colaboración para capacitar al personal del IMP en propiedad industrial que incluye cinco pláticas gratuitas orientadas a fortalecer las capacidades del personal para identificar y proteger los resultados de la investigación y el desarrollo tecnológico. […] El cargo IMP y el IMPI firmaron un convenio de colaboración en propiedad industrial apareció primero en Energy21 .",
+"categoria": "biodiversidad",
+"categoria_nombre": "Biodiversidad",
+"categorias": [
+"biodiversidad"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "2eb07ff46bac",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "IA en moldeo por inyección: BIC alcanza un 95% de eficiencia global con asistencia de ENGEL",
+"url": "https://ambienteplastico.com/ia-moldeo-por-inyeccion-bic-engel/",
+"fuente": "Ambiente Plastico",
+"resumen": "Una variación de temperatura dio a los ingenieros de BIC la pista que necesitaban para localizar una falla en el canal caliente de un molde. La señal llegó a través de iQ process observer, una herramienta de inteligencia artificial diseñada por ENGEL que analiza los datos de las inyectoras y recomienda qué revisar cuando el […] La entrada IA en moldeo por inyección: BIC alcanza un 95% de eficiencia global con asistencia de ENGEL se publicó primero en Ambiente Plástico .",
+"categoria": "residuos",
+"categoria_nombre": "Residuos",
+"categorias": [
+"residuos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "5d5a6586e2d0",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Un pez de aguas profundas hallado en el estómago de otro hace 42 años resulta ser una especie nueva",
+"url": "https://es.mongabay.com/short-article/2026/11/pez-aguas-profundas-hallado-estomago-de-otro-especie-nueva/",
+"fuente": "Mongabay Latam",
+"resumen": "Una nueva especie de pez de aguas profundas, desconocida para la ciencia, ha sido descrita a partir de un único ejemplar hallado en el estómago de un pez depredador que se lo comió en 1984. El espécimen pasó 42 años en la colección de un museo de Tokio, hasta que lo examinaron el personal y […]",
+"categoria": "biodiversidad",
+"categoria_nombre": "Biodiversidad",
+"categorias": [
+"biodiversidad"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "f761234ce62e",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Detiene Pemex operaciones de la Refinería de Salina Cruz tras sismo",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0o4d3JtV3RQeHhYX2dHZ0Y5WmxNclVidUZrMndESWM0cmJTVnRvSDl6ZWpfdV9hOHl1ZkJQZkRwQnYwVFYtWmxWRVdsWFAyUXNWa051cHRYRXl6UDRYVTVnNlJrXzljVWxWaVFxYnAtMDNaVnJ4Q0hLT3ZlWTRjUkNzb1B2eTlmaDRGdFc5a2k4Wl91eTczXzNiYw?oc=5",
+"fuente": "Tabasco HOY",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "2f95ad7b6ecd",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Aumenta precio del gas LP en Piedras Negras previo a temporada de mayor consumo",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdXVmaXpLZHRYYnVTWnhpWDlvc3ZINDJubGZsWXYyR3dEczB3b3dLS0ZyQzgyOUgtQmRnYkhrQXFLREhjRm04SGRNU1hKdlMzOFNKZWI4RjlEdXZONVIzUnRPNkVBY2prcFlNdXVoYXBqbndTUmtsbVZuMl9qWXBuNXVCVGhTU1YwcjZtTEw2ODk4YmxuRzRndlA1ZjNfakQwM1N0TFJmMm9ZRVdnMU0tQUZwODlydVd0LU1WMdIBsAFBVV95cUxPU3FNc3kxd3I4aUpDYk9jUnh1UGJpYTkxNWtsUHRDX2FneE5peXR4S05YS2J4b0Z4dFdTRVAzQVE0ODBVbXNGQWstSW5lZHZrOXVBWW1FV1hJUXlTSEFuRHoxbXJQZ0NreHhtSXVPQU55QW15cXFCdHNQaGk4MVFPb1pXaDBZNzM5RjRaSk92SF9VTDM4ZjQxWE1CSnpyblNzeGx2ZUQzb3ktdzU0MGRwMA?oc=5",
+"fuente": "eltiempomx.com",
+"autoridad": "SENER/CNE",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "00dae3a0d70a",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Reporta Pemex saldo blanco tras sismo en refinería de Salina Cruz",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQkpIcHJ2WHdYRzNablVNNzZfeVlHZjBJZEJUOVBueFI4YnRESmVYb1FwbzRfY2pVZ0hnYzdxR0kycEt2MUdZMlBvVG1LZWJUMVk2MlZn?oc=5",
+"fuente": "La Prensa.mx",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "ebdbebfc8eac",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "SISMO DESATA CAOS EN REFINERÍA DE PEMEX EN SALINA CRUZ, OAXACA: PLANTAS SE DISPARAN, HUMO CUBRE LA ZONA Y EVACÚAN ESCUELAS Y HOSPITALES",
+"url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZHVMcHBTYWRlb0hKc29BY3dUd0JHdk1DNTUzeE1OM0FELW9xdkFHekliR0RGNHEtS3NXR1NBOXI4OHBKeUdKZ0d6RjRaNjVNaU1mY29vMGtkWDVGRlByT0xrclpDVGN5aVJyNm5vRVcydDRlNFpVeDNTT0xTS3ZXOTFYdE10WnNmLVJGeTdnN3BmWjZocmFMT3NPelZWOWhLYzE0ZmNWQ1Rfb0R4bTh1S1pKR2lqY1ZDQUI2eVRLN1JXSlpfSTdXUWxOWVk3MjNIWTcxXzRqbngzanZlbmdIbnMyUFVYZnJORVhXNndSX3pkUkU0SDYyRTNyQ19aOUFz?oc=5",
+"fuente": "Tribuna Campeche",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Oaxaca",
+"fecha": "2026-11-30"
+},
+{
+"id": "22f588cdac73",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Paro total y columna de humo en refinería de Salina Cruz tras sismo de 6.8",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObzRpenRHVUo5OVR6R2tCZDRhbktzM05tSGJ5cUZIWWxCVUV2c3luZ1dMRURHbzhDQkNwOEVBdS04akpweXFibld0U2x5UGVheHFJYk1xQXVTVkxiOTI0Z2FJOUhkUFlZX1FjcWJEczV1bDY5V1BObkRUbGpxWjd3a05UMnpXT3BLa19rRENvanZzQkcxNHVtQ3NsUjA2SjUyX0hHOHRNSQ?oc=5",
+"fuente": "Amexi",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "3ec691017f22",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Precio de la gasolina en México crece 10 veces menos que el promedio de la OCDE durante 2026: Sheinbaum",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZS1qTjRSWHhXY0ViZXowWXVWbFU5TWVKcGJtX0xmb3I0d05fZF82M0FTSzZzZ1JUVjU5dmFMQ3d5THRtTzVMREQ3dWdVZ01JR0xLVlo1Ri1WNWRvVWtNdUFXQnNaOXN2NVIyclFDR19laVZxaTR4VXMxaVBFelBtNEctNmVZMnhUdDNLQVB3?oc=5",
+"fuente": "Periodismo Hoy",
+"autoridad": "SENER/CNE",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "ba7efa3e51f4",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Cierra danesa CIP financiamiento de 990 mdd para proyecto solar en Campeche",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGljZVZtdFZyYi1CU0M2RzlGLWlFSW55R29FVXBkcUxxY3psVjJ1SlFFLTBmc3M3ejZkeDZlUkZEWnp4aGJoRWstWFpSeWJUNGlmZER0OGNXRDVrZndsRzh5aklMVlVIU0MxRElFc3JPbnVPREh3MkV3ZFEwemF5ZTR1a2pkVVp2cFHSAYoBQVVfeXFMT1BpY2VWbXRWcmItQlNDNkc5Ri1pRUlueUdvRVVwZHFMcWN6bFYydUpRRS0wZnNzN3o2ZHg2ZVJGRFp6eGhiaEVrLVhaUnliVDRpZmREdDhjV0Q1a2Z3bEc4eWpJTFZVSFNDMURJRXNyT251T0RIdzJFd2RRMHpheWU0dWtqZFVadnBR?oc=5",
+"fuente": "MILENIO",
+"autoridad": "SENER/CNE",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"estado": "Campeche",
+"fecha": "2026-11-30"
+},
+{
+"id": "3882e861fd6b",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "México, entre los países de la OCDE con menos aumento en precios de combustibles",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnJRRmxZdGc0UXZBQUV1eVdOMkJ4V0pOcFpHbGp4clFjTVlwVDhKbml1QXpNZlNQdEtnXy10d0NCM3l6MW5PWXV4M05qZ0F0NmNUWXY4cl9xVzRXUFFMbmp6V1RUcHJWaW92OTNFb3JFS2NMR1hLY054MmxsUnVIWGFFUzV1V29EYlp2YkczaTN2dmRyQzR4M0ZHVzFUdVdPTHN3MzNXLUdBUzJzQVJoeHJOelpvMHp4b2QzejFiTQ?oc=5",
+"fuente": "Contralínea",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "d7f7233ab8b8",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "La Alegría Solar logra financiamiento importante de US$990 mill",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FMngxVi1JX0xuVks0dEYyTHdQQ21aQ2JKRG1LMFlxNmd0U3BJemJFMVFJOHcxcGZ0ZE1OU2FqelA0bHBnYnJFXzVYZU1JbF9LM21qb3RnUUZQYjVrRUZmLTEzUTVCWTBUdFM1Mk0zWQ?oc=5",
+"fuente": "Inspenet",
+"autoridad": "SENER/CNE",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "ce10bf872bce",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Autoabastecimiento eléctrico: empresas definen su estrategia energética en 2027",
+"url": "https://energiahoy.com/electricidad/autoabastecimiento-electrico-empresas-definen-su-estrategia-energetica-en-2027/",
+"fuente": "Energia Hoy",
+"resumen": "El sector industrial mexicano se encuentra ante un periodo decisivo para redefinir sus estrategias de suministro eléctrico. Las empresas que actualmente operan bajo permisos… El cargo Autoabastecimiento eléctrico: empresas definen su estrategia energética en 2027 apareció primero en Energía Hoy .",
+"categoria": "biodiversidad",
+"categoria_nombre": "Biodiversidad",
+"categorias": [
+"biodiversidad"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "f5fd22713369",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Sheinbaum: México registra uno de los menores aumentos en combustibles entre países de la OCDE",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMEstSDdzaGotNVE4U0QzdWszeTdURlF5RXZuSUFtNTJkejF2emxIUHZTa2VUV282cXZrSHRaallwck9YbnJJNjBCZTJmYzZvaWVkcjdONXdrbkE4cmpXMTNpTW1uYS0wX2JKRDFOeUx5SzNrUFZyVXBTOTl4aXkyaUhTc2I3NU8wQTFaUGhmZHd6Nk1hNkZPc0dkX3lieFA3WWpvSGJTLU1EVlRMUXpWRl9HYU5Melp2LThlc29jNkF1YlM5eVJGVjJjVl83aGJ5RnZIbnpQSmlDbVdncy1sZ1B0X3F4Z9IB-gFBVV95cUxQSTNUTGVzNkMxcWtTeHNlNHBxM1NoSE40OTNLaWw1aXJBR21FS3JyWTlaam1Samc5Mkh5N1lleHRIMDhkZ3ZCQ0tqYWdnaU1lSzFZMFUtaUlzTzdqR0FDNzAzZGdILXo0Q09iQkhKSEs1Zml4OGZkZm5VcE8wbTU5elZXOU9YOTR2NTd5NnBfRjFEVjVZaEZyQkMtTDU0TFVJV0E2bVo1RkpBLVN2blZ5Zm03a0xCd1BsWGNQUkE5cldvQXZIS21WOHRoYXdzbmRhT2ZLbG44dEx5X2hIWmFiVkxVSllyc0hUSjA3YTFja3BubDZFc3JaLUlB?oc=5",
+"fuente": "El Universal",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "5567dd5362b2",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Descarta Pemex daños en refinería de Salina Cruz por sismo",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXRIcURIMFZJNm5oOG1QakNCcU1weDJ5Wng5alk3VmdTUUdWRVlXd2pPSDVMY01IYTNWdmNDUjh6X1FHWFBQZlNWN1lyQWV5Wk51a1FuMXp0UjF6b1hxamltbDZabG0xUWU0RktXbmwwYlJyRGp2eW53clBITFFiSXVKYU5zbTdnblBUTVdyWmVzdW42NFE?oc=5",
+"fuente": "Quadratín México",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "1e1e145234b1",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Proyectos de Pemex en Veracruz impulsan la soberanía energética",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQzJWQWlieGZqS2s0WXNCOE1taVdUZU4xTnFSNElFU3lpTDRIN25IRnExeGVqakpuT0NoOHNDVUdnMzdSUHdkb3lIa3h5RmE5NFZSTlljY3cyS3M3N09DS2VuU0Y2cVBUNlh6RWR1ajRTajE4dEMteUltUkhieHBoZHp3emV2V0xOV280d0YtRm9uQW4xanc?oc=5",
+"fuente": "MÁSNOTICIAS",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Veracruz",
+"fecha": "2026-11-30"
+},
+{
+"id": "f68eada85983",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pemex activa paro preventivo en refinería de Salina Cruz tras sismo de 6.8",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQcHYwYmpXSE9tbk95X0lsYWd4VERmYkZ5RjNjQW1wWS1ubHRvWUVoQlQ5TEI0VzdWRFpqN0xHZEczS09QTFRfMWVLZENoNC02cG4wOU1oOV9HYmVFNXc?oc=5",
+"fuente": "www.elexpres.com",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "c57e4bbf4f5a",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Principal Asset Management cuenta con equipos especializados en el análisis, estructuración y administración de inversiones en mercados privados, particularmente en estrategias de crédito y activos reales",
+"url": "https://www.elfinanciero.com.mx/mundo-empresa/2026/11/30/principal-asset-management-cuenta-con-equipos-especializados-en-el-analisis-estructuracion-y-administracion-de-inversiones-en-mercados-privados-particularmente-en-estrategias-de-credito-y-activos-reales/",
+"fuente": "El Financiero",
+"resumen": "América Latina enfrenta un desafío estructural que también comienza a perfilarse como una oportunidad para los inversionistas institucionales: la necesidad de modernizar y ampliar su infraestructura. El crecimiento de las cadenas de suministro, el nearshoring, la transición energética y la digitalización están elevando la demanda de proyectos, mientras que las restricciones fiscales de los gobiernos y la capacidad limitada de financiamiento bancario amplían la brecha de recursos disponibles. De ",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "5c61140433eb",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Proyectos solares y de almacenamiento industrial: socios",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDNZYzMzWTdrMWwtR19xaHd4bVd5QkwxeEdPaHNDZmlyV3dQRmtRbzN6d2hMWGRlRm1ZOXRSQngzQnZwWEFuLV9hU1ZaalpvdlRERngyWWZWTEJ5UXc3M0pqellHbzdRU1ZyS1k1UTBTMkF6OXBjbjBzcU1MajZ6VUFTdEFPZjZTSG9uZ2ZWamtuZ3U0OEFhSzI5Q29Kc1U?oc=5",
+"fuente": "Mexico Business News",
+"autoridad": "SENER/CNE",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "7cd1e1b32452",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "CIP obtiene US$990M para proyecto solar en México",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVmpQUXFFQTRXVW5XQ2E1Nk1hOXJSRWxkQVRjdmR6LTdGVjQwR19zYkdjMFJVLW5BSENDck02V2dpbUNpR3hPSTJ6LXNMdVB2NkFTbU1TeFFpN0szckxlbERianVuTjBGLThDdDZxdzVHaUtGNTZMN3FkX2hacktDeUhqRTFEWGVYc1ZfaDFNNHI2dlZiRkVNS3lXaU03aXY0?oc=5",
+"fuente": "Mexico Business News",
+"autoridad": "SENER/CNE",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "36867b6d2e7f",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Desarrollo de las energías renovables bajo la política pública energética: retos y oportunidades.",
+"url": "https://cemda.org.mx/desarrolo-de-las-energias-renovables-bajo-la-politica-publica-energetica-retos-y-oportunidades/",
+"fuente": "CEMDA",
+"resumen": "La entrada Desarrollo de las energías renovables bajo la política pública energética: retos y oportunidades. se publicó primero en CEMDA .",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "d1b02556e6c7",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Autorizan una planta solar de 155.59 MW con 261.6 MWh de almacenamiento en Yucatán",
+"url": "https://www.pv-magazine-mexico.com/2026/11/30/autorizan-una-planta-solar-de-155-59-mw-con-261-6-mwh-de-almacenamiento-en-yucatan/",
+"fuente": "PV Magazine MX",
+"resumen": "La Secretaría de Medio Ambiente y Recursos Naturales ha otorgado la autorización ambiental condicionada al proyecto Haab Kiin, seleccionado en la primera convocatoria de esquemas mixtos de la CFE y para el que se prevé una inversión de 134.798 millones de dólares.",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"estado": "Yucatan",
+"fecha": "2026-11-30"
+},
+{
+"id": "60bedf3e63a1",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Tras sismo, reportan columna de humo tóxico sobre refinería de Salina Cruz",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRk5HUldyMnduV1o5RTVHbTVuSkpiXzdrTG5IaUNGckxlOGxldTR0dmM5Q2NZQmt6Q0xOYmF5czhwa2xMQ1I2dFllWUxKX0djTHBPV0J2b0dZUk43MGRCeVNNRWhXWU5ibHZfUGFEYkRwdDlwTm9GaGxLOTlGUFcyRTkyZWdEYXgtcENocnBaenVpQTlZcGZKa3FLZFozQmJHdUR0Yw?oc=5",
+"fuente": "Servicios Para una Educación Alternativa A.C. - EDUCA",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "ccceaceae466",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pemex detiene operaciones de la refinería de Salina Cruz tras sismo de 6.8 en Chiapas",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdVYtSDRKaWlBdlhxRnNlMElEUDlTbFY3RjVFS01MVUlUZS13ejVKT1NxV0NsTVlINnpEOHM4SE1ma0o2dFZndElmRnM4U20wekJldWxneWx4SHdTc0RrUzRrMDRIN1FNYTZsT3llWmNpWFRuamUxcHR6ZjZ3NVUtN2RtR0FjWHdyMzBIS2xuLWtEWlNaMVR6Ym51ZGE3YlVvUmJrbmRMM0lteTdsa0tTM0ZYZ2YxbnZvTHNGcA?oc=5",
+"fuente": "Baja News",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Chiapas",
+"fecha": "2026-11-30"
+},
+{
+"id": "f9faa9c34448",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pemex sumará 54 mil barriles diarios de petróleo con nuevas plataformas",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbEpkaVZfRnlFNmpfTkJxcGZjUmtXRXNkcmJ6U2lPczlvWkdKY1ozQTZqektNNDNUTU5hajJzOWl1dWx0bjZSUE1qNkluMnVEYWIxdFMyS2M5WnZ4VVJjVTczRm5ldDBFVTgtcWpwN2ZGSVhqRGxyVkFYbzhQUko5Smc0aEY4Uk1fSnNBN1hVem9tMmVNRmxUaUJLOHhYODVGeUU0aGNfTG5YQ083MFhYSnJYUWVoTW8?oc=5",
+"fuente": "ContraRéplica",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "d846a0474ad6",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "En Tabasco, Sheinbaum da el banderazo de salida a plataformas marítimas de Pemex",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX0FzMjhubHl6RFZaM0ZxTmVhRkVYS0RlbjFvYVpMc0w1LVptZWZjd2xVYlRGUVpmc0xtRXJ5Q1djZ0NOcmduUjZJdV9STk9wZkphTUlxWmV0RWxJWi1NUDgydWYtOFU0eFVYVk1OcDBVdHFyak1TbXc4TE8zUkZRSUlha2wyWHdCdWJzQ1JiOVIycVJ2VFJZVXRJSUx6M2c3TnF2emoyRUFFWUlKZk5zWVhZeGNiT0JXbGhzakN4bGVKQXM?oc=5",
+"fuente": "Noticias Radiorama",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Tabasco",
+"fecha": "2026-11-30"
+},
+{
+"id": "a38b2a0c1a5d",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pemex frena refinería de Salina Cruz tras sismo",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80SFp3WlpsMm02TGhnSlIxREtkbzViRVE0V2F2RVV3M2I3VDJteHhoNl8ySnpsczNiVkpPV0duX0JVU2tJazZrSWMxRkV3ZnB4ZmtUVEVsM1hlbWpQMHYySTJ2a3UySEpUeGwxc1FOSnVyMml4WUdLcGtn?oc=5",
+"fuente": "Xpectro",
+"autoridad": "SENER/CNE",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "a2cb8990ebcc",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "CIP alcanza el cierre financiero de La Alegría Solar, el complejo solar más grande de México",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ1dyUmM5LTUwZ2pvbDFBbWdiN0d1UFgyZkR6YnpRZVl3UUdOd2g0cDJhbjBPUEVWaEpSNmQtRjREZjF6TFdQclI0WXZJYlNDVEhyempILU5ZS2xOV2hicTRwZjFfWVhHSHhtZEZIblhtd2tFSHllT2lERzVDQ0VYejMzMjhnQ21GMmVMRnV4Unhtd2ZQNEx5WE9XUGVNb3pXTDQ0cEZ4RFVIQ2E4Q0F3OFV4elVKUU1lZlhISFJtem9Td21xWXNUamJ2OU9wTnVCaHRDempBdXpBRW1v?oc=5",
+"fuente": "El Financiero",
+"autoridad": "SENER/CNE",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "c54cf3363d05",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "CIP alcanza el cierre financiero de La Alegría Solar, el complejo solar más grande de México",
+"url": "https://www.elfinanciero.com.mx/empresas/2026/11/30/cip-alcanza-el-cierre-financiero-de-la-alegria-solar-el-complejo-solar-mas-grande-de-mexico/",
+"fuente": "El Financiero",
+"resumen": "La Alegría Solar y La Esperanza Solar representan una inversión total de aproximadamente 1,500 millones de dólares y conformarán el complejo de generación de energía solar y almacenamiento en baterías más grande de México.",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "4ce16afcb3a8",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "La ultraderecha gana terreno en España: PP y Vox consiguen mayoría absoluta",
+"url": "https://energiahoy.com/politics/la-ultraderecha-gana-terreno-en-espana-pp-y-vox-consiguen-mayoria-absoluta/",
+"fuente": "Energia Hoy",
+"resumen": "España experimenta un giro político hacia la derecha tras las elecciones generales celebradas el domingo 29 de noviembre. El conservador Partido Popular (PP), encabezado… El cargo La ultraderecha gana terreno en España: PP y Vox consiguen mayoría absoluta apareció primero en Energía Hoy .",
+"categoria": "biodiversidad",
+"categoria_nombre": "Biodiversidad",
+"categorias": [
+"biodiversidad"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "a3fd36f43a9f",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Para operaciones refinería de Salina Cruz por sismo en Chiapas",
+"url": "https://energiaadebate.com/para-operaciones-refineria-de-salina-cruz-por-sismo-en-chiapas/",
+"fuente": "Energia a Debate",
+"resumen": "Pemex informó que activó sus protocolos de seguridad; el sismo fue de 6.8 grados",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Chiapas",
+"fecha": "2026-11-30"
+},
+{
+"id": "ef03c7af32d7",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "PEMEX realiza un paro preventivo en la refinería de Salina Cruz tras sismo",
+"url": "https://energy21.com.mx/paro-preventivo-en-la-refineria/",
+"fuente": "Energy21",
+"resumen": "Se realizó un paro preventivo en la refinería de Petróleos Mexicanos (Pemex), ubicada en Salina Cruz, Oaxaca, luego de que se dispararan las plantas catalíticas tras registrarse un sismo de magnitud 6.8 en Arriaga, Chiapas, este 30 de noviembre, minutos antes de las 8:00 a. m. A través de redes sociales, se difundieron videos en […] El cargo PEMEX realiza un paro preventivo en la refinería de Salina Cruz tras sismo apareció primero en Energy21 .",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Chiapas",
+"fecha": "2026-11-30"
+},
+{
+"id": "b0ab7e2f7cd6",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "La gran hipocresía verde: promesas sin conexión",
+"url": "https://energiahoy.com/comunidad-eh/la-gran-hipocresia-verde-promesas-sin-conexion/",
+"fuente": "Energia Hoy",
+"resumen": "Ramsés Pech Asesor de energía, economía y proyectos | Grupo Caraiva – Grupo Pech Arquitectos El mundo aprendió a construir energía limpia más rápido… El cargo La gran hipocresía verde: promesas sin conexión apareció primero en Energía Hoy .",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "d80644c8c76b",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Historias sobre la conservación del felino más grande de América: el jaguar",
+"url": "https://es.mongabay.com/specials/2026/11/historias-sobre-la-conservacion-del-felino-mas-grande-de-america-el-jaguar/",
+"fuente": "Mongabay Latam",
+"resumen": "A propósito del Día Internacional del Jaguar, que se celebra cada año el 29 de noviembre, resulta más que pertinente recordar la importancia de proteger al felino más grande de América y los territorios que necesita para sobrevivir. En Colombia, México, Honduras y Bolivia se desarrollan iniciativas que buscan garantizar su conservación: desde reducir los conflictos entre […]",
+"categoria": "biodiversidad",
+"categoria_nombre": "Biodiversidad",
+"categorias": [
+"biodiversidad"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "0f0dfcdf39ca",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Querétaro, segundo estado con mayor recaudación por impuestos ecológicos en 2026",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVldNTXJXNmVHUWRHZFBxcU5wMlRNbnZETy1EeEUwZVVVcDhYNVlubzI5RlQtaXVWOUgxaXcwMlR4SzVxcGNiOHR1RnFWbDFHdjdwa2RRd3VycVpMSHUzVThfQndGa0lldmNaOEJfd3NQd2sxNTR3OEVKSEZsOGNmWVBzMi1Rb0NlcDNSeHJYZXdCbDVQcXVYSVBZT3g4QXVmb3A4NmdzenYwLXVjeW4tVnBmTkM0ZlVGU3Jnc3BkalV6eEnSAdcBQVVfeXFMT0RfOXJpZEloVVBjMkNxWXZrNjBxMHlTWDRybFA5RHluOGlDbHVuaGFUMHduU19PVVdBRzJMQjE0MWtndTMyRmg4dndtYjlhS1N2ZmxTMzVySjhTUlYzQ25WVDBPNVhaQWUxTGNYWjl5eHptUGh3eTVoYlBsVUxfQ0dhck5hZXpXWElzY0RWYkMxRDhLdWRlR0ROaU5wQnpWelBISkF0T0dOQU1ha0Uyb1ZSYnNPX2V6c051LWVJdGlkcnEzdnp1NGd1Nkp4OUpPbDdZNEJLUDQ?oc=5",
+"fuente": "El Universal Querétaro",
+"categoria": "fiscal_ambiental",
+"categoria_nombre": "Impuestos Ambientales",
+"categorias": [
+"fiscal_ambiental"
+],
+"estado": "Queretaro",
+"fecha": "2026-11-30"
+},
+{
+"id": "a7e610780147",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pemex para labores en refinería de Salina Cruz, Oaxaca, por sismo magnitud 6.8 en Chiapas",
+"url": "https://www.elfinanciero.com.mx/estados/2026/11/30/pemex-para-labores-en-refineria-de-salina-cruz-oaxaca-por-sismo-magnitud-68-en-chiapas/",
+"fuente": "El Financiero",
+"resumen": "Petróleos Mexicanos (Pemex) realizó un paro preventivo de todas las plantas de la Refinería de Salina Cruz, en Oaxaca por el sismo magnitud 6.8 en Chiapas.",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"estado": "Chiapas",
+"fecha": "2026-11-30"
+},
+{
+"id": "5f9a0079bbc2",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Principales conclusiones de Genera en Madrid",
+"url": "https://www.pv-magazine-mexico.com/2026/11/30/principales-conclusiones-de-genera-en-madrid/",
+"fuente": "PV Magazine MX",
+"resumen": "La feria española Genera 2026 atrajo a 60,000 visitantes pese a la disminución del número de expositores, con el almacenamiento de energía como uno de los principales focos de atención junto con la energía solar fotovoltaica. El almacenamiento en baterías para los sectores comercial e industrial, las soluciones para aplicaciones específicas y la creciente presión sobre los precios en el segmento de los seguidores solares fueron algunos de los principales temas del evento.",
+"categoria": "energia_renovable",
+"categoria_nombre": "Energía Renovable",
+"categorias": [
+"energia_renovable"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "955879deb765",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "La capacidad de almacenamiento en baterías de Estados Unidos crece un 49%, con 18.2 GW añadidos en 12 meses, según la EIA",
+"url": "https://www.pv-magazine-mexico.com/2026/11/30/la-capacidad-de-almacenamiento-en-baterias-de-estados-unidos-crece-un-49-con-18-2-gw-anadidos-en-12-meses-segun-la-eia/",
+"fuente": "PV Magazine MX",
+"resumen": "La capacidad de almacenamiento en baterías a gran escala de Estados Unidos alcanzó los 55.7 GW en septiembre de 2026, un 48.6% más interanual, mientras que los desarrolladores informaron de planes para incorporar otros 24.3 GW netos hasta septiembre de 2027, según la Administración de Información Energética de Estados Unidos (EIA).",
+"categoria": "biodiversidad",
+"categoria_nombre": "Biodiversidad",
+"categorias": [
+"biodiversidad"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "4888562ffad6",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Tren Maya y boom inmobiliario impulsan expansión de bancos de arena y piedra en comunidades indígenas del sur de México",
+"url": "https://es.mongabay.com/2026/11/tren-maya-boom-inmobiliario-expansion-bancos-arena-piedra-comunidades-indigenas-mexico/",
+"fuente": "Mongabay Latam",
+"resumen": "El 12 de septiembre de 2026, alrededor de 60 habitantes de la comunidad indígena de Tebec colocaron llantas y palos en uno de los caminos que lleva a la carretera federal Mérida-Campeche. Su objetivo era impedir el paso de los camiones que invaden su comunidad. El hartazgo desató esa decisión. Pocas horas antes, un camión […]",
+"categoria": "biodiversidad",
+"categoria_nombre": "Biodiversidad",
+"categorias": [
+"biodiversidad"
+],
+"estado": "Campeche",
+"fecha": "2026-11-30"
+},
+{
+"id": "62633ae5de84",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "El futuro favorece a quienes empiezan antes",
+"url": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/11/30/el-futuro-favorece-a-quienes-empiezan-antes/",
+"fuente": "El Financiero",
+"resumen": "Ahorrar para el retiro a los 30 años no plantea el mismo desafío que hacerlo a los 50. Preparar el patrimonio familiar antes de una contingencia ofrece posibilidades que difícilmente existen cuando ésta ya ocurrió.",
+"categoria": "calidad_aire",
+"categoria_nombre": "Calidad del Aire",
+"categorias": [
+"calidad_aire"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "989593f1fc12",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Justice llega a la cima de Spotify; capta el espíritu de Grand Theft Auto",
+"url": "https://www.jornada.com.mx/2026/11/30/espectaculos/a08n2esp?partner=rss",
+"fuente": "La Jornada",
+"resumen": "París. El dueto francés de música electrónica Justice explica que el éxito de Flower in a hurricane, que los llevó a lo más alto de la lista mundial de reproducciones de Spotify, logra captar el alma del videojuego Grand Theft Auto.",
+"categoria": "cambio_climatico",
+"categoria_nombre": "Cambio Climático",
+"categorias": [
+"cambio_climatico"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "690acc959e9d",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Manuel Pérez Rocha L.*: Vulcan vuelve a atacar a México",
+"url": "https://www.jornada.com.mx/2026/11/30/politica/016a2pol?partner=rss",
+"fuente": "La Jornada",
+"resumen": "Era de prever que la    empresa minera estadunidense Legacy Vulcan LLC no se iba a conformar con magros 15 millones de dólares, cuando quería obtener más de mil 700 millones en su demanda en contra de México ante el Ciadi del Banco Mundial. Pero ¡cuánto servirían esos 15 millones de dólares para las comunidades que han sido afectadas por las propias operaciones de la mina Calica (de propiedad de Vulcan)!",
+"categoria": "mineria",
+"categoria_nombre": "Minería",
+"categorias": [
+"mineria"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "c07a5c163f2b",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Crece 5% producción de crudo en Latinoamérica y el Caribe",
+"url": "https://www.jornada.com.mx/2026/11/30/economia/020n2eco?partner=rss",
+"fuente": "La Jornada",
+"resumen": "En julio de 2026, la producción de petróleo de América Latina y el Caribe fue de 306 millones de barriles, lo que representó un crecimiento anual de 5 por ciento y un incremento mensual del 1.7 por ciento, de acuerdo con la Organización Latinoamericana y Caribeña de Energía (Olacde).",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "c7b6c52d892f",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Petróleo cotiza a la baja en el arranque semanal",
+"url": "https://www.jornada.com.mx/2026/11/30/mundo/023n2mun?partner=rss",
+"fuente": "La Jornada",
+"resumen": "Los precios del petróleo arrancan la primera semana del último mes del año con un comportamiento negativo.",
+"categoria": "hidrocarburos",
+"categoria_nombre": "Hidrocarburos",
+"categorias": [
+"hidrocarburos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "a15d40d49810",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Cfe asegura que no habra mas cortes de luz en carmen",
+"url": "https://www.lajornadamaya.mx/campeche/271332/cfe-asegura-que-no-habra-mas-cortes-de-luz-en-carmen",
+"categoria": "energia",
+"estado": "Quintana Roo",
+"fecha": "2026-11-30"
+},
+{
 "id": "46ab1da22b6b",
 "ambito": "nacional",
 "visto_primero": "2026-11-29T21:14:52-06:00",
@@ -13,6 +846,250 @@
 "energia_renovable"
 ],
 "fecha": "2026-11-30"
+},
+{
+"id": "51a0e5aac26a",
+"ambito": "estatal",
+"visto_primero": "2026-11-28T12:34:01-06:00",
+"titulo": "Cofepris alerta por ozempic y saxenda falsificados y venta ilegal de semaglutida generica en mexico",
+"url": "https://www.lajornadamaya.mx/nacional/271302/cofepris-alerta-por-ozempic-y-saxenda-falsificados-y-venta-ilegal-de-semaglutida-generica-en-mexico",
+"categoria": "residuos",
+"estado": "Quintana Roo",
+"fecha": "2026-11-30"
+},
+{
+"id": "bffd4a3ce775",
+"ambito": "estatal",
+"visto_primero": "2026-11-27T19:03:18-06:00",
+"titulo": "Profepa libera en la reserva cuxtal merida yucatan a 21 animales silvestres rescatados",
+"url": "https://www.lajornadamaya.mx/yucatan/271285/profepa-libera-en-la-reserva-cuxtal-merida-yucatan-a-21-animales-silvestres-rescatados",
+"categoria": "ambiente",
+"estado": "Quintana Roo",
+"fecha": "2026-11-30"
+},
+{
+"id": "b64d1064353b",
+"ambito": "estatal",
+"visto_primero": "2026-11-25T19:31:10-06:00",
+"titulo": "Profepa clausura tiradero de basura en homun yucatan reserva de cenotes por quema de residuos peligrosos",
+"url": "https://www.lajornadamaya.mx/yucatan/271206/profepa-clausura-tiradero-de-basura-en-homun-yucatan-reserva-de-cenotes-por-quema-de-residuos-peligrosos",
+"categoria": "residuos",
+"estado": "Quintana Roo",
+"fecha": "2026-11-30"
+},
+{
+"id": "605bdc91ef51",
+"ambito": "estatal",
+"visto_primero": "2026-11-20T12:57:37-06:00",
+"titulo": "Diaz mena revisa avance de proyectos con conagua y la secretaria de marina",
+"url": "https://www.lajornadamaya.mx/yucatan/270979/diaz-mena-revisa-avance-de-proyectos-con-conagua-y-la-secretaria-de-marina",
+"categoria": "agua",
+"estado": "Quintana Roo",
+"fecha": "2026-11-30"
+},
+{
+"id": "fa09c08416c4",
+"ambito": "nacional",
+"visto_primero": "2026-11-09T15:12:52-06:00",
+"titulo": "Historia del reciclaje de plásticos: un viaje a través de su origen, pioneros y evolución",
+"url": "https://ambienteplastico.com/historia-reciclaje-plasticos-origen-evolucion/",
+"fuente": "Ambiente Plastico",
+"resumen": "No hay un inventor único del reciclaje de plásticos; más bien fue una evolución industrial, algo que se cocinó dentro de los laboratorios. El reciclaje moderno surgió como un proceso industrial y social que evolucionó durante décadas, aunque, claro, sí hay hitos y pioneros clave que permiten contar con claridad toda su historia. Fue en […] La entrada Historia del reciclaje de plásticos: un viaje a través de su origen, pioneros y evolución se publicó primero en Ambiente Plástico .",
+"categoria": "residuos",
+"categoria_nombre": "Residuos",
+"categorias": [
+"residuos"
+],
+"fecha": "2026-11-30"
+},
+{
+"id": "fdd13c87af52",
+"ambito": "nacional",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Cómo identificar a cinco gatos silvestres pequeños y olvidados | Mongabay Explica",
+"url": "https://es.mongabay.com/video/2026/11/como-identificar-a-cinco-gatos-silvestres-pequenos-y-olvidados-mongabay-explica/",
+"fuente": "Mongabay Latam",
+"resumen": "En América Latina habitan pequeños gatos silvestres de los que todavía se sabe muy poco. Son animales difíciles de observar en su entorno natural y pocos científicos cuentan con los recursos necesarios para estudiarlos. Aunque su presencia es fundamental para el equilibrio de los ecosistemas, muchas de estas especies enfrentan amenazas que comprometen su supervivencia. […]",
+"categoria": "biodiversidad",
+"categoria_nombre": "Biodiversidad",
+"categorias": [
+"biodiversidad"
+],
+"fecha": "2026-11-29"
+},
+{
+"id": "53532bf39a45",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Invitan a congreso ambiental el próximo 5 de diciembre",
+"url": "https://oem.com.mx/lavozdelafrontera/local/invitan-a-congreso-ambiental-el-proximo-5-de-diciembre-33370051",
+"resumen": "Quieren que los mexicalense conozcan los efectos de la contaminación de este y del otro lado de la frontera",
+"categoria": "residuos",
+"estado": "Baja California",
+"fecha": "2026-11-29"
+},
+{
+"id": "7f5919a4f98b",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "UABCS participa en simulacro sobre contingencias para la atención de derrames en zonas marinas",
+"url": "https://www.bcsnoticias.mx/uabcs-participa-en-simulacro-sobre-contingencias-para-la-atencion-de-derrames-en-zonas-marinas/",
+"resumen": "Estudiantes y docentes de la UABCS participaron en un simulacro para la atención de derrames de hidrocarburos en zonas marinas",
+"categoria": "energia",
+"estado": "Baja California Sur",
+"fecha": "2026-11-29"
+},
+{
+"id": "845edd6f4d68",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
+"url": "https://www.cuartopoder.mx/gente/los-juegos-del-hambre-amanecer-en-la-cosecha/599745",
+"categoria": "agro",
+"estado": "Chiapas",
+"fecha": "2026-11-29"
+},
+{
+"id": "7174bd6edbb5",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Chihuahuense cosecha plata y bronce en Centroamericano de Atletismo Master",
+"url": "https://oem.com.mx/elheraldodechihuahua/deportes/chihuahuense-cosecha-plata-en-centroamericano-de-atletismo-master-33369528",
+"resumen": "Elsa Márquez subió al podio en las pruebas de los 100 metros planos y lanzamiento de jabalina, dentro de la categoría de 65 a 69 años, representando a México en Honduras",
+"categoria": "agro",
+"estado": "Chihuahua",
+"fecha": "2026-11-29"
+},
+{
+"id": "0a026a1f81ac",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Primera tormenta invernal se debilita y frente frío número 9 ingresa por el norte del país; se esperan lluvias fuertes en Yucatán y Quintana Roo",
+"url": "https://vanguardia.com.mx/noticias/primera-tormenta-invernal-se-debilita-y-frente-frio-numero-9-ingresa-por-el-norte-del-pais-se-esperan-lluvias-fuertes-en-yucatan-y-quintana-roo-EA25169962",
+"resumen": "CDMX.- La Coordinación Nacional de Protección Civil (CNPC), de la Secretaría de Seguridad y Protección Ciudadana (SSPC), informó que, de acuerdo con el pronóstico del Servicio Meteorológico Nacional (SMN) de la Comisión Nacional del Agua (Conagua), la primera tormenta invernal co",
+"categoria": "agua",
+"estado": "Coahuila",
+"fecha": "2026-11-29"
+},
+{
+"id": "c81fdf0ea1a2",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Cuatro finales y ningún título: Redskins no logra romper la sequía en la ONEFA",
+"url": "https://oem.com.mx/elsoldetoluca/deportes/cuatro-finales-y-ningun-titulo-redskins-no-logra-romper-la-sequia-en-la-onefa-33368372",
+"resumen": "Los mexiquenses volvieron a quedarse a un paso del campeonato, ahora tras perder ante Borregos Santa Fe, que terminó con su invicto y levantó el trofeo",
+"categoria": "agua",
+"estado": "México",
+"fecha": "2026-11-29"
+},
+{
+"id": "1e879d4ae1c3",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Prevén estiaje severo en Edomex durante 2027 por fenómeno de El Niño",
+"url": "https://oem.com.mx/elsoldetoluca/local/preven-estiaje-severo-en-edomex-durante-2027-por-fenomeno-de-el-nino-33367681",
+"resumen": "En la temporada de estiaje entre marzo y mayo se pronostica un escenario seco y caluroso que podría ser crítico por la presencia del fenómeno de El Niño, por ahora la mayoría de las presas mexiquenses mantienen buenos niveles",
+"categoria": "agua",
+"estado": "México",
+"fecha": "2026-11-29"
+},
+{
+"id": "073edb9df915",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Clausura Conagua 14 pozos clandestinos en el municipio de Guanajuato",
+"url": "https://www.am.com.mx/guanajuato-capital/2026/11/29/clausura-conagua-14-pozos-clandestinos-en-el-municipio-de-guanajuato-1871922.html",
+"resumen": "Guanajuato capital.- La Comisión Nacional del Agua (Conagua), a través de su Dirección Local Guanajuato, clausuró 14 pozos que operaban sin el título de concesión correspondiente, de los cuales usaban el agua extraída para venderla en pipas. Como parte del Programa Anual de Visit",
+"categoria": "agua",
+"estado": "Guanajuato",
+"fecha": "2026-11-29"
+},
+{
+"id": "bdeb5ff4aaaf",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Eric Gaona entrega cerca de 3 mil pollitas doble propósito para fortalecer la economía familiar en Tarímbaro",
+"url": "https://www.lavozdemichoacan.com.mx/michoacan/eric-gaona-entrega-cerca-de-3-mil-pollitas-doble-proposito-para-fortalecer-la-economia-familiar-en-tarimbaro/",
+"resumen": "El programa de pollitas doble propósito se lleva a cabo a través de la Dirección de Ganadería del Ayuntamiento, encabezada por J. Jorge Mora, responsable de coordinar y dar seguimiento a estas acciones.",
+"categoria": "agro",
+"estado": "Michoacán",
+"fecha": "2026-11-29"
+},
+{
+"id": "8e3df5f3b716",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Fracasó la COP31, fracasó la humanidad",
+"url": "https://www.quadratin.com.mx/opinion/fracaso-la-cop31-fracaso-la-humanidad/",
+"resumen": "Conferencia de las Partes de la Convención Marco de las Naciones Unidas sobre el Cambio Climático",
+"categoria": "ambiente",
+"estado": "Michoacán",
+"fecha": "2026-11-29"
+},
+{
+"id": "6ab0ddea3807",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Registra Cadereyta muy mala calidad del aire",
+"url": "https://www.elnorte.com/registra-cadereyta-muy-mala-calidad-del-aire/ar3323805",
+"categoria": "residuos",
+"estado": "Nuevo León",
+"fecha": "2026-11-29"
+},
+{
+"id": "5779c5c7de18",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Presidenta Claudia Sheinbaum da banderazo de salida a plataformas marítimas de Pemex",
+"url": "https://imparcialoaxaca.mx/nacional/presidenta-claudia-sheinbaum-da-banderazo-de-salida-a-plataformas-maritimas-de-pemex/",
+"resumen": "⁠“Que nunca más se ponga en duda que México puede producir, transformar y aprovechar su propia riqueza”, agregó",
+"categoria": "energia",
+"estado": "Oaxaca",
+"fecha": "2026-11-29"
+},
+{
+"id": "6a669d047d4d",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Pedirán al Congreso de Puebla frenar incrementos en la tarifa del agua potable en Tehuacán",
+"url": "https://oem.com.mx/elsoldepuebla/local/pediran-al-congreso-de-puebla-frenar-incrementos-en-la-tarifa-del-agua-potable-en-tehuacan-33370218",
+"resumen": "Hasta el momento no se ha garantizado el cumplimiento de este compromiso, motivo por el cual recurrirán al Poder Legislativo",
+"categoria": "agua",
+"estado": "Puebla",
+"fecha": "2026-11-29"
+},
+{
+"id": "835003692001",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Reconoce Ciudad Madero a trabajadores de la Estación de Transferencia",
+"url": "https://horacero.com.mx/tamaulipas/ciudad-madero-estacion",
+"resumen": "Como parte del compromiso de construir una nueva etapa en el manejo de los residuos sólidos en Ciudad Madero, se entregó acreditaciones y constancias de certificación a los trabajadores que concluyeron satisfactoriamente su capacitación para la operación de la tecnología de la Es",
+"categoria": "residuos",
+"estado": "Tamaulipas",
+"fecha": "2026-11-29"
+},
+{
+"id": "013a7df34f82",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Tras reclamos ciudadanos, bajan hasta 30 por ciento tarifas del agua en Tehuacán para el 2027",
+"url": "https://www.lajornadadeoriente.com.mx/puebla/tehuacan-reducen-tarifas-agua-2027/",
+"resumen": "Tras meses de reclamos y descontento social por el alza en el cobro del agua potable este año, el cabildo aprobó reducir hasta 30 por ciento las tarifas del agua en Tehuacán para 2027. En el servicio medido, el metro cúbico pasará de 10 Integrantes del Consejo Ciudadano de Defens",
+"categoria": "agua",
+"estado": "Puebla",
+"fecha": "2026-11-29"
+},
+{
+"id": "2e8098aecbaa",
+"ambito": "estatal",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Diputado Elpidio Díaz pide a CEASPUE saneamiento de aguas residuales domésticas en Puebla",
+"url": "https://www.urbanopuebla.com.mx/politica/diputado-elpidio-diaz-pide-a-ceaspue-saneamiento-de-aguas-residuales-domesticas-en-puebla/",
+"resumen": "Los beneficios de la propuesta para Puebla, es la protección de ríos, lagos y suelos; y la prevención de la eutrofización",
+"categoria": "agua",
+"estado": "Puebla",
+"fecha": "2026-11-29"
 },
 {
 "id": "f0efdf9e216d",
@@ -1092,34 +2169,15 @@
 "fecha": "2026-11-29"
 },
 {
-"id": "51a0e5aac26a",
+"id": "150912942abd",
 "ambito": "estatal",
-"visto_primero": "2026-11-28T12:34:01-06:00",
-"titulo": "Cofepris alerta por ozempic y saxenda falsificados y venta ilegal de semaglutida generica en mexico",
-"url": "https://www.lajornadamaya.mx/nacional/271302/cofepris-alerta-por-ozempic-y-saxenda-falsificados-y-venta-ilegal-de-semaglutida-generica-en-mexico",
-"categoria": "residuos",
-"estado": "Quintana Roo",
-"fecha": "2026-11-29"
-},
-{
-"id": "bffd4a3ce775",
-"ambito": "estatal",
-"visto_primero": "2026-11-27T19:03:18-06:00",
-"titulo": "Profepa libera en la reserva cuxtal merida yucatan a 21 animales silvestres rescatados",
-"url": "https://www.lajornadamaya.mx/yucatan/271285/profepa-libera-en-la-reserva-cuxtal-merida-yucatan-a-21-animales-silvestres-rescatados",
+"visto_primero": "2026-11-30T17:51:08-06:00",
+"titulo": "Profepa revisa obras y posibles irregularidades tras demolición en Hotel San Cristóbal de La Paz",
+"url": "https://www.bcsnoticias.mx/profepa-revisa-obras-y-posibles-irregularidades-tras-demolicion-en-hotel-san-cristobal-de-la-paz/",
+"resumen": "Profepa mantiene vigilancia sobre las obras en el Hotel San Cristóbal de Playa Punta Lobos; analiza posibles irregularidades tras demolición, retiro de escombros y contención costera",
 "categoria": "ambiente",
-"estado": "Quintana Roo",
-"fecha": "2026-11-29"
-},
-{
-"id": "605bdc91ef51",
-"ambito": "estatal",
-"visto_primero": "2026-11-20T12:57:37-06:00",
-"titulo": "Diaz mena revisa avance de proyectos con conagua y la secretaria de marina",
-"url": "https://www.lajornadamaya.mx/yucatan/270979/diaz-mena-revisa-avance-de-proyectos-con-conagua-y-la-secretaria-de-marina",
-"categoria": "agua",
-"estado": "Quintana Roo",
-"fecha": "2026-11-29"
+"estado": "Baja California Sur",
+"fecha": "2026-11-28"
 },
 {
 "id": "5a481f6b1778",
@@ -5905,16 +6963,6 @@
 "energia_renovable"
 ],
 "estado": "Sonora",
-"fecha": "2026-11-27"
-},
-{
-"id": "b64d1064353b",
-"ambito": "estatal",
-"visto_primero": "2026-11-25T19:31:10-06:00",
-"titulo": "Profepa clausura tiradero de basura en homun yucatan reserva de cenotes por quema de residuos peligrosos",
-"url": "https://www.lajornadamaya.mx/yucatan/271206/profepa-clausura-tiradero-de-basura-en-homun-yucatan-reserva-de-cenotes-por-quema-de-residuos-peligrosos",
-"categoria": "residuos",
-"estado": "Quintana Roo",
 "fecha": "2026-11-27"
 },
 {
@@ -42184,21 +43232,6 @@
 "categoria_nombre": "Energía Renovable",
 "categorias": [
 "energia_renovable"
-],
-"fecha": "2026-11-09"
-},
-{
-"id": "fa09c08416c4",
-"ambito": "nacional",
-"visto_primero": "2026-11-09T15:12:52-06:00",
-"titulo": "Historia del reciclaje de plásticos: un viaje a través de su origen, pioneros y evolución",
-"url": "https://ambienteplastico.com/historia-reciclaje-plasticos-origen-evolucion/",
-"fuente": "Ambiente Plastico",
-"resumen": "No hay un inventor único del reciclaje de plásticos; más bien fue una evolución industrial, algo que se cocinó dentro de los laboratorios. El reciclaje moderno surgió como un proceso industrial y social que evolucionó durante décadas, aunque, claro, sí hay hitos y pioneros clave que permiten contar con claridad toda su historia. Fue en […] La entrada Historia del reciclaje de plásticos: un viaje a través de su origen, pioneros y evolución se publicó primero en Ambiente Plástico .",
-"categoria": "residuos",
-"categoria_nombre": "Residuos",
-"categorias": [
-"residuos"
 ],
 "fecha": "2026-11-09"
 },

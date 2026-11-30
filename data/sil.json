@@ -1,6 +1,51 @@
 {
   "iniciativas": [
     {
+      "camara_origen": "Cámara de Senadores",
+      "camara_revisora": "Cámara de Diputados",
+      "fecha_presentacion": "2026-11-24",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "titulo": "Que adiciona un artículo 96 Bis a la Ley Federal de Protección al Consumidor.",
+      "presentador": "Sen. Francisco Arturo Pérez Pérez (Morena)",
+      "aspectos": "La iniciativa tiene por objeto autorizar que la PROFECO ante situaciones de emergencia derivadas de fenómenos naturales, meteorológicos o contingencias sanitarias que afecten o puedan afectar las condiciones de abastecimiento y comercialización de bienes de primera necesidad implementar un Esquema Temporal de Vigilancia Prioritaria, con el objeto de prevenir, identificar y atender oportunamente posibles prácticas contrarias a las disposiciones de la Ley. Para ello propone que: 1) identificar por bienes de primera necesidad aquellos indispensables para satisfacer las necesidades básicas de la población durante una situación de emergencia, entre los que se encuentran el agua potable, los alimentos, los medicamentos, los productos de higiene y limpieza, los combustibles y los materiales esenciales para la protección, reparación o recuperación de viviendas; 2) implementar cuando exista una declaratoria de emergencia o desastre emitida por autoridad competente, o cuando, con base en avisos, alertas o información oficial, la Procuraduría advierta un riesgo relevante de afectación al abastecimiento o a las condiciones de comercialización de dichos bienes; 3) la PROFECO deberá revisar periódicamente las condiciones que justificaron la implementación del esquema y, cuando corresponda, modificar su alcance o determinar su conclusión. Estas decisiones deberán fundarse y motivarse y hacerse del conocimiento público; 4) estipular que la implementación del esquema no implicará la fijación de precios máximos, ni permitirá presumir la existencia de infracciones a partir de las variaciones de precios o de las condiciones de disponibilidad observadas.",
+      "ultimo_tramite": "Se turnó a comisiones unidas: Estudios Legislativos de Cámara de Senadores. Dictamina. Ver todos los trámites",
+      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 24/11/2026",
+      "asunto_id": "5207465",
+      "seguimiento": "5208695",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5208695&Asunto=5207465",
+      "categorias": [
+        "agua",
+        "calidad_aire"
+      ],
+      "categoria": "agua",
+      "categoria_nombre": "Agua",
+      "id": "4aabd3b4df8f",
+      "scrapeado_en": "2026-11-30T23:41:35.583023+00:00"
+    },
+    {
+      "camara_origen": "Cámara de Diputados",
+      "camara_revisora": "Cámara de Senadores",
+      "fecha_presentacion": "2026-11-19",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "titulo": "Que reforma el artículo 102 de la Ley General de Educación, en materia de acceso al agua potable y servicios sanitarios dignos en los planteles educativos.",
+      "presentador": "Dip. Ivonne Aracely Ortega Pacheco (MC)",
+      "aspectos": "La iniciativa tiene por objeto determinar que las autoridades educativas garantizarán la existencia y funcionamiento continuo de servicios sanitarios dignos, suficientes, seguros e higiénicos, así como el suministro continuo de agua potable para consumo humano en cada inmueble de uso escolar público, conforme a los lineamientos que emita la Secretaría de Salud, en coordinación con la Secretaría de Educación Pública.\n\nPara ello propone establecer que dichos servicios deberán mantenerse en condiciones adecuadas de limpieza, accesibilidad y disponibilidad de insumos básicos, y las fallas deberán ser atendidas en un plazo no mayor a cinco días hábiles.",
+      "ultimo_tramite": "Se turnó a Comisión (es): Educación de Cámara de Diputados. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Cámara de Diputados del 19 de noviembre de 2026 por acuerdo de la Mesa Directiva.",
+      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 19/11/2026",
+      "asunto_id": "5203792",
+      "seguimiento": "5208380",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5208380&Asunto=5203792",
+      "categorias": [
+        "agua"
+      ],
+      "categoria": "agua",
+      "categoria_nombre": "Agua",
+      "id": "fa755d28d7fd",
+      "scrapeado_en": "2026-11-30T23:41:36.850453+00:00"
+    },
+    {
       "camara_origen": "Cámara de Diputados",
       "camara_revisora": "Cámara de Senadores",
       "fecha_presentacion": "2026-11-19",
@@ -21,6 +66,97 @@
       "categoria_nombre": "Agua",
       "id": "cc3ce1dc3a7c",
       "scrapeado_en": "2026-11-23T22:16:11.032930+00:00"
+    },
+    {
+      "camara_origen": "Cámara de Diputados",
+      "camara_revisora": "Cámara de Senadores",
+      "fecha_presentacion": "2026-11-18",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "titulo": "Que adiciona los artículos 111 Ter y 111 Quáter a la Ley General del Equilibrio Ecológico y la Protección al Ambiente, en materia de transparencia de emisiones y calidad del aire en zonas metropolitanas.",
+      "presentador": "Dip. Marcela Guerra Castillo (PRI)",
+      "aspectos": "La iniciativa tiene por objeto identificar a los responsables de las fuentes fijas de jurisdicción federal ubicadas en zonas metropolitanas que cuenten con programa de gestión de la calidad del aire, así como de aquellas que dicho programa identifique como fuentes relevantes de las emisiones que afectan la calidad del aire de la zona. Destaca de la propuesta que: en las zonas metropolitanas en las que se registren rebases recurrentes de las normas oficiales mexicanas de salud ambiental en materia de calidad del aire, la Semarnat, en ejercicio de la facultad, en coordinación con la SENER y, en su caso, con la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, y con la participación de las entidades federativas involucradas, establecer y publicará en el Diario Oficial de la Federación un programa de reducción de emisiones de dióxido de azufre, partículas y demás contaminantes criterio provenientes de las fuentes fijas a que se refiere el artículo anterior, con metas verificables y un plazo de cumplimiento que no excederá de cinco años contados a partir de su publicación.",
+      "ultimo_tramite": "Se turnó a Comisión (es): Medio Ambiente y Recursos Naturales  de Cámara de Diputados. Dictamina.",
+      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 18/11/2026",
+      "asunto_id": "5201629",
+      "seguimiento": "5201647",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5201647&Asunto=5201629",
+      "categorias": [
+        "energia_renovable",
+        "hidrocarburos",
+        "biodiversidad",
+        "calidad_aire"
+      ],
+      "categoria": "energia_renovable",
+      "categoria_nombre": "Energía Renovable",
+      "id": "876a54a2b6e1",
+      "scrapeado_en": "2026-11-30T23:41:00.357334+00:00"
+    },
+    {
+      "camara_origen": "Cámara de Senadores",
+      "camara_revisora": "Cámara de Diputados",
+      "fecha_presentacion": "2026-11-18",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "presentador": "Diputados: Medio Ambiente y Recursos Naturales",
+      "aspectos": "La comisión aprueba en su términos la minuta enviada por la Cámara de Senadores que expide la Ley General en Materia de Bienestar, Cuidado y Protección de los Animales, que reconoce a los animales como seres sintientes y sujetos de cuidado por parte del ser humano y establece bases nacionales para su bienestar, cuidado y protección en concordancia con la salud pública, la sanidad animal y el derecho a un medio ambiente sano. \n\nEntre lo propuesto destaca las atribuciones entre los tres órdenes de gobierno y establece como instrumentos de política pública la Estrategia Nacional de Bienestar Animal, el Programa Especial de Bienestar Animal, los programas estatales, el Subsistema de Información, el Registro Nacional de Animales de Compañía, estándares y criterios, normas oficiales mexicanas e instrumentos económicos. Por otra parte, en la Ley Federal de Sanidad Animal, se realiza una armonización conceptual con la nueva Ley General: incorpora una definición uniforme de bienestar animal; sustituye y precisa la terminología relativa a la privación de la vida para distinguir eutanasia, matanza zoosanitaria y matanza de animales destinados al abasto; vincula expresamente las reglas aplicables a animales de producción, investigación y enseñanza con la nueva Ley General; y actualiza disposiciones sobre manejo, transporte, trazabilidad, establecimientos de matanza, certificación y establecimientos TIF. \n\nDentro de esta armonización, se deroga el artículo 21 de la Ley Federal de Sanidad Animal, que actualmente contiene obligaciones de proporcionar alimento y agua adecuados y sujetar a los animales a medicina preventiva y atención veterinaria. Esas obligaciones pasan a desarrollarse de manera integral en la nueva Ley General, que concentra el régimen general de mantenimiento, alimentación, alojamiento y atención veterinaria; por ello, su permanencia en la Ley de Sanidad Animal generaría una duplicidad dentro del nuevo esquema normativo. \n\nSe reforma la Ley General de Vida Silvestre, a fin de incorporar expresamente el bienestar animal como elemento de regulación de la fauna silvestre, adiciona su definición, distribuye atribuciones para su protección y sujeta el aprovechamiento, traslado, exhibición, entrenamiento, comercialización, matanza y eutanasia de fauna silvestre a las disposiciones de la nueva Ley General. También regula el bienestar durante la reintroducción de especies y lo incorpora dentro de las reglas de aseguramiento e infracciones. En este ordenamiento se deroga la definición de -Trato Digno y Respetuoso- contenida en la fracción XLVII del artículo 3, al sustituirse el enfoque terminológico por el concepto de bienestar animal, que se adiciona en la propia Ley y se homologa con la nueva Ley General. \n\nAsimismo, se reforma la Ley General del Equilibrio Ecológico y la Protección al Ambiente, para actualizar la referencia a -demarcaciones territoriales- por -alcaldías-, por otra parte, los contenidos específicos que actualmente se encuentran en dicho artículo (alimentación, alojamiento, atención veterinaria, esterilización, prevención del abandono y otras medidas) se trasladan y desarrollan en el nuevo ordenamiento especializado, con el propósito expresamente señalado por el dictamen de evitar duplicidades, dispersión normativa y posibles contradicciones. \n\nTambién, en la Ley General de Protección Civil, se reforma el artículo 15 para incorporar expresamente a los animales dentro del objetivo general del Sistema Nacional de Protección Civil, de manera que su protección también forme parte de la gestión frente a riesgos y peligros provocados por fenómenos naturales o antropogénicos. \n\nEn la Ley Federal de Cine y el Audiovisual, se reforma el artículo 7 para establecer expresamente que quienes participen en la realización de obras cinematográficas y audiovisuales deberán observar, además de la legislación laboral y de seguridad social, la normativa en materia de bienestar, cuidado y protección de los animales. La reforma funciona como una disposición de vinculación con el régimen sustantivo establecido en la nueva Ley General para los animales utilizados en producciones audiovisuales. \n\nDurante la sesión del 29 de septiembre de 2026 de la Cámara de Senadores el Pleno aprueba la reserva presentada por los senadores Moisés Ignacio Mier Velazco (Morena), Higinio Martínez Miranda (Morena) y la senadora Verónica Noemí Camino Farjat (Morena) para: 1) incorporar la palabra -cabalgatas- a la fracción XXI del artículo 7; y, 2) incorporar un segundo párrafo al artículo 78 para precisar que tratándose de los espectáculos con animales a los que se refiere el artículo 7, fracción XXI de esta Ley, dichos espectáculos habrán de sujetarse en todo momento al bienestar de los animales, de conformidad con su naturaleza, características y vínculos con las personas y sus actividades.",
+      "ultimo_tramite": "Túrnese al Ejecutivo Federal: Ver todos los trámites",
+      "ultimo_estatus": "Turnado al Ejecutivo Aprobado 18/11/2026",
+      "asunto_id": "5200939",
+      "seguimiento": "5147520",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5147520&Asunto=5200939",
+      "categorias": [
+        "agua",
+        "biodiversidad"
+      ],
+      "categoria": "agua",
+      "categoria_nombre": "Agua",
+      "id": "057d86277725",
+      "scrapeado_en": "2026-11-30T23:41:01.656124+00:00"
+    },
+    {
+      "camara_origen": "Cámara de Senadores",
+      "camara_revisora": "Cámara de Diputados",
+      "fecha_presentacion": "2026-11-18",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "presentador": "Diputados: Medio Ambiente y Recursos Naturales",
+      "aspectos": "La comisión aprueba en su términos la minuta enviada por la Cámara de Senadores que expide la Ley General en Materia de Bienestar, Cuidado y Protección de los Animales, que reconoce a los animales como seres sintientes y sujetos de cuidado por parte del ser humano y establece bases nacionales para su bienestar, cuidado y protección en concordancia con la salud pública, la sanidad animal y el derecho a un medio ambiente sano. \n\nEntre lo propuesto destaca las atribuciones entre los tres órdenes de gobierno y establece como instrumentos de política pública la Estrategia Nacional de Bienestar Animal, el Programa Especial de Bienestar Animal, los programas estatales, el Subsistema de Información, el Registro Nacional de Animales de Compañía, estándares y criterios, normas oficiales mexicanas e instrumentos económicos. Por otra parte, en la Ley Federal de Sanidad Animal, se realiza una armonización conceptual con la nueva Ley General: incorpora una definición uniforme de bienestar animal; sustituye y precisa la terminología relativa a la privación de la vida para distinguir eutanasia, matanza zoosanitaria y matanza de animales destinados al abasto; vincula expresamente las reglas aplicables a animales de producción, investigación y enseñanza con la nueva Ley General; y actualiza disposiciones sobre manejo, transporte, trazabilidad, establecimientos de matanza, certificación y establecimientos TIF. \n\nDentro de esta armonización, se deroga el artículo 21 de la Ley Federal de Sanidad Animal, que actualmente contiene obligaciones de proporcionar alimento y agua adecuados y sujetar a los animales a medicina preventiva y atención veterinaria. Esas obligaciones pasan a desarrollarse de manera integral en la nueva Ley General, que concentra el régimen general de mantenimiento, alimentación, alojamiento y atención veterinaria; por ello, su permanencia en la Ley de Sanidad Animal generaría una duplicidad dentro del nuevo esquema normativo. \n\nSe reforma la Ley General de Vida Silvestre, a fin de incorporar expresamente el bienestar animal como elemento de regulación de la fauna silvestre, adiciona su definición, distribuye atribuciones para su protección y sujeta el aprovechamiento, traslado, exhibición, entrenamiento, comercialización, matanza y eutanasia de fauna silvestre a las disposiciones de la nueva Ley General. También regula el bienestar durante la reintroducción de especies y lo incorpora dentro de las reglas de aseguramiento e infracciones. En este ordenamiento se deroga la definición de -Trato Digno y Respetuoso- contenida en la fracción XLVII del artículo 3, al sustituirse el enfoque terminológico por el concepto de bienestar animal, que se adiciona en la propia Ley y se homologa con la nueva Ley General. \n\nAsimismo, se reforma la Ley General del Equilibrio Ecológico y la Protección al Ambiente, para actualizar la referencia a -demarcaciones territoriales- por -alcaldías-, por otra parte, los contenidos específicos que actualmente se encuentran en dicho artículo (alimentación, alojamiento, atención veterinaria, esterilización, prevención del abandono y otras medidas) se trasladan y desarrollan en el nuevo ordenamiento especializado, con el propósito expresamente señalado por el dictamen de evitar duplicidades, dispersión normativa y posibles contradicciones. \n\nTambién, en la Ley General de Protección Civil, se reforma el artículo 15 para incorporar expresamente a los animales dentro del objetivo general del Sistema Nacional de Protección Civil, de manera que su protección también forme parte de la gestión frente a riesgos y peligros provocados por fenómenos naturales o antropogénicos. \n\nEn la Ley Federal de Cine y el Audiovisual, se reforma el artículo 7 para establecer expresamente que quienes participen en la realización de obras cinematográficas y audiovisuales deberán observar, además de la legislación laboral y de seguridad social, la normativa en materia de bienestar, cuidado y protección de los animales. La reforma funciona como una disposición de vinculación con el régimen sustantivo establecido en la nueva Ley General para los animales utilizados en producciones audiovisuales. \n\nDurante la sesión del 29 de septiembre de 2026 de la Cámara de Senadores el Pleno aprueba la reserva presentada por los senadores Moisés Ignacio Mier Velazco (Morena), Higinio Martínez Miranda (Morena) y la senadora Verónica Noemí Camino Farjat (Morena) para: 1) incorporar la palabra -cabalgatas- a la fracción XXI del artículo 7; y, 2) incorporar un segundo párrafo al artículo 78 para precisar que tratándose de los espectáculos con animales a los que se refiere el artículo 7, fracción XXI de esta Ley, dichos espectáculos habrán de sujetarse en todo momento al bienestar de los animales, de conformidad con su naturaleza, características y vínculos con las personas y sus actividades.",
+      "ultimo_tramite": "Queda de primera lectura / Se emite declaratoria de publicidad:",
+      "ultimo_estatus": "Turnado al Ejecutivo Aprobado 18/11/2026",
+      "asunto_id": "5196194",
+      "seguimiento": "5147520",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5147520&Asunto=5196194",
+      "categorias": [
+        "agua",
+        "biodiversidad"
+      ],
+      "categoria": "agua",
+      "categoria_nombre": "Agua",
+      "id": "1a8a8db9e362",
+      "scrapeado_en": "2026-11-30T23:41:02.958239+00:00"
+    },
+    {
+      "camara_origen": "Cámara de Diputados",
+      "camara_revisora": "Cámara de Senadores",
+      "fecha_presentacion": "2026-11-18",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "titulo": "Que reforma diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, en materia de compra digital del voto.",
+      "presentador": "Dip. Ricardo Sóstenes Mejía Berdeja (PT)",
+      "aspectos": "La iniciativa tiene por objeto prohibir el uso de medios electrónicos o digitales que generen presión y coacción al electorado o que comprometan el voto libre y secreto. Entre lo propuesto destaca: 1) considerar para tal efecto los dispositivos electrónicos, digitales, de inteligencia artificial o códigos QR o similares; 2) facultar a las presidencias de mesas directivas de casilla para vigilar que no se utilice durante la emisión del voto, aparatos tecnológicos, teléfonos celulares u otros dispositivos electrónicos o digitales, para lo cual se dispondrá de medios para su resguardo; y, 3) prohibir el uso de dispositivos susceptibles de captar, registrar, almacenar, transmitir o difundir información durante el tiempo en que la o el elector emita su voto.\n\nPara tal fin modifica los artículos 7, 85, 279 y 280 de la Ley.",
+      "ultimo_tramite": "Se turnó a Comisión (es): Reforma Política-Electoral  de Cámara de Diputados. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Cámara de Diputados del 18 de noviembre de 2026 por acuerdo de la Mesa Directiva.",
+      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 18/11/2026",
+      "asunto_id": "5197860",
+      "seguimiento": "5205259",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5205259&Asunto=5197860",
+      "categorias": [
+        "calidad_aire"
+      ],
+      "categoria": "calidad_aire",
+      "categoria_nombre": "Calidad del Aire",
+      "id": "3d554d16e43d",
+      "scrapeado_en": "2026-11-30T23:41:10.197171+00:00"
     },
     {
       "camara_origen": "Cámara de Diputados",
@@ -10629,135 +10765,6 @@
       "categoria_nombre": "Forestal",
       "id": "24b24fb4b564",
       "scrapeado_en": "2026-05-26T17:26:15.173228+00:00"
-    },
-    {
-      "camara_origen": "Cámara de Senadores",
-      "camara_revisora": "Cámara de Diputados",
-      "fecha_presentacion": "2026-05-13",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "presentador": "Secretaría de Medio Ambiente y Recursos Naturales",
-      "aspectos": "La dependencia remite, respuesta al Punto de Acuerdo signado por la Cámara de Senadores, relativo a informar sobre el área total afectada a causa del incendio ocurrido en el mes de agosto de 2025, su severidad y plan integral de remediación, restauración y reforestación para el Área de Protección de Flora y Fauna Balam, en Quintana Roo. \n\nPara tal efecto el documento señala que la Comisión Nacional Forestal (Conafor) opera el Programa de Manejo del Fuero a través del cual reportó un incendio forestal en el predio -Holbox-Yum  Balam- en el municipio de Lázaro Cárdenas, Quintana Roo, ocurrido el 22 al 23 de agosto de 2025, con estatus de -liquidado- de acuerdo con la fecha indicada.",
-      "ultimo_tramite": "Instrucciones de la Mesa Directiva: se remitirá a las legisladoras y los legisladores promoventes y se informará que se encuentra publicados en la Gaceta.",
-      "ultimo_estatus": "Resuelto / Aprobado Aprobado 13/05/2026",
-      "asunto_id": "5092517",
-      "seguimiento": "4975464",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=4975464&Asunto=5092517",
-      "categorias": [
-        "deforestacion"
-      ],
-      "categoria": "deforestacion",
-      "categoria_nombre": "Forestal",
-      "id": "c5bace6941ca",
-      "scrapeado_en": "2026-05-14T16:10:59.141504+00:00"
-    },
-    {
-      "camara_origen": "Comisión Permanente",
-      "fecha_presentacion": "2026-05-06",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "presentador": "Dip. Rubén Ignacio Moreira Valdez (PRI)",
-      "aspectos": "El legislador propone exhortar: 1) a la Secretaría de Salud y a la Comisión Federal para la Protección contra Riesgos Sanitarios, para que, en el ámbito de sus facultades, realice regulaciones más estrictas sobre el uso del plomo por parte de las empresas que fabrican juguetes, las cuales han causado que tres de cada diez niñas y niños en el Estado de Nuevo León presentan este metal en la sangre; 2) a la Secretaría de Medio Ambiente y Recursos Naturales para que, en el ámbito de sus facultades, realice acciones de inspección, monitoreo, vigilancia y de auditoría ambiental para prevenir y combatir el manejo de sustancias y emisiones atmosféricas que pongan en riesgo la salud y vida de la población, de forma particular en el estado de Nuevo León; y, 3) al Gobierno del Estado de Nuevo León para que, en el ámbito de sus facultades, coadyuve y colabore con las autoridades federales para la expedición de regulaciones más estrictas, así como en el monitoreo y vigilancia sobre el uso del plomo por parte de las empresas que fabrican productos en el Estado, las cuales han causado que tres de cada diez niñas y niños de esa entidad federativa presentan este metal en la sangre.",
-      "ultimo_tramite": "Se turnó a Comisión (es): Tercera Comisión de Trabajo: Asuntos Económicos (01/06/2026-31/08/2026) de Comisión Permanente. Dictamina. En la sesión del 23 de junio de 2026 la Mesa Directiva, a petición de la promovente, instruye el retiro del punto de acuerdo y la actualización correspondiente de los registros parlamentarios.\nEl turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 06 de mayo de 2026, por acuerdo de la Mesa Directiva.",
-      "ultimo_estatus": "Retirada Retirada 23/06/2026",
-      "asunto_id": "5091066",
-      "seguimiento": "5101314",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5101314&Asunto=5091066",
-      "categorias": [
-        "calidad_aire"
-      ],
-      "categoria": "calidad_aire",
-      "categoria_nombre": "Calidad del Aire",
-      "id": "4ba701767264",
-      "scrapeado_en": "2026-07-09T16:24:51.986766+00:00"
-    },
-    {
-      "camara_origen": "Comisión Permanente",
-      "fecha_presentacion": "2026-05-06",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "presentador": "Sen. Jesús Lucía Trasviña Waldenrath (Morena)",
-      "aspectos": "La legisladora propone exhortar: 1) a la Semarnat para que informe detalladamente sobre la situación jurídica, ambiental y administrativa de los proyectos señalados en la Reserva de la Biósfera Sierra La Laguna; con la finalidad de verificar el cabal el cumplimiento de la normatividad ambiental vigente; y de no ser así suspenda, en su caso, cualquier actividad que vulnere el equilibrio ecológico; 2) a la Profepa a realizar inspecciones inmediatas en la zona referida; con la finalidad de investigar posibles violaciones a la legislación ambiental; y pueda imponer las sanciones correspondientes en caso de irregularidades; 3) a la Segob para que garantice procesos de diálogo institucional con las comunidades afectadas; promoviendo mecanismos efectivos de consulta previa, libre e informada conforme a estándares internacionales; y, 4) a la Conagua un informe sobre el impacto de los proyectos señalados en la disponibilidad y calidad del recurso hídrico en la región; las medidas adoptadas para garantizar la seguridad hídrica.",
-      "ultimo_tramite": "Se turnó a Comisión (es): Tercera Comisión de Trabajo: Asuntos Económicos (01/06/2026-31/08/2026) de Comisión Permanente. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 06 de mayo de 2026, por acuerdo de la Mesa Directiva.",
-      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 06/05/2026",
-      "asunto_id": "5090952",
-      "seguimiento": "5101259",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5101259&Asunto=5090952",
-      "categorias": [
-        "agua",
-        "biodiversidad"
-      ],
-      "categoria": "agua",
-      "categoria_nombre": "Agua",
-      "id": "46007ba38b6d",
-      "scrapeado_en": "2026-07-08T15:59:43.495429+00:00"
-    },
-    {
-      "camara_origen": "Comisión Permanente",
-      "fecha_presentacion": "2026-05-06",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "presentador": "Dip. Laura Ivonne Ruiz Moreno (PRI)",
-      "aspectos": "La legisladora propone exhortar: 1) a las Secretarías de Agricultura y Desarrollo Rural; de Economía; de Infraestructura, Comunicaciones y Transportes; y de Seguridad y Protección Ciudadana, así como a la Procuraduría Federal del Consumidor, para que, en el ámbito de sus respectivas competencias, diseñen e implementen de manera inmediata una estrategia integral para estabilizar el mercado del jitomate y proteger la economía de las familias mexicanas; 2) a las dependencias señaladas a fortalecer los mecanismos de financiamiento, aseguramiento, asistencia técnica, innovación tecnológica y tecnificación del riego para pequeños y medianos productores de jitomate, a fin de elevar la productividad, reducir costos y mejorar la resiliencia del sector ante los efectos del cambio climático; 3) a la Secretaría de Economía a evaluar y, en su caso, instrumentar medidas de defensa comercial y de fortalecimiento de la competitividad del sector jitomatero nacional frente a prácticas de competencia desleal en el marco de los acuerdos comerciales internacionales.",
-      "ultimo_tramite": "Se turnó a Comisión (es): Tercera Comisión de Trabajo: Asuntos Económicos (01/06/2026-31/08/2026) de Comisión Permanente. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 06 de mayo de 2026, por acuerdo de la Mesa Directiva.",
-      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 06/05/2026",
-      "asunto_id": "5091108",
-      "seguimiento": "5101343",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5101343&Asunto=5091108",
-      "categorias": [
-        "cambio_climatico"
-      ],
-      "categoria": "cambio_climatico",
-      "categoria_nombre": "Cambio Climático",
-      "id": "84aa6330f30d",
-      "scrapeado_en": "2026-06-15T18:23:31.184301+00:00"
-    },
-    {
-      "camara_origen": "Comisión Permanente",
-      "fecha_presentacion": "2026-05-06",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "presentador": "Sen. Anabell Ávalos Zempoalteca (PRI) Sen. Karla Guadalupe Toledo Zamora (PRI) Sen. Ángel García Yáñez (PRI) Sen. Paloma Sánchez Ramos (PRI) Sen. Mely Romero Celis (PRI) Sen. Miguel Ángel Riquelme Solís (PRI) Sen. Claudia Edith Anaya Mota (PRI) Sen. Rolando Rodrigo Zapata Bello (PRI) Sen. Cristina Ruíz Sandoval (PRI) Sen. Pablo Guillermo Angulo Briceño (PRI) Sen. Alma Carolina Viggiano Austria (PRI) Sen. Manuel Añorve Baños (PRI) Sen. Rafael Alejandro Moreno Cárdenas (PRI)",
-      "aspectos": "Las legisladoras y los legisladores proponen: 1) solicitar la comparecencia del director general de Petróleos Mexicanos, ante la Tercera Comisión de Trabajo o ante la instancia que determine la Mesa Directiva de esta Comisión Permanente, para que informe bajo protesta de decir verdad sobre: a) la cronología completa de los hechos relacionados con la presencia de hidrocarburos detectada en costas del Golfo de México; b) el origen técnico identificado del evento y la metodología utilizada para determinarlo; c) la ubicación, condición operativa y estado de mantenimiento del oleoducto o infraestructura vinculada al evento; d) las bitácoras, reportes internos, avisos a autoridades y comunicaciones institucionales generadas desde la detección del incidente; e) los protocolos de seguridad industrial, contención, limpieza, remediación y notificación que fueron activados; f) las razones por las cuales el evento fue inicialmente comunicado o clasificado bajo hipótesis distintas a la fuga en infraestructura de Pemex; g) las acciones administrativas, laborales, civiles, ambientales o penales promovidas para deslindar responsabilidades; h) las medidas de apoyo, compensación y reparación previstas para comunidades pesqueras, prestadores de servicios turísticos y poblaciones costeras afectadas; y, i) las acciones preventivas que se implementarán para evitar nuevos eventos en la infraestructura petrolera del Golfo de México; 2) solicitar a Petróleos Mexicanos remitir a esta Soberanía, en un plazo no mayor a quince días naturales, un informe técnico, documentado y con versiones públicas de la información que legalmente deba reservarse, que incluya: i) registros de presión, volumen, flujo y operación relacionados con la infraestructura involucrada; ii) bitácoras de mantenimiento, inspección, reparación y atención de emergencias; iii) reportes internos de seguridad industrial y protección ambiental; iv) avisos, comunicaciones o denuncias presentadas ante SEMARNAT, SEMAR, ASEA, PROFEPA, FGR u otras autoridades competentes; v) estimación preliminar de volumen liberado, superficie afectada y dispersión del hidrocarburo; y, vi) contratos, convenios o mecanismos utilizados para labores de contención, limpieza, disposición de residuos y remediación; 3) exhortar a la Semnarnat, a la Secretaría de Marina, a la Agencia de Seguridad, Energía y Ambiente, a la Profepa, a la Comisión Nacional de Áreas Naturales Protegidas y a la Coordinación Nacional de Protección Civil para que, en el ámbito de sus atribuciones, publiquen y actualicen periódicamente información verificable, accesible y georreferenciada sobre la evolución de la contingencia, las playas y zonas costeras afectadas, los resultados del monitoreo ambiental, la fauna atendida, los residuos recolectados, los avances de limpieza y las medidas de restauración ecológica; 4) exhortar a la Agencia de Seguridad, Energía y Ambiente, a la Procuraduría Federal de Protección al Ambiente, al Órgano Interno de Control en Petróleos Mexicanos, a la Secretaría Anticorrupción y Buen Gobierno y, en su caso, a la FGR, para que continúen las investigaciones conducentes y deslinden responsabilidades administrativas, ambientales, civiles o penales que correspondan, sin excluir a ningún ente público o privado involucrado; 5) exhortar al Ejecutivo Federal, a Pemex y a las autoridades federales competentes para que establezcan un programa integral de atención, compensación y reparación para pescadores, prestadores de servicios turísticos y comunidades costeras afectadas por la presencia de hidrocarburos en el Golfo de México, particularmente en Veracruz, Tabasco y Tamaulipas, con criterios de transparencia, oportunidad, suficiencia, participación comunitaria y máxima publicidad; y, 6) exhorta a Pemex y a la Agencia de Seguridad, Energía y Ambiente para que informen sobre las medidas preventivas y correctivas que se implementarán en la infraestructura petrolera del Golfo de México, incluyendo mantenimiento, inspección, monitoreo permanente, sistemas de alerta, controles volumétricos, actualización de protocolos y capacitación del personal responsable de seguridad industrial y protección ambiental.",
-      "ultimo_tramite": "Se turnó a comisiones unidas: Tercera Comisión de Trabajo: Asuntos Económicos (01/06/2026-31/08/2026) de Comisión Permanente. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 06 de mayo de 2026, por acuerdo de la Mesa Directiva.",
-      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 06/05/2026",
-      "asunto_id": "5090973",
-      "seguimiento": "5101282",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5101282&Asunto=5090973",
-      "categorias": [
-        "hidrocarburos",
-        "biodiversidad",
-        "calidad_aire",
-        "residuos"
-      ],
-      "categoria": "hidrocarburos",
-      "categoria_nombre": "Hidrocarburos",
-      "id": "903a2d8b4916",
-      "scrapeado_en": "2026-06-15T18:24:53.854074+00:00"
-    },
-    {
-      "camara_origen": "Cámara de Diputados",
-      "camara_revisora": "Cámara de Senadores",
-      "fecha_presentacion": "2026-05-06",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "titulo": "Que adiciona el artículo 58 Bis a la Ley General de Cambio Climático en materia de presupuestos de carbono y justicia climática intergeneracional.",
-      "presentador": "Dip. Fuensanta Guadalupe Guerrero Esquivel (PRI)",
-      "aspectos": "La iniciativa tiene por objeto determinar que la Estrategia Nacional, el Programa, la Política Nacional de Adaptación, las contribuciones determinadas a nivel nacional y los programas de las entidades federativas deberán incorporar un componente de justicia climática intergeneracional. Destaca de la propuesta el establecer criterios de: 1) trayectoria anual de reducción de emisiones o presupuesto indicativo de carbono, con metas sectoriales verificables; 2) indicadores de adaptación en materia de agua, salud, agricultura, ganadería, biodiversidad, protección civil, infraestructura y asentamientos humanos; 3) evaluación de impacto diferenciado en niñas, niños, adolescentes, jóvenes, personas adultas mayores, personas con discapacidad, pueblos y comunidades indígenas y afromexicanas, comunidades rurales, trabajadores y hogares de menores ingresos; 4) identificación de autoridades responsables, fuentes de financiamiento, plazos de cumplimiento e indicadores públicos de avance; 5) mecanismos de participación pública accesible, previa, informada y culturalmente pertinente, con participación de juventudes, academia, organizaciones sociales y comunidades afectadas; y 6) informe anual de cumplimiento que será remitido al Congreso de la Unión y publicado en formato de datos abiertos.",
-      "ultimo_tramite": "Se turnó a Comisión (es): Cambio Climático y Sostenibilidad de Cámara de Diputados. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 06 de mayo de 2026, por acuerdo de la Mesa Directiva.",
-      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 06/05/2026",
-      "asunto_id": "5090919",
-      "seguimiento": "5095358",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5095358&Asunto=5090919",
-      "categorias": [
-        "agua",
-        "calidad_aire",
-        "cambio_climatico"
-      ],
-      "categoria": "agua",
-      "categoria_nombre": "Agua",
-      "id": "f928d4e004ef",
-      "scrapeado_en": "2026-06-05T16:28:54.558611+00:00"
     }
   ],
   "_meta": {
@@ -10765,6 +10772,6 @@
     "legislatura": "LXVI",
     "total": 500,
     "nuevas": 66,
-    "actualizado": "2026-11-30T03:12:50Z"
+    "actualizado": "2026-11-30T23:49:17Z"
   }
 }
