@@ -1,15 +1,21 @@
 {
  "_meta": {
-  "ultima_actualizacion": "2026-11-30T17:51:07 CDMX",
+  "ultima_actualizacion": "2026-12-01T02:21:55 CDMX",
   "estados_con_actividad": 3,
   "por_estado": {
    "Yucatán": 16,
-   "Colima": 6,
+   "Colima": 5,
    "Durango": 12
   },
   "nota": "Ediciones oficiales recientes raspadas por estado (etapa 1: estados con portal accesible). No es cobertura nacional completa."
  },
  "items": [
+  {
+   "estado": "Yucatán",
+   "fecha": "2026-12-01",
+   "titulo": "Diario Oficial · edición matutina",
+   "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2026/2026-12-01_1.pdf"
+  },
   {
    "estado": "Yucatán",
    "fecha": "2026-11-30",
@@ -201,18 +207,6 @@
    "fecha": "2026-11-11",
    "titulo": "Diario Oficial · edición vespertina",
    "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2026/2026-11-11_2.pdf"
-  },
-  {
-   "estado": "Yucatán",
-   "fecha": "2026-11-10",
-   "titulo": "Diario Oficial · edición matutina",
-   "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2026/2026-11-10_1.pdf"
-  },
-  {
-   "estado": "Colima",
-   "fecha": "2026-11-10",
-   "titulo": "Periódico Oficial del Estado",
-   "url": "https://periodicooficial.col.gob.mx/p/10112026/p26111001.pdf"
   }
  ]
 }
