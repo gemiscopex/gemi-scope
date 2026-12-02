@@ -1,6 +1,30 @@
 {
   "articulos": [
     {
+      "id": "109e6152b2",
+      "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 01 de diciembre de 2026",
+      "fecha": "2026-12-01",
+      "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-01-de-diciembre-de-2026",
+      "fuente": "Presidencia de México — Estenográfica",
+      "categorias": [
+        "agua",
+        "cambio_climatico",
+        "hidrocarburos",
+        "biodiversidad",
+        "uso_suelo",
+        "inversion"
+      ],
+      "fragmentos": [
+        "[13.] Medio ambiente: reforestación y Sembrando Vida, y Áreas Naturales Protegidas.",
+        "Y no estamos hablando aquí de las plantas de generación eléctrica que se han desarrollado, de la inversión histórica en transformación y distribución de electricidad; en obras de agua potable; en nuevas carreteras. No lo estamos tocando aquí, tocamos estos 30 puntos.",
+        "Y el Corredor Biocultural de la Gran Selva Maya, en una alianza estratégica: México, Guatemala y Belice.",
+        "Ah, bueno, en medio ambiente no está el Decreto del Área Natural Protegida del Lago de Texcoco.",
+        "Gracias a la compra de la refinería de Deer Park y a la eficientización de todo el Sistema de Refinación Nacional.",
+        "Apoyo a pequeños productores agrícolas y sembradores, para la captura de carbono y la alimentación sustentable.",
+        "Los recursos públicos se convierten en Programas para el Bienestar, escuelas, hospitales, vivienda, carreteras, obras de agua, trenes y seguridad."
+      ]
+    },
+    {
       "id": "2f83a24b42",
       "titulo": "Versión estenográfica. Conferencia de prensa de la presidenta Claudia Sheinbaum Pardo del 30 de noviembre de 2026",
       "fecha": "2026-11-30",
@@ -8482,8 +8506,8 @@
   ],
   "_meta": {
     "fuente": "Presidencia de México — Estenográficas mañanera",
-    "total": 489,
-    "nuevos_hoy": 6,
-    "actualizado": "2026-12-01T10:22:17Z"
+    "total": 490,
+    "nuevos_hoy": 7,
+    "actualizado": "2026-12-02T08:14:14Z"
   }
 }
