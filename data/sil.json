@@ -1,6 +1,29 @@
 {
   "iniciativas": [
     {
+      "camara_origen": "Cámara de Diputados",
+      "camara_revisora": "Cámara de Senadores",
+      "fecha_presentacion": "2026-12-02",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "titulo": "Que adiciona el artículo 99 de la Ley General de Educación, en materia de detección y reparación de riesgos en la infraestructura escolar.",
+      "presentador": "Dip. Miguel Ángel Guevara Rodríguez (PAN)",
+      "aspectos": "La iniciativa tiene por objeto garantizar la de detección y reparación de riesgos en la infraestructura escolar. Entre lo propuesto destaca: 1) contemplar que cuando la dirección de un plantel educativo detecte o reciba un reporte sobre posibles riesgos para la integridad o la salud de los educandos, del personal docente o administrativo, derivados de daños estructurales, fallas en las instalaciones eléctricas, falta de agua potable u otras condiciones de la infraestructura física educativa, dará aviso inmediato a las autoridades educativas y, según la naturaleza del riesgo y el régimen del plantel, a las autoridades de protección civil, sanitarias o demás instancias competentes; 2) observar que las autoridades educativas deberán activar el procedimiento de atención desde que tengan conocimiento de la situación, ya sea por detección propia o mediante el reporte o aviso correspondiente; 3) establecer que la autoridad educativa competente, en coordinación con las instancias técnicamente competentes, asegurará la inspección del inmueble y la emisión de un diagnóstico técnico inicial dentro de los cinco días hábiles siguientes a aquel en que tenga conocimiento del posible riesgo; 5) señalar que dicho diagnóstico identificará las condiciones observadas, las áreas afectadas, las medidas preventivas que deban adoptarse y, en su caso, los estudios especializados necesarios para determinar el alcance de los daños y las acciones correctivas correspondientes; 6) determinar que cuando exista un riesgo inminente, las autoridades competentes adoptarán de inmediato, en el ámbito de sus atribuciones, las medidas de seguridad necesarias, sin que su ejecución pueda condicionarse a la emisión del diagnóstico; 7) considerar que cuando se determine la necesidad de restringir total o parcialmente el uso del inmueble, las autoridades competentes adoptarán las medidas necesarias para proteger a la comunidad escolar; 8) indicar que la autoridad educativa correspondiente establecerá las alternativas que permitan la continuidad del servicio educativo en condiciones de seguridad, accesibilidad, inclusión y salubridad, considerando las características y necesidades de los educandos y de la comunidad escolar; 9) delimitar que las alternativas deberán considerar las condiciones de traslado y evitar cargas económicas, discriminación o exclusión para las familias; 10) apuntar que confirmada la existencia del riesgo, la autoridad educativa competente registrará y actualizará la información correspondiente en el Sistema Nacional de Información de la Infraestructura Física Educativa y, dentro de los cinco días hábiles siguientes, comunicará a la comunidad escolar y hará pública, mediante dicho Sistema o los medios institucionales disponibles, una síntesis del diagnóstico, las medidas de protección adoptadas, la instancia o particular legalmente responsable de realizar las acciones correctivas y el plazo previsto para su cumplimiento, determinado conforme a la naturaleza, gravedad y alcance de la intervención; 11) convenir que la información deberá difundirse en formatos accesibles, protegiendo los datos personales y aquella cuya divulgación pueda comprometer la seguridad de las personas o del inmueble; y, 12) agregar que la autoridad educativa competente dará seguimiento al cumplimiento de las acciones correctivas y actualizará la información sobre su avance.",
+      "ultimo_tramite": "Se turnó a Comisión (es): Educación de Cámara de Diputados. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Cámara de Diputados del 02 de diciembre de 2026 por acuerdo de la Mesa Directiva.",
+      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 02/12/2026",
+      "asunto_id": "5220684",
+      "seguimiento": "5222306",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5222306&Asunto=5220684",
+      "categorias": [
+        "agua",
+        "calidad_aire"
+      ],
+      "categoria": "agua",
+      "categoria_nombre": "Agua",
+      "id": "bfbdfa4bb4cb",
+      "scrapeado_en": "2026-12-05T00:28:08.551558+00:00"
+    },
+    {
       "camara_origen": "Cámara de Senadores",
       "camara_revisora": "Cámara de Diputados",
       "fecha_presentacion": "2026-12-02",
@@ -62,6 +85,27 @@
       "categoria_nombre": "Forestal",
       "id": "94992bd6e2e7",
       "scrapeado_en": "2026-12-03T19:15:10.347395+00:00"
+    },
+    {
+      "camara_origen": "Cámara de Diputados",
+      "camara_revisora": "Cámara de Senadores",
+      "fecha_presentacion": "2026-12-01",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "titulo": "Que adiciona el artículo 9° de la Ley General de Cambio Climático, en materia de modernización, eficiencia energética y uso de tecnologías sustentables en el alumbrado público.",
+      "presentador": "Dip. Miguel Ángel Sánchez Rivera (MC)",
+      "ultimo_tramite": "Se turnó a Comisión (es): Cambio Climático y Sostenibilidad de Cámara de Diputados. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Cámara de Diputados del 01 de diciembre de 2026 por acuerdo de la Mesa Directiva.",
+      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 01/12/2026",
+      "asunto_id": "5217031",
+      "seguimiento": "5222211",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5222211&Asunto=5217031",
+      "categorias": [
+        "cambio_climatico"
+      ],
+      "categoria": "cambio_climatico",
+      "categoria_nombre": "Cambio Climático",
+      "id": "89153fd3ef57",
+      "scrapeado_en": "2026-12-05T00:27:22.781065+00:00"
     },
     {
       "camara_origen": "Cámara de Diputados",
@@ -129,6 +173,26 @@
       "categoria_nombre": "Energía Renovable",
       "id": "a6446b5b7394",
       "scrapeado_en": "2026-12-02T08:15:55.533645+00:00"
+    },
+    {
+      "camara_origen": "Cámara de Diputados",
+      "fecha_presentacion": "2026-11-25",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "presentador": "Dip. Paulina Rubio Fernández (PAN)",
+      "aspectos": "La legisladora propone exhortar a: 1) la PROFECO a que, durante la crisis del agua en el Área Metropolitana de Guadalajara, implemente un operativo de vigilancia y verificación de precios y tarifas para el acceso del agua potable, tales como el reparto mediante pipas, la venta de garrafones o cualquier otro medio de abastecimiento, a fin de garantizar precios justos, priorizar el derecho humano al agua y proteger los intereses del consumidor.",
+      "ultimo_tramite": "Se turnó a Comisión (es): Economía, Comercio y Competitividad  de Cámara de Diputados. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Cámara de Diputados del 25 de noviembre de 2026 por acuerdo de la Mesa Directiva.",
+      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 25/11/2026",
+      "asunto_id": "5210071",
+      "seguimiento": "5214235",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5214235&Asunto=5210071",
+      "categorias": [
+        "agua"
+      ],
+      "categoria": "agua",
+      "categoria_nombre": "Agua",
+      "id": "e968e2b0721e",
+      "scrapeado_en": "2026-12-05T00:28:06.005210+00:00"
     },
     {
       "camara_origen": "Cámara de Diputados",
@@ -10709,75 +10773,13 @@
       "categoria_nombre": "Forestal",
       "id": "7b9b2f58e0b1",
       "scrapeado_en": "2026-05-26T17:26:06.164205+00:00"
-    },
-    {
-      "camara_origen": "Comisión Permanente",
-      "fecha_presentacion": "2026-05-13",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "presentador": "Sen. Jesús Lucía Trasviña Waldenrath (Morena)",
-      "aspectos": "La legisladora propone exhortar: 1) a la Semarnat, a la Profepa y a la Conagua para que realicen de manera inmediata inspecciones técnicas, ambientales e hidrológicas en el Estero de San José del Cabo, Baja California Sur, a fin de verificar la legalidad de las obras, trabajos de instalación de tubería, extracción, conducción o desfogue de agua y cualquier intervención que pudiera estar afectando el ecosistema, sus humedales y las zonas de anidación de especies protegidas; 2) la Profepa para que, de acreditarse posibles afectaciones ambientales o riesgos inminentes al ecosistema del Estero de San José del Cabo, imponga de manera inmediata las medidas de seguridad y suspensión correspondientes conforme a la legislación ambiental vigente; 3) a la Semarnat para que informe públicamente si las obras y actividades denunciadas cuentan con autorización de impacto ambiental, cambio de uso de suelo, permisos hidráulicos o cualquier otra autorización federal aplicable; 4) al gobierno de Baja California Sur y al Ayuntamiento de Los Cabos a fortalecer las acciones de protección ecológica, conservación y restauración del Estero de San José del Cabo, garantizando la protección integral de las especies endémicas y migratorias que habitan en la zona; 5) a las autoridades ambientales competentes, tanto estatales y municipales del Estado de Baja California Sur, a revisar el estado actual del polígono de protección ambiental del Estero de San José del Cabo y, en su caso, transparentar cualquier modificación, reducción o alteración realizada al mismo; y, 6) a las autoridades federales, estatales y municipales a garantizar la participación ciudadana, científica y de organizaciones ambientalistas en cualquier proceso de evaluación relacionado con proyectos u obras que puedan impactar el Estero de San José del Cabo.",
-      "ultimo_tramite": "Se turnó a Comisión (es): Tercera Comisión de Trabajo: Asuntos Económicos (01/06/2026-31/08/2026) de Comisión Permanente. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 13 de mayo de 2026, por acuerdo de la Mesa Directiva.",
-      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 13/05/2026",
-      "asunto_id": "5092924",
-      "seguimiento": "5101402",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5101402&Asunto=5092924",
-      "categorias": [
-        "agua",
-        "biodiversidad",
-        "deforestacion"
-      ],
-      "categoria": "agua",
-      "categoria_nombre": "Agua",
-      "id": "4c0a06030a94",
-      "scrapeado_en": "2026-06-18T20:26:16.345676+00:00"
-    },
-    {
-      "camara_origen": "Comisión Permanente",
-      "fecha_presentacion": "2026-05-13",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "presentador": "Dip. Alejandra Chedraui Peralta (PVEM)",
-      "aspectos": "La legisladora propone exhortar a los Ayuntamientos que integran las 92 metrópolis en el país 48 zonas metropolitanas, 22 metrópolis municipales y 22 zonas conurbadas que, en el ámbito de sus atribuciones, consideren la incorporación en sus Reglamentos Interiores de las Comisiones Edilicias la creación de una Comisión en materia de Cambio Climático y Sostenibilidad, con el objeto de fortalecer la atención, implementación y seguimiento de los principios, políticas y lineamientos previstos en la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, contribuyendo así a la consolidación de una gobernanza metropolitana eficaz, coordinada y sostenible.",
-      "ultimo_tramite": "Se turnó a Comisión (es): Tercera Comisión de Trabajo: Asuntos Económicos (07/01/2026-31/01/2026) de Comisión Permanente. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 13 de mayo de 2026, por acuerdo de la Mesa Directiva.",
-      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 13/05/2026",
-      "asunto_id": "5093032",
-      "seguimiento": "5101442",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5101442&Asunto=5093032",
-      "categorias": [
-        "cambio_climatico"
-      ],
-      "categoria": "cambio_climatico",
-      "categoria_nombre": "Cambio Climático",
-      "id": "3452eee6f4e8",
-      "scrapeado_en": "2026-06-15T18:23:29.894637+00:00"
-    },
-    {
-      "camara_origen": "Comisión Permanente",
-      "fecha_presentacion": "2026-05-13",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "presentador": "Dip. Fernando Jorge Castro Trenti (Morena)",
-      "aspectos": "El legislador propone exhortar a la Secretaría de Medio Ambiente y Recursos Naturales, a la Secretaría de Turismo y a la Secretaría de Marina que, en el ámbito de sus respectivas competencias, fortalezcan las acciones de inspección, vigilancia y verificación en las zonas de observación de ballenas, a fin de combatir las prácticas de -turismo pirata-, garantizar la seguridad de los turistas y asegurar el cumplimiento de la NOM-131-SEMARNAT-201 O, que establece lineamientos y especificaciones; para el desarrollo de actividades de observación de ballenas, relativas a su\nprotección y la conservación de su hábitat.",
-      "ultimo_tramite": "Se turnó a Comisión (es): Tercera Comisión de Trabajo: Asuntos Económicos (07/01/2026-31/01/2026) de Comisión Permanente. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 13 de mayo de 2026, por acuerdo de la Mesa Directiva.",
-      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 13/05/2026",
-      "asunto_id": "5093054",
-      "seguimiento": "5101448",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5101448&Asunto=5093054",
-      "categorias": [
-        "biodiversidad"
-      ],
-      "categoria": "biodiversidad",
-      "categoria_nombre": "Biodiversidad",
-      "id": "5945c5d1647b",
-      "scrapeado_en": "2026-06-15T18:23:51.800942+00:00"
     }
   ],
   "_meta": {
     "fuente": "SIL — Sistema de Información Legislativa (Gobernación)",
     "legislatura": "LXVI",
     "total": 500,
-    "nuevas": 0,
-    "actualizado": "2026-12-04T19:27:54Z"
+    "nuevas": 68,
+    "actualizado": "2026-12-05T00:34:05Z"
   }
 }
