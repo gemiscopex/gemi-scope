@@ -1,5 +1,20 @@
 [
   {
+    "id": "069bf585a181",
+    "titulo": "ICA, Techint e IDINSA construirán las centrales de ciclo combinado de Guadalajara, Altamira y Mazatlán",
+    "url": "https://energiaadebate.com/ica-techint-e-idinsa-construiran-las-centrales-de-ciclo-combinado-de-guadalajara-altamira-y-mazatlan/",
+    "fuente": "Energia a Debate",
+    "resumen": "Las empresas ICA, Techint e IDINSA serán las encargadas de desarrollar las centrales de generación eléctrica de ciclo combinado a realizarse en los estados de Jalisco, Tamaulipas y Sinaloa que en conjunto agregarán 1,538 megawatts (MW) netos de capacidad instalada al Sistema Eléctrico Nacional (SEN). La Comisión Federal de Electricidad (CFE) informó el lunes de […]",
+    "fecha_publicacion": "2026-12-08T05:57:58Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": "Jalisco",
+    "scrapeado_en": "2026-12-08T07:21:44.880039+00:00"
+  },
+  {
     "id": "958996b7ed02",
     "titulo": "Lago de Pátzcuaro recobra vida: Se recuperan 500 hectáreas de la emergencia ambiental",
     "url": "https://www.elfinanciero.com.mx/estados/2026/12/07/lago-de-patzcuaro-recobra-vida-se-recuperan-500-hectareas-de-la-emergencia-ambiental/",
@@ -1341,6 +1356,22 @@
     ],
     "estado": "Morelos",
     "scrapeado_en": "2026-12-06T18:50:28.966280+00:00"
+  },
+  {
+    "id": "b77a6c69b5d9",
+    "titulo": "Precio del Gas LP en Oaxaca esta semana: cuánto cuesta el cilindro de 20 y 30 kilos",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0J5aDhxNTQ1U3hwR3dIOXFqOF8wVnFqbW4xZ05ZNHdPb2U3MVJDN3hieGpjbVdlMjVFZThkY1h1SnZMTU5sRWdxTGlBV0tkVzdCTi1Fb1NnanhlUTdBNFl4Z1p1UEdtT29BcWM1TlFRanc3M3dQQXJLd2J3R2RoaWdYYVVIOUxlanlpRUZmZXVCX2VLeEYtY1pHd1lJYlZLR0RWZHkzU3V2UjVobVFtOVRHSkt6NVZhdWU1V2JXTkdfV00?oc=5",
+    "fuente": "El Heraldo Oaxaca",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-06T17:00:00Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": "Oaxaca",
+    "scrapeado_en": "2026-12-08T07:22:00.696981+00:00"
   },
   {
     "id": "4cb49b7ea507",
@@ -9392,37 +9423,5 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-02T17:10:19.587660+00:00"
-  },
-  {
-    "id": "b147448f2456",
-    "titulo": "CSP: Récord de refinación de PEMEX; logra 1.44 millones de barriles diarios",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOelczU0tycWxnLWpEMDdyblFSVHhCNlVaYVF2LVhsZ2hsZ0gzM0hJNGY2WlhKWE5HeHY4Nnp2VzVGOEVobWQ4MXMxdUNfMWdvb3FyVExSSW4zVExrS3JXVjhnUS1hb3ROQ0d4VG9weEItU3dFelNVWlZ6U0c2UUNyc2VTMlpyWk4wMFU5SEtjYUNiN2pOTk1tS0phN01CVXRTeVcxT3V4WUNMdmhPZUxPSXZrVGxadWRnV1VDaG13?oc=5",
-    "fuente": "El Independiente",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-11-30T07:30:00Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-02T17:10:19.595100+00:00"
-  },
-  {
-    "id": "3016bb485030",
-    "titulo": "Obras de Pemex fortalecen soberanía energética de México: Sheinbaum",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQal9hVWxycGpBaU5rMVU4R3o5MGhuejZKZ09fSmdwOWtkbmNPdnNkeUJtSUtsZTVjUWlQT1NwTW44c3NTQTdwV1VaeWpTRll3OXFXbGd2QU5XNUprdE56ZG9GMWt1bGJGc1VmU1NaamtrMEc4V0VhV2ctd0RCOGpkcU9JSVNjeUI0TDRTNWd3OTA3bTJtV19GTA?oc=5",
-    "fuente": "La Jornada Zacatecas",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-11-30T07:24:23Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-03T19:09:59.281313+00:00"
   }
 ]
