@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "ultima_actualizacion": "2026-12-06T21:10:52 CDMX",
+  "ultima_actualizacion": "2026-12-07T18:15:11 CDMX",
   "estados_con_actividad": 3,
   "por_estado": {
    "Yucatán": 16,
@@ -11,10 +11,16 @@
  },
  "items": [
   {
+   "estado": "Yucatán",
+   "fecha": "2026-12-07",
+   "titulo": "Diario Oficial · edición matutina",
+   "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2026/2026-12-07_1.pdf"
+  },
+  {
    "estado": "Durango",
    "fecha": "2026-12-06",
    "titulo": "Periódico Oficial No. 98",
-   "url": "https://transp23.s3.amazonaws.com/periodico_oficial/2026/98-normal-2026_20261204152753.pdf"
+   "url": "https://transp23.s3.amazonaws.com/periodico_oficial/2026/98-normal-2026_20261207090206.pdf"
   },
   {
    "estado": "Durango",
@@ -213,12 +219,6 @@
    "fecha": "2026-11-18",
    "titulo": "Diario Oficial · edición matutina",
    "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2026/2026-11-18_1.pdf"
-  },
-  {
-   "estado": "Yucatán",
-   "fecha": "2026-11-17",
-   "titulo": "Diario Oficial · edición matutina",
-   "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2026/2026-11-17_1.pdf"
   }
  ]
 }
