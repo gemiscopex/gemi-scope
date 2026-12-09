@@ -1,5 +1,20 @@
 [
   {
+    "id": "e1ecc0d5525e",
+    "titulo": "Guerra en Irán obliga a ‘flota fantasma’ a transportar petróleo legal por el estrecho de Ormuz",
+    "url": "https://www.elfinanciero.com.mx/mundo/2026/12/08/guerra-en-iran-obliga-a-flota-fantasma-a-transportar-petroleo-legal-por-el-estrecho-de-ormuz/",
+    "fuente": "El Financiero",
+    "resumen": "La guerra en Irán elevó los costos de cruzar el estrecho de Ormuz y abrió una oportunidad de negocio para los buques de la 'flota fantasma'.",
+    "fecha_publicacion": "2026-12-09T04:15:10Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-09T06:18:18.744243+00:00"
+  },
+  {
     "id": "36404cb8e925",
     "titulo": "Doble Hoy No Circula y contingencia se mantienen hasta el miércoles en CDMX y Edomex: Estos autos no salen",
     "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/08/doble-hoy-no-circula-en-cdmx-y-edomex-miercoles-9-de-diciembre-de-2026-que-autos-no-salen-source-ia/",
@@ -73,6 +88,22 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-09T03:02:39.568182+00:00"
+  },
+  {
+    "id": "739721e04f31",
+    "titulo": "Profepa multa con 900 mil pesos a termoeléctrica de CFE en Coahuila por incumplimientos ambientales",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSGlzRi1SY2p0V0tfU0ZFQ2ZZUVg2Yk4wTjhTaGhjbFRHaWFUbEZxeng1dmRZVmp5YmdLRFN1MmhPWDhkS3NHcnBWS0hoWG9ZeWlaOEUxV2lrWWJIWFNGUmowQnA2QU9WS3FZR1poMVhfSXVtZW9qQ1lGSVd1cW9DeXRQdmZKRUVXT09jeXRqb0VzZkRHcUFRUVRRTldmb0kyeldycjhGQzJKajVmaDRscUgyaTU1aUhsQ3JyRWc4YmdMY1R2MDhBc2RLaTZHNWdXdnBLY3dOU2psV2c?oc=5",
+    "fuente": "ContraRéplica",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-09T01:11:52Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": "Coahuila",
+    "scrapeado_en": "2026-12-09T06:18:31.338974+00:00"
   },
   {
     "id": "277db06aec68",
@@ -503,6 +534,21 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-08T22:01:43.307203+00:00"
+  },
+  {
+    "id": "2687e54535f5",
+    "titulo": "La contingencia ambiental se mantiene en CDMX y Edomex; estos autos no circulan hoy martes 8 de diciembre",
+    "url": "",
+    "fuente": "Expansion",
+    "resumen": "Los automovilistas deberán esperar al reporte de la tarde para saber si podrán circular con normalidad el miércoles en el Valle de México.",
+    "fecha_publicacion": "2026-12-08T16:26:50Z",
+    "categoria": "calidad_aire",
+    "categoria_nombre": "Calidad del Aire",
+    "categorias": [
+      "calidad_aire"
+    ],
+    "estado": "Ciudad de Mexico",
+    "scrapeado_en": "2026-12-09T06:18:18.720487+00:00"
   },
   {
     "id": "0e0649bcdd26",
@@ -9346,52 +9392,5 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-01T10:19:33.114043+00:00"
-  },
-  {
-    "id": "21fa6d977b78",
-    "titulo": "Pemex detiene operaciones en refinería de Salina Cruz tras sismo de magnitud 6.8",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81cEhaRVp1T1VPZU5SRHlRamdKSWxjVi1SOVl3X2x3bmozWUxsdEVMV2dlcW9YSWxJekw5MjlYVlgxcWtIdWZIdXMtTFNxTWtHWUcyMi1JRnE1cTlrSU5hMllnYUtxNVlzS0FDcF9ZNHdhMXc?oc=5",
-    "fuente": "Periódico Síntesis",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-11-30T16:23:17Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-01T10:19:32.202872+00:00"
-  },
-  {
-    "id": "d80644c8c76b",
-    "titulo": "Historias sobre la conservación del felino más grande de América: el jaguar",
-    "url": "https://es.mongabay.com/specials/2026/11/historias-sobre-la-conservacion-del-felino-mas-grande-de-america-el-jaguar/",
-    "fuente": "Mongabay Latam",
-    "resumen": "A propósito del Día Internacional del Jaguar, que se celebra cada año el 29 de noviembre, resulta más que pertinente recordar la importancia de proteger al felino más grande de América y los territorios que necesita para sobrevivir. En Colombia, México, Honduras y Bolivia se desarrollan iniciativas que buscan garantizar su conservación: desde reducir los conflictos entre […]",
-    "fecha_publicacion": "2026-11-30T16:16:01Z",
-    "categoria": "biodiversidad",
-    "categoria_nombre": "Biodiversidad",
-    "categorias": [
-      "biodiversidad"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-11-30T23:36:24.566851+00:00"
-  },
-  {
-    "id": "9762f6d90f73",
-    "titulo": "¡Alarma en refinería de Pemex! Suspenden operaciones en Salina Cruz tras sismo de 6.8",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTksycmtiTmdTVzZvX29LTkFQRkRHMVNzb2V5QUdsVG54cGJHaWtpbjdkdnpxd3NkSTdoNzJFLW41c3ZMdC1FOU5xRzlUYlpOWno3Q29uYnBwZFhlVXpPOHl2STJhVXpvMVVKVXFwRXgyMkJxbk83SEJoc1M5VlNHVGY3eEFRbmM5MTlQOTFqb0ZTa2wyQ1V4d3NET3FrN1NhZVZkbmVKMjFyMTFOcEo5dGpTT21rVEpOSjNZNHkwYUdHeW52elE?oc=5",
-    "fuente": "https://www.elmonitoredomex.com/",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-11-30T16:06:40Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-01T10:19:32.213107+00:00"
   }
 ]
