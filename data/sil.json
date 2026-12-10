@@ -10414,6 +10414,28 @@
       "scrapeado_en": "2026-06-09T16:28:47.527278+00:00"
     },
     {
+      "camara_origen": "Cámara de Diputados",
+      "camara_revisora": "Cámara de Senadores",
+      "fecha_presentacion": "2026-05-21",
+      "legislatura": "LXVI",
+      "periodo": "2do Receso",
+      "titulo": "Que adiciona un párrafo al artículo 4° de la Constitución Política de los Estados Unidos Mexicanos.",
+      "presentador": "Dip. Guillermo Rafael Santiago Rodríguez (Morena)",
+      "aspectos": "La iniciativa tiene por objeto establecer que toda persona tendrá derecho al acceso al servicio público de energía eléctrica en forma suficiente, continua, segura, sustentable y asequible para el ejercicio de una vida digna.\n\nEntre lo propuesto destaca: 1) determinar que el Estado garantizará y la ley definirá las bases, apoyos y modalidades para la prestación universal del servicio público de electricidad, con la concurrencia de la Federación, las entidades federativas, los municipios y la participación de la ciudadanía, incluyendo el suministro a los centros de población y asentamientos humanos, regulares e irregulares, mediante la red pública o los mecanismos alternativos que resulten técnicamente viables; 2) apuntar que tratándose de asentamientos humanos ubicados en áreas naturales protegidas o zonas de conservación ecológica, el suministro se realizará preferentemente mediante fuentes de energía renovable y mecanismos de bajo impacto ambiental; y, 3) indicar que el ejercicio de este derecho no podrá condicionarse a la situación jurídica de la vivienda o del asentamiento humano en que se encuentre la persona.",
+      "ultimo_tramite": "Se turnó a Comisión (es): Puntos Constitucionales  de Cámara de Diputados. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 21 de mayo de 2026, por acuerdo de la Mesa Directiva.",
+      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 21/05/2026",
+      "asunto_id": "5094645",
+      "seguimiento": "5097388",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5097388&Asunto=5094645",
+      "categorias": [
+        "energia_renovable"
+      ],
+      "categoria": "energia_renovable",
+      "categoria_nombre": "Energía Renovable",
+      "id": "dfd28c0a9b41",
+      "scrapeado_en": "2026-12-10T07:20:36.702169+00:00"
+    },
+    {
       "camara_origen": "Comisión Permanente",
       "fecha_presentacion": "2026-05-21",
       "legislatura": "LXVI",
@@ -10748,33 +10770,13 @@
       "categoria_nombre": "Residuos",
       "id": "01cf76812a72",
       "scrapeado_en": "2026-05-28T17:35:29.719213+00:00"
-    },
-    {
-      "camara_origen": "Comisión Permanente",
-      "fecha_presentacion": "2026-05-21",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "presentador": "Congreso de Chihuahua",
-      "aspectos": "El Congreso de Chihuahua propone exhortar al Congreso de la Unión, a la Secretaría de Energía en su carácter de autoridad reguladora y supervisora de los sectores eléctrico y e hidrocarburos; a la Comisión Nacional de Energía, así como a la Secretaría de Agricultura y Desarrollo Rural, para que, en el ámbito de sus atribuciones: a) analicen y promuevan las adecuaciones normativas para reconocer la conservación post-cosecha mediante refrigeración, como parte integral del proceso productivo primario, permitiendo su migración de tarifas industriales a tarifas de estímulo agrícola; b)2. Evalúen la viabilidad de establecer convenios de regularización o programas de apoyo específicos para atender el endeudamiento de 200 millones de pesos que asfixia al sector frutícola de Chihuahua, considerando las fallas en el suministro que han agravado dicha situación; y, 3) diseñen e implementen políticas públicas que garanticen condiciones de equidad energética, fortaleciendo la competitividad del sector agroalimentario nacional y protegiendo la seguridad alimentaria.",
-      "ultimo_tramite": "Se turnó a Comisión (es): Agricultura de Cámara de Senadores. Dictamina.",
-      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 21/05/2026",
-      "asunto_id": "5094179",
-      "seguimiento": "5095406",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5095406&Asunto=5094179",
-      "categorias": [
-        "hidrocarburos"
-      ],
-      "categoria": "hidrocarburos",
-      "categoria_nombre": "Hidrocarburos",
-      "id": "af3a61b9e183",
-      "scrapeado_en": "2026-05-28T17:36:13.688949+00:00"
     }
   ],
   "_meta": {
     "fuente": "SIL — Sistema de Información Legislativa (Gobernación)",
     "legislatura": "LXVI",
     "total": 500,
-    "nuevas": 68,
-    "actualizado": "2026-12-10T01:16:47Z"
+    "nuevas": 67,
+    "actualizado": "2026-12-10T07:27:27Z"
   }
 }
