@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-09T01:28 CDMX",
+  "actualizado": "2026-12-09T20:34 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -166,18 +166,18 @@
   ],
   "Medio Ambiente": [
    {
+    "titulo": "Alertamiento sobre fenómenos naturales (2026)",
+    "org": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+    "fecha": "2026-12-09",
+    "url": "https://www.datos.gob.mx/dataset/alertamiento_fenomenos_naturales_2026",
+    "recursos": 11
+   },
+   {
     "titulo": "Proyectos productivos de la población rural de la Secretaría de Desarrollo Social (SEDESOL)",
     "org": "Secretaría de Desarrollo Social (SEDESOL)",
     "fecha": "2026-11-27",
     "url": "https://www.datos.gob.mx/dataset/proyectos_productivos_poblacion_rural_sedesol",
     "recursos": 1
-   },
-   {
-    "titulo": "Alertamiento sobre fenómenos naturales (2026)",
-    "org": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
-    "fecha": "2026-11-20",
-    "url": "https://www.datos.gob.mx/dataset/alertamiento_fenomenos_naturales_2026",
-    "recursos": 9
    },
    {
     "titulo": "Acciones de inspección en materia industrial",
@@ -189,32 +189,32 @@
   ],
   "Energía": [
    {
-    "titulo": "Precios de Nodos Distribuidos, Mercado de Tiempo Real, Sistema Interconectado Baja California, 2020",
+    "titulo": "Precios Marginales Locales, Mercado de Día en Adelanto, Sistema Baja California, 2026",
     "org": "Centro Nacional de Control de Energía (CENACE)",
-    "fecha": "2026-04-03",
-    "url": "https://www.datos.gob.mx/dataset/pnd_mtr_sistema_interconectado_baja_california_2020",
-    "recursos": 24
+    "fecha": "2026-12-09",
+    "url": "https://www.datos.gob.mx/dataset/pml_mda_baja_california_2026",
+    "recursos": 6
    },
    {
-    "titulo": "Precios de Nodos Distribuidos, Mercado de Día en Adelanto, Sistema Interconectado Baja California Sur, 2020",
+    "titulo": "Plan de Apertura de Datos CENACE",
     "org": "Centro Nacional de Control de Energía (CENACE)",
-    "fecha": "2026-04-02",
-    "url": "https://www.datos.gob.mx/dataset/pnd_mda_sistema_interconectado_baja_california_sur_2020",
-    "recursos": 24
+    "fecha": "2026-12-09",
+    "url": "https://www.datos.gob.mx/dataset/plan_apertura_datos_cenace",
+    "recursos": 1
    },
    {
-    "titulo": "Precios de Nodos Distribuidos, Mercado de Tiempo Real, Sistema Interconectado Baja California Sur, 2020",
+    "titulo": "Precios Marginales Locales, Mercado de Día en Adelanto, Sistema Baja California Sur, 2026",
     "org": "Centro Nacional de Control de Energía (CENACE)",
-    "fecha": "2026-04-01",
-    "url": "https://www.datos.gob.mx/dataset/pnd_mtr_sistema_interconectado_baja_california_sur_2020",
-    "recursos": 24
+    "fecha": "2026-12-09",
+    "url": "https://www.datos.gob.mx/dataset/pml_mda_baja_california_sur_2026",
+    "recursos": 3
    },
    {
-    "titulo": "Precios de Nodos Distribuidos, Mercado de Día en Adelanto, Sistema Interconectado Baja California, 2020",
+    "titulo": "Precios de Nodos Distribuidos, Mercado de Día en Adelanto, Sistema Baja California Sur, 2026",
     "org": "Centro Nacional de Control de Energía (CENACE)",
-    "fecha": "2026-03-31",
-    "url": "https://www.datos.gob.mx/dataset/pnd_mda_sistema_interconectado_baja_california_2020",
-    "recursos": 24
+    "fecha": "2026-12-09",
+    "url": "https://www.datos.gob.mx/dataset/pnd_mda_sistema_interconectado_baja_california_sur_2026",
+    "recursos": 3
    },
    {
     "titulo": "Actividades que derivan de la Exploración de hidrocarburos. Pozos (2026)",
