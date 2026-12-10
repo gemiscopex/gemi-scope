@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-09T20:34 CDMX",
+  "actualizado": "2026-12-10T05:03 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -189,6 +189,13 @@
   ],
   "Energía": [
    {
+    "titulo": "Precios Marginales Locales, Mercado de Día en Adelanto, Sistema Interconectado Nacional, 2026",
+    "org": "Centro Nacional de Control de Energía (CENACE)",
+    "fecha": "2026-12-10",
+    "url": "https://www.datos.gob.mx/dataset/pml_mda_sin_2026",
+    "recursos": 6
+   },
+   {
     "titulo": "Precios Marginales Locales, Mercado de Día en Adelanto, Sistema Baja California, 2026",
     "org": "Centro Nacional de Control de Energía (CENACE)",
     "fecha": "2026-12-09",
@@ -207,13 +214,6 @@
     "org": "Centro Nacional de Control de Energía (CENACE)",
     "fecha": "2026-12-09",
     "url": "https://www.datos.gob.mx/dataset/pml_mda_baja_california_sur_2026",
-    "recursos": 3
-   },
-   {
-    "titulo": "Precios de Nodos Distribuidos, Mercado de Día en Adelanto, Sistema Baja California Sur, 2026",
-    "org": "Centro Nacional de Control de Energía (CENACE)",
-    "fecha": "2026-12-09",
-    "url": "https://www.datos.gob.mx/dataset/pnd_mda_sistema_interconectado_baja_california_sur_2026",
     "recursos": 3
    },
    {
