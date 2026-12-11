@@ -1,11 +1,21 @@
 {
  "_meta": {
-  "actualizado": "2026-12-11T03:45:49Z",
+  "actualizado": "2026-12-11T08:45:21Z",
   "fuente": "Prensa nacional y local vía Google News",
   "nota": "Capa de prensa (Beta). Detección de restricciones a la venta de alcohol. La vigencia exacta se confirma en el bando o periódico oficial de cada plaza.",
   "total": 200
  },
  "eventos": [
+  {
+   "id": "e0cd4f03d758",
+   "titulo": "Festival de la Luz 2026: Municipalidad de San José anuncia ley seca y estos serán los sectores afectados",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORU82NUhHR2lqRHZ5V2kxQTdPZUVkM3Vjc1hYRFlma2pfNDFzS3R2UnZIdEI0cktxQzdCRjNDajdzRFNhYmswOGNPX09MeGtlZHljRHpVaE4xbkV6VjRTNkRETUZJRUZNeTZ0eFFMaDU3UlhQT2tyNGpENF8xYlNJcFh2dFZCaUhuUEJrWlE1Y1pZdHNnWnI1UE0zTGhjZmZGdERRb2JXbDhpS0JaLVhVOQ?oc=5",
+   "fuente": "La Nación Costa Rica",
+   "fecha_publicacion": "2026-12-11T03:46:57Z",
+   "estado": "",
+   "ambito": "Municipal",
+   "motivo": "Otro"
+  },
   {
    "id": "6ae5b4aa4997",
    "titulo": "¡ATENCIÓN! Hay Ley Seca en CDMX: Alcaldías donde no se pueden vender bebidas alcohólicas a partir de HOY",
@@ -1917,6 +1927,16 @@
    "motivo": "Otro"
   },
   {
+   "id": "665839254781",
+   "titulo": "Ley Seca del 13 al 21 de octubre en CDMX: ¿Qué alcaldía será afectada y en qué horario?",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNHhPamhtSmJicmpsVG1tYmhMUUlNOXRYd1oxWURXVjRNZjhTTU9PcERlUnp5am5GbFVUSkgzQTJWYXJST3BPVGpDN1ZBZVdfZUh3cExZZWcwQ0VmRGN5OVF4TmxBZDFlNUNwNkl1RE8xaTJ6UU81WXI1b1lFQ0Nyc29ZaDRCYzNFRWVWUWdDUHN3eFg0c2h4RjdqNDhnem9Qajk3b3ZqaTduZ09aX3ZaaDVJMTU5VlQ0SmhmYzVlZlRxcDZ5NTc0N0xxcGN5MFh1UF83dTloUdIB3AFBVV95cUxQS1pmN0NVaG1RNnlyaEplU1NiWk9GcWItcnpxTlRDMkxaSWZobTNPSGpWYVJRNGhxS1Rmb0NhU3ZlTy1EWW9SSWhHNm52c0Y4eThNb2pndlR1ZzFMRUVkVkt1NUtONlNfQ0pyX1lmLV9scnd2RnBKMnFGQmM1aGxfbVJGSHZnTllEVUpnbExhNnJLTjJORFlnaHRuLTF0N2xJdHVuWEJ2XzhuTVpPQ3ZKZFRsdW5mODJOa3QxdThlaXJ1UU5RYUNSc0dXUTlFYkhlYjF6cEpQLWxVTnY5?oc=5",
+   "fuente": "Radio Fórmula",
+   "fecha_publicacion": "2026-10-12T07:00:00Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Otro"
+  },
+  {
    "id": "0e7a38799698",
    "titulo": "Huracán ‘Simón’: Nayarit activa la Ley Seca y cierra todas sus playas; estos municipios están en alerta",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWmthWXlybDJDRjVrTVdtelQ5X1RfSDdrQUJZMVpzd05pdXNMZ1VMeFc0R05MVXNZdFdxZ2toWDRrTUEyZmxTSnYzWXR1cnVxd1Q3eG1xd2dlWFRxbVZwcy1GY0JONlUtWXhzZ2VHQ3hNX2xUTmlkVlVweWRFbXRHRU9mTlBreWUtaU5fYVUwejZNeFJCX2xleUlIWGpDTm5qT0g3TFFIMmpBZXpOdmlPc2k3ZUtFdG41VTRzR0Q1Y09JZTAtTDVvYkV4SFBrOE4ydjZGZFByb1FfbTZBWFZxbndR?oc=5",
@@ -1985,26 +2005,6 @@
    "estado": "Nayarit",
    "ambito": "Municipal",
    "motivo": "Emergencia"
-  },
-  {
-   "id": "df343516c7ef",
-   "titulo": "Ley Seca en Xochimilco octubre y noviembre 2026: a qué pueblo le toca cada fin de semana",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNHY5Ti1PVVZEdWVId09tM2J5dFAzeEtJS08wbWR6M3Y5M2RBY2pocXpJLTktTURobjBVbktWYW9hYS1oWXZyZjkydXU1eUg2OHBZWGVyMEM1THplb1k2VTEybUN3ZzZhMHBKLVNMeGNaUDBpTmwwQmYyTFZaNnY1STJBMmFoVlI1aFNycUVQNzhJLW1iWUp4aTBWcHlIa3JsR0F2T1ViSnV4a0dGMk9LUWlRd0w3bW12RGwtWmxacnNBTjEtQ2d3Ng?oc=5",
-   "fuente": "Fábrica de Periodismo",
-   "fecha_publicacion": "2026-10-09T16:14:10Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Otro"
-  },
-  {
-   "id": "6ca318cb04eb",
-   "titulo": "Habrá multa de hasta 293 mil pesos para los comerciantes de México que vendan alcohol durante la restricción obligada por la Ley Seca",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQeVlYcjVmRWZ1azhFYzEyR01wZHR2cHYzVTIwNEJqUHpHWkZjNUxqd01YM3djcjktMXVXdUZqM0VjaW5US0R5R0U0SjR4dUtPdzN1VDNiV3J1bmJBeFBHUUY3TGlIX002MGs5allVVnZNSG9wOEh2Nmp6cmU1WHFNYmw5dm5hREhDLXJia0tuWjg4Q0t4NUFhTkpscE80elhTNnNCWHpmbTZXcS1JZEppcWt4YTRaRnhPbVlQZXNzcGFuZ2ZRX0tTTFFKSlFIR2ZrQnZ1cFBTRHFMY3VVTFdFUGl4NWZYVUlMQzFocjB6ejl5enJLZWpha1NMTk5uRzZYdm1jbTcyYlRMQVNaeElBWlNn0gGsAkFVX3lxTE5XNzhaS1NOTmw2R3Y3SWhyMHBkLS04LWU2NElQTXFLbTExR2J0NHRVYURrLUhyQjNCN2lkYjg5NWw4NTUwSm1VVlRvSEFxb2Vlam9JcVVGZmZZV0NRQVpXQ1lwSktJM2tvYm0tYkR6cmRpdmMxQjNKUlJPMFdDYXlSUG5VTWowbjk4aDhBbWprMmhlQWswUHctNV9BcEVKSWdCQnk4NDlZVnU5LXllNXIxblJBSTNqT19nUVRXV2hiSkdsZ05xZklyUVhzV2NLRTBjTExQYVZiNW5aZXZ2cXVySEtIbUgyQ3dZSzJ5LUVtd3pjaUFSU1o4dVl3VWpoa1ROakxPbEhKVnpNUTJycFdySDJ2VkVRQ1ZIbWFnamdBdk9RQlJ5WTJwZVpqQw?oc=5",
-   "fuente": "El Cronista",
-   "fecha_publicacion": "2026-10-08T16:53:40Z",
-   "estado": "",
-   "ambito": "Municipal",
-   "motivo": "Otro"
   }
  ]
 }
