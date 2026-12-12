@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-11T05:56 CDMX",
+  "actualizado": "2026-12-11T23:21 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -168,7 +168,7 @@
    {
     "titulo": "Resumen del Diario Oficial de la Federación (DOF)",
     "org": "Servicio Nacional de Sanidad, Inocuidad y Calidad Agroalimentaria (SENASICA)",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-12",
     "url": "https://www.datos.gob.mx/dataset/resumen_diario_oficial_federacion_dof",
     "recursos": 2
    },
@@ -196,24 +196,24 @@
     "recursos": 9
    },
    {
+    "titulo": "Precios Marginales Locales, Mercado de Día en Adelanto, Sistema Baja California, 2026",
+    "org": "Centro Nacional de Control de Energía (CENACE)",
+    "fecha": "2026-12-11",
+    "url": "https://www.datos.gob.mx/dataset/pml_mda_baja_california_2026",
+    "recursos": 9
+   },
+   {
+    "titulo": "Precios Marginales Locales, Mercado de Día en Adelanto, Sistema Baja California Sur, 2026",
+    "org": "Centro Nacional de Control de Energía (CENACE)",
+    "fecha": "2026-12-11",
+    "url": "https://www.datos.gob.mx/dataset/pml_mda_baja_california_sur_2026",
+    "recursos": 9
+   },
+   {
     "titulo": "Precios de Nodos Distribuidos, Mercado de Día en Adelanto, Sistema Interconectado Nacional, 2026",
     "org": "Centro Nacional de Control de Energía (CENACE)",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "url": "https://www.datos.gob.mx/dataset/pnd_mda_sistema_interconectado_nacional_2026",
-    "recursos": 9
-   },
-   {
-    "titulo": "Precios de Nodos Distribuidos, Mercado de Día en Adelanto, Sistema Baja California Sur, 2026",
-    "org": "Centro Nacional de Control de Energía (CENACE)",
-    "fecha": "2026-12-10",
-    "url": "https://www.datos.gob.mx/dataset/pnd_mda_sistema_interconectado_baja_california_sur_2026",
-    "recursos": 9
-   },
-   {
-    "titulo": "Precios de Nodos Distribuidos, Mercado de Día en Adelanto, Sistema Baja California, 2026",
-    "org": "Centro Nacional de Control de Energía (CENACE)",
-    "fecha": "2026-12-10",
-    "url": "https://www.datos.gob.mx/dataset/pnd_mda_sistema_interconectado_baja_california_2026",
     "recursos": 9
    },
    {
