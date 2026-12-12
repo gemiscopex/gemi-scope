@@ -1,11 +1,21 @@
 {
  "_meta": {
-  "actualizado": "2026-12-12T08:59:57Z",
+  "actualizado": "2026-12-12T11:39:48Z",
   "fuente": "Prensa nacional y local vía Google News",
   "nota": "Capa de prensa (Beta). Detección de restricciones a la venta de alcohol. La vigencia exacta se confirma en el bando o periódico oficial de cada plaza.",
   "total": 200
  },
  "eventos": [
+  {
+   "id": "1b78b49951d4",
+   "titulo": "Ley seca por la Virgen de Guadalupe: estas alcaldías y colonias de CDMX no podrán vender alcohol",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lNHlZNnRvQ2dNSVZzNXBVSmFzZWRycmhOR2lOV3BzRFJtbEx6dzRnd3JBdEh6QVFiVV93TWdvNlBzd1lsSUczejFZYXVrMUt4Y3l1RXhjRkhzc3E2RHVWWkZabHpOejVq?oc=5",
+   "fuente": "Tribuna de México",
+   "fecha_publicacion": "2026-12-12T02:45:46Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Festividad"
+  },
   {
    "id": "ccf5efb3dc11",
    "titulo": "Ley Seca en CDMX por el Día de la Virgen de Guadalupe: ¿qué colonias no venderán alcohol?",
@@ -14,6 +24,16 @@
    "fecha_publicacion": "2026-12-12T02:29:00Z",
    "estado": "Ciudad de México",
    "ambito": "Municipal",
+   "motivo": "Festividad"
+  },
+  {
+   "id": "41ebfbf6c5b7",
+   "titulo": "¿En qué alcaldías habrá Ley Seca por los festejos de la Virgen de Guadalupe?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjdHQjlnakxWbjN0TGNOZkdvTW5PLVk3V3kwQXU4S0tpN1JJTzZPNVZmT1BzNEMxcGVDemtuM0ZvdU1FM2NPVW83Y0pQWVJtSFNiNG8ybGJwSmt2Z3YtRzJUaHN0UFhiWXNMc0tDeUFhRnFSNkg4a0tQLUxLaEN4WGZ0UTUyQ3NwV0ZES09XTmVab09sN2NpZ1RpSlJhY0xUOXRfV0tFd3FEOXY5cmJyeElpMHJ5YkxUM3c?oc=5",
+   "fuente": "Ovaciones",
+   "fecha_publicacion": "2026-12-11T23:08:00Z",
+   "estado": "",
+   "ambito": "Alcaldía",
    "motivo": "Festividad"
   },
   {
@@ -34,6 +54,16 @@
    "fecha_publicacion": "2026-12-11T21:32:42Z",
    "estado": "Ciudad de México",
    "ambito": "Alcaldía",
+   "motivo": "Festividad"
+  },
+  {
+   "id": "cf70d2823e0c",
+   "titulo": "Ley seca CDMX por la Virgen de Guadalupe 2026: ¿En qué colonias NO podrás comprar alcohol?",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXMyLUw5dVVWaGh6YjF2MGxBVDctNEI3UmVvMEUyZ1pyZVFmb0NWN1lZUUVHQjAtQzN2d0J5TnI0V1ZfOGVOX3V3cFdLdjJveWVRVVZkRlFNdHBnN1B0VlU2X3RzN1AtWjI5enNONFZZTGFSdlVObTRSUWZHal9RU080dGFiUURMSC1GX1NfdkdYOFNZRVV1a1ZkNmExV2ZsUUJGbU9zNWJYY2NhalNPYm9IS3JTUFhHNy0xeQ?oc=5",
+   "fuente": "Guillermo Ortega - Tu sitio de noticias",
+   "fecha_publicacion": "2026-12-11T21:12:00Z",
+   "estado": "Ciudad de México",
+   "ambito": "Municipal",
    "motivo": "Festividad"
   },
   {
@@ -67,6 +97,26 @@
    "motivo": "Otro"
   },
   {
+   "id": "762e40baad65",
+   "titulo": "Aplicarán Ley Seca en Parres el Guarda por festejos guadalupanos",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0VHVm1PVG4xTUFyTG9XeDUzYTZ4VGE3Tk52WnhIRzNzUHMxTHhMTVJXRERidi1kNFhYdkhMSFZfNERYd1V3VzRBbEpwM0xKMFQwc1duNnNGRXN3RmFBb0hIUF9WYWhPdjItcXR6TVFwWGxJZnlpNzVxckJmcHdPYVctTmVCbk5NZlhuTzgxbw?oc=5",
+   "fuente": "El Momento Nacional",
+   "fecha_publicacion": "2026-12-11T18:02:45Z",
+   "estado": "",
+   "ambito": "Municipal",
+   "motivo": "Otro"
+  },
+  {
+   "id": "3023f1b0956f",
+   "titulo": "¿Dónde hay ley seca hoy viernes 11 de diciembre por el Día de la Virgen de Guadalupe?",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeXJkS0l0MmtFY085VFB1VWQ4blR0RDAtRDRyOFJvZlpkNnBkaW5Rc3VrYlR2Y0JvZDVsWVVERkUtUjZkMUN4QjJSWlhyVHBjNlpHN202SktmMXQ5cWR4U19uQzZ6UjNNLW5LQV9Kay1iQXF4WTJ4NTlrNHlrc0NoT0VjeG5nVENCR08tMC1zeGUyZ1k4cXhvbDR3RkxPSG9iQ3ZJakVsTERvZjFWNDU1M1ZEdDBmQ1o5ZHJtS0JsMnRKNl9DMVpibmZnMlBNNWN50gHWAUFVX3lxTE5iMU5vX0lleG1TbExXT3pKcDNWa0dSYklnWHZFNmdrQk9TTEo1bDRMV2RZemRBVUgtb2lKRDFYTXpqR29rUWJCTnp3Y3ZvdlpYVk51alBaWFYwd3dicGRvWDBOeUxFZC1UUGJoYnVXMFVOY3dIYmtiaXVOMm1YV1FVN240VjRnWFR3aEx3QlhWWF9QN1poX0VPcGJ4MV9kNTZTc3otc3NNQWdWSEhYV2hQa3VQcVVpSE12b1BXOGxKa0NRYmZkWDNWQWt3U2g1Vmg5U1hZTHc?oc=5",
+   "fuente": "Luz Noticias",
+   "fecha_publicacion": "2026-12-11T18:01:00Z",
+   "estado": "",
+   "ambito": "Municipal",
+   "motivo": "Festividad"
+  },
+  {
    "id": "8b0a8e86a49f",
    "titulo": "Por disposición oficial habrá Ley Seca en algunas alcaldías de CDMX este fin de semana, quien lo la cumpla pagará multa",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTJKbFVxdDBlTjF6cnhKWXZsYnJ2WmRLNlRsZHBYUE80dHlzTkdPTlItUHFSY3o4TDFoN3ZLOXFVNFQ1cHlLVTlSTVNoc3lyR1IxX0JrM0FfXzFWMWpJWWZwT1RSWDFVclBmcHNfelp2cUtCS1BNSlJDRmJmdFlHODJGQkplVVg0dVZERnp5aEpsQ2JJUFQ0cmpmZXl4ckJWYnlVbG1ZVGRyblRYMUREdWRqRkVpTXPSAcQBQVVfeXFMTXBfNEZfX3FOUVk3aS1BUXN2dVZHSmxISF9HZ19JWnNaNm1sUWdCeC1hbTlNQmNiZ2xmVEU5dE9NZHVmRVBfQW10TlBxcjVmejktMmZMSGJUTVdoam1HY0xuR3JNa1AwaTZXSDhVekZqNHEtQVNDVEY3TUJ3ZE5PcG90UWE4TER5dDV6Q3VJZ3FsSXMxRUpXVVh2MzdiM21UVGhuSmdtS0Zvb1VfMEN0WDNjZWZ5dlp2R1JUUjR1UWJYblVpMQ?oc=5",
@@ -87,6 +137,16 @@
    "motivo": "Orden público"
   },
   {
+   "id": "35f3e11e7330",
+   "titulo": "Ley Seca por Día de la Virgen 2026: Alcaldías y colonias que no venderán bebidas alcohólicas en CDMX este 11 y 12 de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPalhTM1B6bmVDUXFLNktfa0hjOE1GZFFmY01yVVgtUVRSeTJwaVJkQ1haeHZNY2FjNGhpOU9seGtuNTdOR0txTWhxUWdtNnJYT1VSekJnWlo0ZXdyUVY1ajFuNU1WTTdRZ29CWWJ3TzEyWlR0a0VHeFItZ0ZYcFBqSkMtdXlwNHA2RjFIcTVUMllkdE5mQ1JGZVdFNkdxTWJjYUxoLVdyaHNiWTBOX3lSd2VDX29kY1dzanZVbXM5MXp0bjFLbExWS3MzRWtERTAyNGhUSmxOU2lIaVB1cEVKTUlYOFV1Zl9nMk9yd2JMQmQ3WnFwcUJtY1hqOEYtMzI5MWhKMA?oc=5",
+   "fuente": "La Crónica de Hoy",
+   "fecha_publicacion": "2026-12-11T14:50:11Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Religioso"
+  },
+  {
    "id": "bcc563aa3007",
    "titulo": "Ley seca en CDMX del 11 al 13 de diciembre: ¿en qué alcaldías habrá?",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY25VTU95TXJrOTJYa19DbFdleW0wX2hwa0pvdldMWnFkV041T1V1NHJTdGJiakIzbmZidVV0T1V6ZDc0QkRBR1dfOXRZMHZ5b2xFaHhCN2RMLWNUc3V4SmdkYWktY1Fra1RkbDlDeFdtZUNoZGlyVjdJRzAxOU1uZ1lpWkVYT0VndHI5cFM2NC0tVS0taGFmdE4tMHMzMHg4ZTJ6cV9qU0ZQSkV1ak40Y2VXbW8wS1RY0gG-AUFVX3lxTE5QaWpTbUxOa1dweVEwQnJhTlk0bXNYbVlyQ1VBUk15UzBrOGVrclZLZ1d0YWlEaVhnazR0TnhpYXZCYWJCVUt5aGIwSXV6OW5nWS0yWjNIOVh4WEwyVzBDZldEc2VablJHM0J3Rkt1c0NQVUJ1OV9lamtZazVIdEJKZGdWS2wwVjd2Z3N6LVJrS0NHRHIxQmFTWjRGUlFoa0l6WE9mR2J4dXdFTHV6TmFRa1FZUjkxRnUtQ2tSQmc?oc=5",
@@ -105,6 +165,16 @@
    "estado": "",
    "ambito": "Municipal",
    "motivo": "Otro"
+  },
+  {
+   "id": "e704baceade4",
+   "titulo": "¿A qué hora empieza la Ley Seca en GAM por festejos de la Virgen de Guadalupe?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczNCekhpVnhrN09mbTVnZnZvbml4WG5YV0k5YVFYRkVCbXFic0V5X2dadlpWMTZhUUlLSTNZMkJYZGtPYkF2SmFFaDUtU1VwSHE5STJXTUNkNi1yQ0ZHdlZmeDdPdzRqbF95SV9Wa1JoQW5Wc1VvRlI0NHJzUGNmQnBFa2Q0ajlsSUV5eFM5Zkd5QWIxS1I5X2YydHotY3lMNko2RVVB0gGmAUFVX3lxTFBkcE8xVWpzb01CcHRnbm0xY0k1Qjd0WDVyRFFpRm9qeVlZdGtNbFBTNmVqZDE0RVNRdWI3V3liUmJZazJiZFpEd2k2elRnUFRXN3N4Wk1UejV0NXJwTjQyYVRxUWE2SlZFblNKVDA4NnFsdmJ0d1haa0dGVWVEcmJJTnBSdHBfcnQ0ekx5WlMwb0tqZEFDNWpfcmw3cHN6akw5R3VRdmc?oc=5",
+   "fuente": "Telediario",
+   "fecha_publicacion": "2026-12-11T01:04:00Z",
+   "estado": "",
+   "ambito": "Municipal",
+   "motivo": "Festividad"
   },
   {
    "id": "6ae5b4aa4997",
@@ -157,6 +227,26 @@
    "motivo": "Otro"
   },
   {
+   "id": "783fb0b8477d",
+   "titulo": "Adiós a la venta de alcohol en estas zonas de CDMX: Calendario completo de Ley Seca 2026",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZS1JeVdRLTFqaHNGb3V0cVQ4UjZNWTBDQ0VxZlU1YjVUN0pJVDEzQWdBU3VfTlU2ZEltTV95SUVQTndlelUxa2pnMXJGU1YwaXpMUmx2d1pud21CQWc0czl0dzFsbWFQRHFOcGVlamdvQ3Q1MkZUUHd3RklUMzJZQ18wRGdGRjAtSUVmVGJnQlpDS0FoN3lsaGFtVWxPbnJFYjFZb3lnaTdZS2g1ZGtPbHotSEVtN2pnUjhuazUwZU4zM3l1SGc?oc=5",
+   "fuente": "ADN 40",
+   "fecha_publicacion": "2026-12-10T20:19:41Z",
+   "estado": "Ciudad de México",
+   "ambito": "Municipal",
+   "motivo": "Otro"
+  },
+  {
+   "id": "4ec683cafee6",
+   "titulo": "Ley Seca en CDMX: estas son las 4 alcaldías donde no venderán alcohol del 10 al 14 de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2NoN1NDNk5rOTJDaWtER1ZtbEVZY2YxUlNtMlRUTWlYWUJKMWNNb0ZSaDRReDl5V09WaGc1eDR3WVBaTlE3UEdodkdDcmM5WVR1QkFZVmJiWjBZWnZpejVBTHo3Q0lNS3lqUmQzTzRtUHBXQ1ZUYnFBUTJnaWhERmpnWE5RRzFQd3pUbjctYl91SENOejRVcUZTaWZTa09LREtZczZndVdYbmZNaXVVcC1uMmlLN0xUMTBPSHljNUVhM2FTNFlPZ0pucWpFWjTSAdQBQVVfeXFMTW1GRTdfYVR2NWF2UE1iQkZSUXpvcHhNRV9xSndjZE9kWnQyVDJLcFBGYnJMZHJuSDBMYkxyWkV0ZHNGRjVIal9mOTMtek8xQWVIeldSU0Z0VXBtWmVUbkFoUkhqZ3FFbUc0ZGZLZ1hYbmhaanhUQ196Z2xpRm0tcTU5WkpqdENRYmJjY0FsS2dCak9hNFVlNWVDSm9sdE1wSURQckVRYWlqNDU2Q1dZSXN1a0E0WDNiZUN4YjBIOElQeVFGbVhLb2pFeUVMaHE0ME9icFI?oc=5",
+   "fuente": "PostaMx",
+   "fecha_publicacion": "2026-12-10T16:43:00Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Otro"
+  },
+  {
    "id": "94c19b323fac",
    "titulo": "Ley seca por el Día de la Virgen de Guadalupe 2026: alcaldías, colonias y horarios",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYUZmbHZlSUhNRjRLdGlTZm1rQVlsT2VzRHdaT0lLV1prTFVIUll6b184RUY3OThkcU92VkZSX1lhVDcxcGNpcG9WZEVFVGNROXhTZ1NpQnhBWFJfdzkzUDRaTEtZdkZvLU5pbHY0M2x2UENoRUp1SG5ubXBPMXhWbXYzbEMzRDBQQmJUTmkySWoyQXNwcmhHcDBleXp4Z2k4Q3N3OVp2SzNrdw?oc=5",
@@ -197,6 +287,16 @@
    "motivo": "Otro"
   },
   {
+   "id": "1b1f9f478e6a",
+   "titulo": "Habrá Ley Seca en Tlalpan por los festejos de la Virgen de Guadalupe; estas son las colonias afectadas",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFlmeURSa01EUVhfSWpRdW54VjNxMVNyOGRkSjVpeUpjWnk0UUo5anU2Ql9aMmNhMDdsZk5PRXB3cEo2R3E0VGtmQXBmZUhPTW9rUUNMM01VNnIyN1BRZVF2eTE4bmJPMk1xRDd6MFlJb3Fja0N6UGlkWk1QdjY1eGlJRjF6blY0djMwSDZITWROdlRxbXFiaVhvb0xKWU1YWExNaHBLYkFTcVNfaWZ5dXBleE9tUDFpMXRTdWpFV3ROdUNHMWc?oc=5",
+   "fuente": "El Heraldo de México",
+   "fecha_publicacion": "2026-12-10T02:45:10Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Festividad"
+  },
+  {
    "id": "0c7c834575bd",
    "titulo": "🍺 Ley seca por festejos a la Virgen de Guadalupe en CdMx: conoce fechas, colonias, horarios y multas\nhttps://mile.io/4jvVdFA",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0gtOW5jVTFyY2Nnb01qTjV1STA4VVBoTzVUU01LamZnWnVZWWloQ2dJSWVCT0oxN2RsZzRIOUVlUU9GcUJnUXBKZVd2U1JJOG1KRC1NTkhhOTh4V295ek9oVmd4NmJqZFFTVGZMU25obUVlckFEdWZoZ3JjMkZxN0Rybm1VdHZnMjhrTmNmZHR0aGxlZkVoS3FqTktnVDQ1UXBnaVZPRFV5VWhRdlpIRmo1RGVteXQwVjRlcjlHclhELXAyVWlPdGQ0eko3Qzh0TE9KN3E1TnFKTlU?oc=5",
@@ -225,6 +325,16 @@
    "estado": "",
    "ambito": "Municipal",
    "motivo": "Orden público"
+  },
+  {
+   "id": "400293e4c567",
+   "titulo": "Ley Seca en CDMX: las 4 alcaldías donde no se venderá alcohol del 10 al 14 de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb1dIdFA2Q1hyS0hmQ2Z3Ym1tZ3ZDS1hzeGtKOU5XOGRhX1lqa19kTmRmRGJqbFVaMmlFVTN3U3NudmdsZXFHQXZFcmUwRHpXZGJfV0ItWUg5OEQzM1YxeTlfZTB4Ui1UVk93aTc0SGVUQVhNUlRvZ0Zud204NkVMbUMtNEw5R1NRTHE1VlZGMWFXckZ5Q0ZOd3VOR05Jb0NMQkZKR2IzeWZwcXNwaVpEc1Ywa3lYZXZrTHh5T0x3S2VSaEtUakVPVmxaR1pRQnNTNlJ3V29zVnM3Z9IB3wFBVV95cUxNM0VRVlNiOEdHRm9oZUpLdWk0WTJYQU51QzFaenpkSVNKcmVmNHMxdHNVck9vRnRhSGNmc0thRjNORmxBNGRuN1Z1SlBfd1hPS0lrZG9IQUVGUnFMTTRWa3l4R0JxbFZtTjhfbm5ES1d3NkhkSGdIX1pSTmVmMFRtOEhCRTVKY3h6YWlEUFpDUUFiajd4eVJoSVk3MVlNbFR1OTM0dGJPeUQ1NnRfLUFScUpibUlwTkhZVHdiWW1WSkpISV9MR2MzMmhab0p2UWMyQlM5dFdsdkNXbUxKaEkw?oc=5",
+   "fuente": "Radio Fórmula",
+   "fecha_publicacion": "2026-12-09T23:18:33Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Otro"
   },
   {
    "id": "9218e3478b8d",
@@ -327,6 +437,36 @@
    "motivo": "Otro"
   },
   {
+   "id": "26d3682a0afd",
+   "titulo": "Cuándo y dónde habrá Ley Seca en CdMx para diciembre del 2026 | Lista completa",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOXRmY2JyT2lrT1JzUVYyT3dheVhyczY1Y3pCc0pTMjJGZkh1Tk15MkJVNmhQb1owb09FVVNDN3RZMFA4N0JiWWtJQUdEYWpYbWVOWHpWd2IwRV9Edl9rNTRVblFXMDhVM1BIdko0bktpT2N2WHJvSC1ZSXNpQlFmazE2LTU5R3BRWkVmaUJXRzNTUdIBkgFBVV95cUxNTjF1aXJDZEQ1RGFNQm83ZEJ3Q0diT2ZLZ3J0dGl2SGZ3UllLempuSTZiUThfQnNkd01KM3R5NGxUNVFSei1HLTZZUk0xZ2wwOXpOLXcxZHpOSXlWY0FnNDlZRDlLZ0hiR0hLNW1KeXVjTlhCWlFCSm1kNUxtVlBNMmNHXzBPTXdMUmRkSGN6NjBPQQ?oc=5",
+   "fuente": "Telediario",
+   "fecha_publicacion": "2026-12-09T00:52:00Z",
+   "estado": "Ciudad de México",
+   "ambito": "Municipal",
+   "motivo": "Otro"
+  },
+  {
+   "id": "0f2bc2e512b0",
+   "titulo": "¿Qué días aplica? Revelan fechas y horarios de la Ley Seca en La Magdalena Contreras para diciembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnA2S2JIaUsteVVLbnhRaWtiVEpVVlhCVzdTQ2s0TTd0djFiWmI1R25pYURZdkVGcl8zaGo5VUk1bXdMa2xwcldoMVlYZGhDaGZWMWdRR0c5Z0dVWFZ2YzVLbGVwV1JETUNDazJNNHRqOUNXdTROTW5QWFBfaC1BSHpLN1ZCdVI4d08tNHl6bWZLb1M3UngzYzdxR1dYX3Y4bGJpRkl30gGmAUFVX3lxTFBiSGlpN3I1SWZwTzBhRDBXSjdsRVd2ZE1MZVB0LW5pNjZiRmdyaGZYcXpVdXFFTmJwU3JPYlJMeWpyWUNzSVJVWXRORVdhWmVKRk1sWTZ0eVhiNDlTcUpyUU95Sk53YVFsd2JQb2htZzVjN2RhaDJZdGhlQUJlNm9LWlpzRjJULUx4VHRnQUJPOFhxNkU0V2ROWWcyMkVVdnBuNXRTcEE?oc=5",
+   "fuente": "Telediario",
+   "fecha_publicacion": "2026-12-08T23:01:00Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Otro"
+  },
+  {
+   "id": "86d4318c4e99",
+   "titulo": "¡Cambian las fechas! Habrá Ley Seca en Azcapotzalco en diciembre del 2026; desde cuándo empieza y dónde aplica",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLVpJeVRYV1ByRjZEYlpPelpSWlZXWVpRTFNYTWpoQUdOZTBaMlhMVGhObTdHbmRCb09HS09HeENsS0RMYjhUMHJCYnVLZXBPNDM4RHg5ejdlWmthaGRLZUxGcWRIRDdfdk1GOGFLQUZoSkNGWTliQUdCdy1BaW9VTWl2ZHhWc05Jdll0RnVkYU13TnRDQldNYWR2cC3SAZwBQVVfeXFMT3FRWmUxYnh5MXpZVmlHNWFYc2h1NlZfcEFIOU0wWm9ZaTNBQnNMaVdfQ2xwNGtkbzNyWG00QWd6X1VpbFhOM0M0UUJBd2JLLS1OS0JaRjVWVTlzUF9saXh5eVR0S0R0eUh1Q3RXUWlBMl9WYTJUWmRuZ0R2aEdVNHQ1VlQ3d3dtZXREUktVSV8xVWthcGtiSDZqVDVi?oc=5",
+   "fuente": "Telediario",
+   "fecha_publicacion": "2026-12-08T22:41:00Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Otro"
+  },
+  {
    "id": "6a83a5150da2",
    "titulo": "Ley Seca en Magdalena Contreras por festejos de la Virgen de Guadalupe: multas y fechas - La Prensa",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS0NhbXQ1WWMzakJIVFE1Q2NNVmp5UHZROVFfbU1wQVlRM3lmbVFhOTBVVWUzUFdMZV81OEg1SEN5aHVzUjN6SWNuVUZnSGlHR0lRdGxxUFZ1UGJxbzFacUpQRTlJaEk1VllGbVRrQURIczYwOXptbFBOZ3ppM0pzMTIxUlRNOXRid2p3Z0tjSXZ6a0IwNmFyZWd0ajcxUHotdUN0RWZ2bmxWOGRmbUJRcFJXSGpIRFZVS25YeXZTS2QtbnRyN2NuQkh5NDdKelE?oc=5",
@@ -384,6 +524,16 @@
    "fecha_publicacion": "2026-12-07T17:48:00Z",
    "estado": "Ciudad de México",
    "ambito": "Alcaldía",
+   "motivo": "Festividad"
+  },
+  {
+   "id": "d4d9de7afe02",
+   "titulo": "Ley Seca en GAM por festejos a la Virgen de Guadalupe 2026: fechas y colonias afectadas",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenNlbWxvdk1KaXpGU1phTkMzVGpxRVlkbVJENnJHN0RuY0RRZTE3RS1OcjczUF8zQXFkd00xR3BFTTJPM1l4VkVUam50UFhLd21ZR0lCOWlrYy0tOTNQZ00tUFN3N2hVaE1PX2ZnMVZCY05iYUVXT0J0eFRfdGUtNzFtOHNURTRtSzRIalJZelNqaXRKUmhPckRJSEJIemtYU0HSAaIBQVVfeXFMTmtqUWNQaUhTdVEzRlVJX0d6azFjMkYxeU4xdjNsT05SaWtsMjRLVjNZSXdYc1JHeldlN1ZXWTFhNThCSzV0bnlycmh5ajFiUTROd19aeDEyTGhuV2tzbktWcnVkYTBrWUZmeHhTQTQydzdMYW9VVWMxY2wzbnphNjZZX0xleW14TUtNUk1QNUFSQjNhN1dvdHVuQThKcXUtUFp3?oc=5",
+   "fuente": "Telediario",
+   "fecha_publicacion": "2026-12-07T16:04:00Z",
+   "estado": "",
+   "ambito": "Municipal",
    "motivo": "Festividad"
   },
   {
@@ -465,6 +615,16 @@
    "estado": "Ciudad de México",
    "ambito": "Alcaldía",
    "motivo": "Otro"
+  },
+  {
+   "id": "86f668560a48",
+   "titulo": "Ley seca en CDMX por la Virgen de Guadalupe: colonias, fechas y multas",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdkd6NDFacnhLY3Z1Xy1XaC1jVFVZMkR1OG5xanNJTW9zNm5NMk9qRGhleV9sc1BySUt2X3lPYkpjS21pSzZPblVRWHhXU0xHa1FaWEh6Q2VHa19vaDBnTVY0OWRfUlFVMVVGbEdwb21pbTNhSDVnRjYyQU5kWXVPcTI5T21OQVVyY3l3T1ZfTVY3MThFY3hpTzhpNmFZVzFSUnJFd1NwZ0syOEI0a0MxclFBOG14UTdPZ3Y2WXdfd0FGcGtIRnlHazFhd1VvVmpOUzFj?oc=5",
+   "fuente": "ADN 40",
+   "fecha_publicacion": "2026-12-04T23:09:30Z",
+   "estado": "Ciudad de México",
+   "ambito": "Municipal",
+   "motivo": "Festividad"
   },
   {
    "id": "a1e84493a1d6",
@@ -1842,166 +2002,6 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTl9LNHVLb2lGZHJJOXN5WnBOSWxBbzhKVV93SldGcVp5YkxWTnZjNF9WMU14MXFFTjY3SjM5dDB1NUFfOWlXU0J4RlBrMVpNbTVpblB0eXFBMGxOckdFNG9PTUFWcFdIQ1ZWTW1sLVpDVjBlaGZUbWQ3NGNaUFVrRHVhY2czTVpiYzFndFFCVkgwTWUycnItLS1GcXhMdF9LMWZwWHJGOFRJU0VmZFB4QXVJai10dnI2dXItYi00TncwVGhlenZvWXJn?oc=5",
    "fuente": "El Universal",
    "fecha_publicacion": "2026-10-19T18:38:09Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Festividad"
-  },
-  {
-   "id": "4109b440f120",
-   "titulo": "Sí habrá Ley Seca en Coahuila por elección del Poder Judicial",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWJBckxNckdaamZMSDRtb182UXlTN3ByRmkzX3lEMWpFX3c1ekZLVTZEZk13Z1h6RlhZV3ZwNEh4VUJpY09Yd0pIQUZJSzVyZ0R1YzdPUjBkeERJYUxMUjVnRmc2MXVjRnljYTlMQ0JpT0xUSXZPR25wYWxFcVpiLWJfLXVxSm91ckE?oc=5",
-   "fuente": "RCG Media",
-   "fecha_publicacion": "2026-10-19T09:23:01Z",
-   "estado": "Coahuila",
-   "ambito": "Municipal",
-   "motivo": "Electoral"
-  },
-  {
-   "id": "4cc9dbf29db1",
-   "titulo": "Tláhuac tendrá ley seca por Día de Muertos 2026",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMU9neGctMzhCSS10NTIwODI3VHA2MlgxdG00V0RmdGk4NkdxMDJ4T0VVbmxnTjBvYWhQTERZS3A0WmJOYXhKdXEwT09vUGJtQTBLY1k5bmV1ZGU1WTFST3ktYjRydlNCVVk1TWNZQVZ0N3JvVVEzSlRHZHFWb1hBQnB6dXlaWXRXdDBaY2Vyaw?oc=5",
-   "fuente": "Yahoo",
-   "fecha_publicacion": "2026-10-19T07:00:00Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Festividad"
-  },
-  {
-   "id": "caa6395b524a",
-   "titulo": "Confirma Acuña que habrá Ley Seca",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JNXBuWHNsOWRBbnRCd0JBX01tNk10ZW5YU0tRdzRXZXkxenNDRE5lSGE2bllwdFl2MXh2SkNuS3RlS3AxbE9kdU5NWEFhd3JhWGRCN1VJZGN1SUl2OWdCcWN6ZEo?oc=5",
-   "fuente": "RCG Media",
-   "fecha_publicacion": "2026-10-19T06:15:11Z",
-   "estado": "",
-   "ambito": "Municipal",
-   "motivo": "Otro"
-  },
-  {
-   "id": "337420d6d22b",
-   "titulo": "CDMX aplicará Ley Seca en la mitad de alcaldías para evitar contagios COVID",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0Rkd1BFM090c0k3bUVFei12Y0k5bnZ2LVJPR1dGWmdUNVpyRlFkRThieEg3QzRfOUE3SXhkOE15djRlUG55SXF1UTNSZ3BrQXF6X3VscVZwVll3ZVFjRjl5SXhPUlJwbDFNb1ZTRHpoSVRYTjlIcWJ1NmFmSDYxS3hDU1ROVktC?oc=5",
-   "fuente": "Grupo Animal",
-   "fecha_publicacion": "2026-10-18T14:36:06Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Otro"
-  },
-  {
-   "id": "d3ba523762a5",
-   "titulo": "Ley Seca en Tlalpan: ¿Cuándo inicia y en qué colonias aplicará?",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck1RdVR3ZkdlOHpHYWR2YTBDV3YxLUxOS001LV9ZaHZ0dFVBS2UxeFFleXJqeGs4Q2RRS0VpRHV0dUNvTmwwRkV1clJEUTB4NlpObzNDYmVnbHBtd2dJVnktTnhuMUZWVnRaVlZOMUdUZ1BUcExvaGsxQXJvUEl5WWQya1lkRnFVcW9GR2RNc1E2OVlobEwyQ2d30gGaAUFVX3lxTE91T3hmT3c2MG5LTGNzWUlocDRwWTdfWm9RY0o0VFpGeGlNeWxqTG0tQXhPYlpiNzBmXy1lVjJSdTc5QjRWc2d5Vm9lLXFDN29JbFctZC0zQ1JwQ2E4X3h3NUhiWkhncEhhMWtzWmJoUnNPV0hYa0JCQWphMHRRNXRRMTRMaUZnNm1LWW5SQ1pkNmxHeXJhX2xLaEE?oc=5",
-   "fuente": "Milenio",
-   "fecha_publicacion": "2026-10-15T22:29:00Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Otro"
-  },
-  {
-   "id": "f92284e184f4",
-   "titulo": "Alcaldía de Santa Marta levantó la ley seca tras las manifestaciones programadas",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOFdaSzZkallPclFycWdOVFZlNXNtUDVTLWl0SmgzR1ZtdG05ZmxycGJBODRia1hjeVRnTHhwd3RkUTFuOE9aV2FlVGl0UXR6Z0pWVFNEN0RxVTA5cmhRcXV3XzV1cXduY19tbF9vNEVTZ1lFUFpMVkh4TUtFbWtxZXZJa2xGNTdCUXVZZ0RMdHgxUWxUZ05DbU1wMHg2dWVXOUhnUVJJSmJBb050Q3pJVjJjc0xyaDdGLXNzZmtWbTdOck82dGFtOUZTb01FbGlRZDA0MlpvQXg3TUlRaGRxaFpFZ0pLQQ?oc=5",
-   "fuente": "EL INFORMADOR - Santa Marta, Colombia",
-   "fecha_publicacion": "2026-10-14T23:13:11Z",
-   "estado": "",
-   "ambito": "Alcaldía",
-   "motivo": "Orden público"
-  },
-  {
-   "id": "d027fd877d31",
-   "titulo": "¡Pilas! Cúcuta tendrá ley seca, restricción de parrillero y otras medidas por marchas de este miércoles",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaU5vMnpTczJvNk5BZldHNDJub1ZyUHBuTW8tMF9ZNWZrV0VnRzVaNWdMN0d2a1BkZDhtTzM5UmNjQ2IyaXF6RmwxMmt4WEhSUlBwald4QVcyV1Q2VzMtRGsxcmtZako5NkZBY3N2M2RXcXZhNU9QTUhnY05Hd0ZoYzd4dGlCMkJNeldqZlhfNXpVWm9YejFmTDR5SzhwU3dqaVBFYWhYUi1IX0dJbGNaZDNhWk5xdVlEOEE?oc=5",
-   "fuente": "La Opinión Cúcuta",
-   "fecha_publicacion": "2026-10-14T12:40:23Z",
-   "estado": "",
-   "ambito": "Municipal",
-   "motivo": "Orden público"
-  },
-  {
-   "id": "4aeceb203eda",
-   "titulo": "Ley seca en Santa Marta por movilización de Fecode: medidas para el miércoles 14 de octubre",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeWV1b2lRLXJ5ZTVoYmx6YU5Wd2YwU1ptVlc2UjhLZ3NtNW5HTHBINlhDOWREVnd0UHNHdk03TURJcWdaWC04NGpfTmxET0JhUEVxakZtelZrYmkzNHlVcXZEMEMzRDVQR0dOOFhKeEQtRm9IMWpDMWFFblNQNDl5Q01nMTYwM2tBeGRxanFsZTFNT0N6ZG9FeXpjaTZCVzBJQVpQSXlzYjMwNm9nSDRtbmRNNzE1X0J6WElIOFJoWkVjSXZnRGfSAdoBQVVfeXFMUFhUN2djMjhHdGw3LUtZM21rS3pEc3RCaTUyemJjZVVubFd1ME5vdnh1aWV2djVWUWpjRkZjbmVKNUs1QXQtd1pXdFpoNVAydHRvLWxmZjNXODZ2SkR2NGVUVnp2R18xUzhPRFhkdEdFNF93MmM0UUxHWDRDekdvY052WlgzY0p1b3ZTZmVvS0tFTEY2MEF6MkZ2RVZQZkdkZU5nWHFGVkpZMkRwU3lMb1hNT2V3cWdpZ243cGNFNzhfaDhCUHJjYTB0emdWS1FXYXRtVUVLV0xCWlE?oc=5",
-   "fuente": "Caracol Radio",
-   "fecha_publicacion": "2026-10-13T20:12:33Z",
-   "estado": "",
-   "ambito": "Municipal",
-   "motivo": "Otro"
-  },
-  {
-   "id": "6e5165665bf5",
-   "titulo": "Ley seca en Santa Marta por movilización de Fecode: estas son las medidas para este miércoles",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeWV1b2lRLXJ5ZTVoYmx6YU5Wd2YwU1ptVlc2UjhLZ3NtNW5HTHBINlhDOWREVnd0UHNHdk03TURJcWdaWC04NGpfTmxET0JhUEVxakZtelZrYmkzNHlVcXZEMEMzRDVQR0dOOFhKeEQtRm9IMWpDMWFFblNQNDl5Q01nMTYwM2tBeGRxanFsZTFNT0N6ZG9FeXpjaTZCVzBJQVpQSXlzYjMwNm9nSDRtbmRNNzE1X0J6WElIOFJoWkVjSXZnRGfSAdoBQVVfeXFMUFhUN2djMjhHdGw3LUtZM21rS3pEc3RCaTUyemJjZVVubFd1ME5vdnh1aWV2djVWUWpjRkZjbmVKNUs1QXQtd1pXdFpoNVAydHRvLWxmZjNXODZ2SkR2NGVUVnp2R18xUzhPRFhkdEdFNF93MmM0UUxHWDRDekdvY052WlgzY0p1b3ZTZmVvS0tFTEY2MEF6MkZ2RVZQZkdkZU5nWHFGVkpZMkRwU3lMb1hNT2V3cWdpZ243cGNFNzhfaDhCUHJjYTB0emdWS1FXYXRtVUVLV0xCWlE?oc=5",
-   "fuente": "Caracol Radio",
-   "fecha_publicacion": "2026-10-13T19:58:23Z",
-   "estado": "",
-   "ambito": "Municipal",
-   "motivo": "Otro"
-  },
-  {
-   "id": "f99ac05a71ed",
-   "titulo": "Ley seca en Tlalpan: conoce las fechas, horarios y colonia de CDMX donde se prohibirá la venta de alcohol",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPekNFaWl4Rm10RDVDalBCcUh6TmhOd2pva19UQ090SkNXcGdrRUQ5RVl3ZlFpbUhLSGRtbzNLUTd4QWlISm1vUGlIeEl5Z2V2aGZmam1RajZ4d19BNjEzc0hSM01mblZMX25zV0Z6QVI1cEl2UjV0dWhHQ29zRXcyS25DZHl5Y3AtZjFMUnRjaGYwVmdFVmRhdXRKc2oxQWNnd0NmZ05qSm1sbWJRbXQ5ZmxMUFh6VnI5SVFyWm44X0E4TzlCdTM3ZnQwaWlLSUp2Q0wwWW5Uc2hwRlRxSk4zR0FVTWpCUQ?oc=5",
-   "fuente": "UnoTV",
-   "fecha_publicacion": "2026-10-13T16:27:24Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Otro"
-  },
-  {
-   "id": "7d4cadcbdcd2",
-   "titulo": "Ley seca en Santa Marta por movilización de Fecode: estas son las medidas para este 14 de octubre",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcTRZTGlrU2U4alFVOGhjblBfMTlZTHhoeC1MN0tXa2VOY2VFUFpOclc5RjVheUVqVHdkbHNiMHB5Ym5KRWlSWUxIMVlzSnFBYnI0QW9NcmJQN2t0RGI0U21RSjkyRlNiSmtxTGl6UG11LXp6OS03UEZFOFY5d203YWdLLW1DSHkzaDJVMHlBZXZTSTRhWjhaMlFReVM0TWE2TWp1MFJxQS1PZkR3cGtCUktVdF9zdUdrNk8yeFV3NWJPdWhQY1gwZlQ5bERsdHhxVmJPVXM5cTNfZVFpT1FmWHRaMHJxNVJCRm1HeVk0UW8waXlMR2dGMGtZUQ?oc=5",
-   "fuente": "EL INFORMADOR - Santa Marta, Colombia",
-   "fecha_publicacion": "2026-10-13T16:09:09Z",
-   "estado": "",
-   "ambito": "Municipal",
-   "motivo": "Otro"
-  },
-  {
-   "id": "5f2048667e26",
-   "titulo": "Ley Seca CDMX 2026: fechas y lista de colonias y pueblos donde se prohíbe la venta de alcohol en Tlalpan",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1dVM084TC1aU3NYY2stQkZDY1FZZzhwRlMyODk1bnlkLS13amFKMXJvRlpJa0NvTFozQkhKNndZTWpTZDZtNHlzZ1FBUjlzS0MxbHlsRy1fY3p6SHdNLW85aVFwb3htb3hhNXl2clM4MlZrTjhDSXFQNmpKeHM5N2tGY1JMVzd3LTNscXhUQS1taHEybC1OdF9JeGFjb2Z5cGc0bTFyOTZ3UDU3aUhQNU1rR1ZrTS1mc0RCVEQzXzFoWEprRHVPUV85c1FVRmhqRWNOSGh2MnpxVTNDQlE?oc=5",
-   "fuente": "Eje Central",
-   "fecha_publicacion": "2026-10-13T02:44:36Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Otro"
-  },
-  {
-   "id": "fc796e2960fc",
-   "titulo": "Ley Seca en Tlalpan por fiestas patronales: Fechas y colonias afectadas - La Prensa",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQejFkZ001TmFTOUJOS1dWY0VteElxU3pPcFU2cWR0LWdxay1aVTR4ZTRzeTlUZGtVQ0hxajZmd0JXbGpSOWtSeFB4b3hUc05SNllTT2hCQjlmMFlhcVB6enczaWUtaG9lUHAtb3c0ZGFseHpiWjJQQjFzVUw3WFZnZklIVWd4SnR2MC1DUTZVY0xIRll2LUV1ZmlPcEZoWXpNS3UtaXNTMzlOR0lTUVhhYjhsaVBSU2tFSWc?oc=5",
-   "fuente": "El Sol de México",
-   "fecha_publicacion": "2026-10-12T21:39:34Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Festividad"
-  },
-  {
-   "id": "319bc08b0e62",
-   "titulo": "Tlalpan tendrá ley seca durante octubre; te decimos en qué colonias",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHk5WHdZUDJHbHlLUGdPOWpER0daZWNNM08wWlVBUzF2ZDNrY25oTHI0MGRJX3FjRmhLQVhzME9RV2V6UzlKSXoxSmlxVTNKMVEyYmFNd3U3ZzRSQUNsMTlJODdaSXI3OFBGMm5HdVVBZkRDWGVfUjZrVFpKTW1EbXR0XzI2WFdUdXFaWGw0YlduZWxUb3V5ZFNrZUwzRFJPUGVJa242eU02dThM?oc=5",
-   "fuente": "El Universal",
-   "fecha_publicacion": "2026-10-12T17:24:46Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Otro"
-  },
-  {
-   "id": "09752d948782",
-   "titulo": "¿Hasta qué hora es la ley seca en Zapopan por la Romería 2026?",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVU14RWJYLTFqZmdFaU1qcEhfeVU0UDZDUzZrWWNKZy1DSDNpTW9yVjVIcVNvcFkxY29xcFdxVUZaMkFSNWo0a3dLeURuUVZHSlZLS2EyZHhPc3JaMlZXYk5wejd1QWtMZTl0MXJzRWZRQnZzQnFYRm9OQXdLT0MwNHRuYVdGbHpGT0pZTHB3aWdVNndxSTNPalAzSlhkWXlTVXZLbTFyQ0hnLTVfV0lYM1A5N1F5RmFjaXBMcHQ2cGw?oc=5",
-   "fuente": "El Heraldo de México",
-   "fecha_publicacion": "2026-10-12T17:17:00Z",
-   "estado": "Jalisco",
-   "ambito": "Municipal",
-   "motivo": "Otro"
-  },
-  {
-   "id": "e7eb8f9fe786",
-   "titulo": "Ley Seca en Tlalpan por fiestas patronales: Fechas y colonias afectadas",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQejFkZ001TmFTOUJOS1dWY0VteElxU3pPcFU2cWR0LWdxay1aVTR4ZTRzeTlUZGtVQ0hxajZmd0JXbGpSOWtSeFB4b3hUc05SNllTT2hCQjlmMFlhcVB6enczaWUtaG9lUHAtb3c0ZGFseHpiWjJQQjFzVUw3WFZnZklIVWd4SnR2MC1DUTZVY0xIRll2LUV1ZmlPcEZoWXpNS3UtaXNTMzlOR0lTUVhhYjhsaVBSU2tFSWc?oc=5",
-   "fuente": "El Sol de México",
-   "fecha_publicacion": "2026-10-12T16:25:54Z",
    "estado": "Ciudad de México",
    "ambito": "Alcaldía",
    "motivo": "Festividad"
