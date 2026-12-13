@@ -1,11 +1,31 @@
 {
  "_meta": {
-  "actualizado": "2026-12-12T11:39:48Z",
+  "actualizado": "2026-12-13T02:13:58Z",
   "fuente": "Prensa nacional y local vía Google News",
   "nota": "Capa de prensa (Beta). Detección de restricciones a la venta de alcohol. La vigencia exacta se confirma en el bando o periódico oficial de cada plaza.",
   "total": 200
  },
  "eventos": [
+  {
+   "id": "db66384e12c2",
+   "titulo": "¿A qué hora termina Ley Seca GAM por festejos de la Virgen de Guadalupe 2026?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3FjOENNQmFTc1l0emVPSXV4cG1tVWR2LWNLOGNZNlNxNVlWM3pZUm5ZX1dybGdOZEM3eWN1MGhTMllialpycnU4WHVaVUZCSDVnck15OXFxelZud0xCSG1XVGx5cV82YXFib2JpcjFEblZUeUlaZ3BJZk1vWG9aNk41WnhtUXl4VEdkUG9MdVU2VEN2ZjhPVVFXNTNwU2JMbF9J0gGjAUFVX3lxTE9YWTZJbEIxdkRDV01RSzE1UWFXSFp1aXctR05VZENuX3FzVERGbExnelhUak1PeHFxVy1PSDRpQkVwN1o4MEFMajhIQVhHaUhiT2swNHZlR1JwY3pDdDlXMHN0UUNsRldVZEdnN0pMWjFQRWhtb1IyUjcyU1V2Wlh3WEpSLTZBUVJsM3FNX0VtWE5KM1FVeFYzeTNJOXpKcmtqZlk?oc=5",
+   "fuente": "Telediario",
+   "fecha_publicacion": "2026-12-12T18:08:00Z",
+   "estado": "",
+   "ambito": "Municipal",
+   "motivo": "Festividad"
+  },
+  {
+   "id": "6e44fc8e839d",
+   "titulo": "Restringen venta de alcohol en cuatro alcaldías de CDMX por festejos guadalupanos",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNGZmWU5WZWhVaTVqaG5YRjN0eDlDc1c1aWZwNGV1a0JoUzJSSW9DN3V6MVYwQ0tBUjdDYVp5TVl2NHhMX21VcVdWS2RiVU5jN1B3b2FVVzdSemtmUkJBSHNsUUJCZmhmd0dMZFJoQjA0cWNVRlMtZkJ0ZkNLZWg2cVZ4WEp5U2Y2dTktaHVlYTI4VFRVSFVtVlZnbERMSXQteHIwZFN2dmZmQkNfd2JHOHZ1TFY?oc=5",
+   "fuente": "Maya Comunicación",
+   "fecha_publicacion": "2026-12-12T15:05:08Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Otro"
+  },
   {
    "id": "1b78b49951d4",
    "titulo": "Ley seca por la Virgen de Guadalupe: estas alcaldías y colonias de CDMX no podrán vender alcohol",
@@ -395,6 +415,16 @@
    "estado": "Ciudad de México",
    "ambito": "Municipal",
    "motivo": "Orden público"
+  },
+  {
+   "id": "b8f4e84869e6",
+   "titulo": "Ley Seca en CDMX por Día de la Virgen de Guadalupe: estas tres alcaldías no venderán alcohol el fin de semana",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY21sWll4VjM4aFBhSnBheGdUdWhxTnZNRlZYMW1NUTdLRE1XWDRULXRHOTdzd1VhTUh0RlI4bjZqcE5rdEtOS19kNXV2SFpyQm00TG1sUGxfLTVSeXF3RWZ5cGM0NFYxdVF6UzZIb19ROUdLT3o2RUhRdVVlTG9NTXpkZldNOU1PbjdFZ0RvM0ZGNXdEbEpBUllZNmJybW4wTjV0M1A3TTJCUdIBqgFBVV95cUxPY21sWll4VjM4aFBhSnBheGdUdWhxTnZNRlZYMW1NUTdLRE1XWDRULXRHOTdzd1VhTUh0RlI4bjZqcE5rdEtOS19kNXV2SFpyQm00TG1sUGxfLTVSeXF3RWZ5cGM0NFYxdVF6UzZIb19ROUdLT3o2RUhRdVVlTG9NTXpkZldNOU1PbjdFZ0RvM0ZGNXdEbEpBUllZNmJybW4wTjV0M1A3TTJCUQ?oc=5",
+   "fuente": "Expansión Política",
+   "fecha_publicacion": "2026-12-09T16:35:00Z",
+   "estado": "Ciudad de México",
+   "ambito": "Alcaldía",
+   "motivo": "Festividad"
   },
   {
    "id": "ea3a3f31e776",
@@ -1972,36 +2002,6 @@
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeE96QzZuZTJGT3VTd1pydzIwQTZwSEtJVDlqMlR4WHk0V0RlZlBnc3lrRzBJbkFpWEtoV1VPa3V4QXBNd0YzdkFwbE9VMGlSdlNxUElpZzBtQ0Y0VnpYRUZZc0NlaXBtYU9LaFJKUmo1ZmNmZTlQZ0tEUUJuMmItSEVlbnVIOGJETFM4RU5vNHdOU3pnamd1X2xRdVg1blVoR2RwQ1FBbW1KQVFrUGcxUWFKMHc1NVd1YUg0bmtzLVdVZFBpcnZiM0Q1Y1JYbEdnNVJuSEg3eGU0dWt2VHI3OUphdHN1TWpuOHc?oc=5",
    "fuente": "ContraRéplica",
    "fecha_publicacion": "2026-10-19T21:03:33Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Festividad"
-  },
-  {
-   "id": "4bf689fb0d8c",
-   "titulo": "Aplicará Tláhuac Ley Seca del 31 de octubre al 2 de noviembre por Día de Muertos",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GTExERV9obGpKQXJpa0MzVXNOVXhjdm55NUdXYWtzaG9iUndxVFNOR3IzcDB5a1dpeUFGM0ZqQWQ3X3V6SVc4cHl3TjBoNXRhSXRkT01IWkFod0ZY?oc=5",
-   "fuente": "Voz en Red",
-   "fecha_publicacion": "2026-10-19T20:57:40Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Festividad"
-  },
-  {
-   "id": "9d0f2b9b2e2f",
-   "titulo": "Decretan Ley Seca en Tláhuac por Día de Muertos y otras festividades",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUEhDWm9CS1hjT0xqb212YU41d0s5VERQMW42OGZUa00wakVEUHlkOUFETFc3QTFXUUQ2cnJkalFybVg3d3AtaGRxZ21zMEcweEw4ekh4ZHhGVTRvVUs5SWppMk5YYXhsaFNXdUJTanlXZS1oNDdqQUpIMWFDbkotVjFsN194bUt6UGdlSGFvazBqSGUyRDBMY1dYQlNGZm5vbUVsN2stNXF4TzQ?oc=5",
-   "fuente": "López-Dóriga Digital",
-   "fecha_publicacion": "2026-10-19T20:49:42Z",
-   "estado": "Ciudad de México",
-   "ambito": "Alcaldía",
-   "motivo": "Festividad"
-  },
-  {
-   "id": "2a19eb7f541e",
-   "titulo": "Tláhuac tendrá ley seca por Día de Muertos 2026; te decimos cuándo y a partir de qué hora",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTl9LNHVLb2lGZHJJOXN5WnBOSWxBbzhKVV93SldGcVp5YkxWTnZjNF9WMU14MXFFTjY3SjM5dDB1NUFfOWlXU0J4RlBrMVpNbTVpblB0eXFBMGxOckdFNG9PTUFWcFdIQ1ZWTW1sLVpDVjBlaGZUbWQ3NGNaUFVrRHVhY2czTVpiYzFndFFCVkgwTWUycnItLS1GcXhMdF9LMWZwWHJGOFRJU0VmZFB4QXVJai10dnI2dXItYi00TncwVGhlenZvWXJn?oc=5",
-   "fuente": "El Universal",
-   "fecha_publicacion": "2026-10-19T18:38:09Z",
    "estado": "Ciudad de México",
    "ambito": "Alcaldía",
    "motivo": "Festividad"
