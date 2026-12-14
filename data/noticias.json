@@ -1,5 +1,37 @@
 [
   {
+    "id": "38dfa856c1e3",
+    "titulo": "La CFE firma contratos para tres centrales eléctricas de ciclo co...",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNXJlTHpqcG1Bb3V2eXB3UFZ0LWxxQU1oWV9FLW5pQm5WQ2RSdENrNGFuRURMMGw2eTV1R0tERFZsb0NsVEszUjE3ZEtpWDhtX0w2OEVMZ2JmNmEtTUtLeExaMndYamNmZ2NINXRPRHdtdWk5UzZmZWZHN1hNekplMzduOVBrZjJHYWFtM1gyNk5rcEtoM1pUeVhndzhMc1NuV1Y1QS1LbkxvM1R2ZVV3T2R0eFQzY3ZFVWFYNm1FcDdCOVZhV3JaMUxoZG55UmUyUmdJaGhhX2lkRk5iei1FTnB6MXl1TjA?oc=5",
+    "fuente": "Industrial Info Resources",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-14T06:36:13Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-14T07:16:59.523566+00:00"
+  },
+  {
+    "id": "43373581c09f",
+    "titulo": "¿Subió el gas LP en Morelos? Consulta cuánto cuesta del 13 al 19 de diciembre",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3l3QTl2Nkw0dmVYejJlUnlqbXRpZ0FBSHBMSUM2TWg2N1I0R0MtSlppRjFTWlpjUlhvWjlYRlMzdWdHS2swTHJpQXQwb2YyakRjQzJFWE9nNEo0d0FuVEtueDF6eEpYdFZsczlrUUlDSUdHUW54NnQ1aWotdHdHNnRGT3B1c1Z3NERJdDhiRWREdUZzVEFUSTJxVE5acENqQk5PVUxyaHpvN3p1MjRRSm1GTTUyZEEtOEptbnMxX3NQX01pV1E?oc=5",
+    "fuente": "El Sol de México",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-14T05:57:57Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": "Morelos",
+    "scrapeado_en": "2026-12-14T07:17:01.735349+00:00"
+  },
+  {
     "id": "47ec98cb38ec",
     "titulo": "CFE proyecta construir nueva central eléctrica en Altamira en 2027; operaría hasta 2029",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHlFOFNLclZFcHdFMWZjREJnYmRTYzJ4VFpybllXOUl5SDFtek5OdE9MdW9SUkdja3ZwZXZiRkJOLVRhRzZ6SG1qeDZiQngtLVFBZWExX0R2TWlwM19SY1BzN0Uxd2RrVVpWc0xhWEtDUHBvUzJMSG1rRnVaalp3RDB4ZkJzVFMxS1IyYVhtMERWRjhmTUJ5SzFhWWV1Zi1Db2JXbWFQYTktVGN0UW9KdjdUeVY0S2M1QTRGLS1STQ?oc=5",
@@ -9291,35 +9323,5 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-03T19:09:54.792421+00:00"
-  },
-  {
-    "id": "f164c9ea2906",
-    "titulo": "Investigadores proponen integrar baterías en los módulos solares para limitar la expansión de la red eléctrica",
-    "url": "https://www.pv-magazine-mexico.com/2026/12/03/investigadores-proponen-integrar-baterias-en-los-modulos-solares-para-limitar-la-expansion-de-la-red-electrica/",
-    "fuente": "PV Magazine MX",
-    "resumen": "El almacenamiento debería crecer al mismo ritmo que la energía solar e instalarse allí donde se colocan los paneles, idealmente dentro de los propios módulos, para evitar que el refuerzo de la red se convierta en el principal obstáculo para la expansión fotovoltaica, afirman investigadores del Centro de Investigación de Jülich y de la Universidad Técnica de Berlín.",
-    "fecha_publicacion": "2026-12-03T15:00:00Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-03T19:09:45.779989+00:00"
-  },
-  {
-    "id": "aa63da148b64",
-    "titulo": "Hallan cuerpo de recién nacido en bolsa de basura... e intentan linchar al director del IMSS en SLP",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/03/hallan-cuerpo-de-recien-nacido-en-bolsa-de-basura-e-intentan-linchar-al-director-del-imss-en-slp/",
-    "fuente": "El Financiero",
-    "resumen": "Una protesta por la muerte de un recién nacido terminó en violencia contra el director del IMSS en San Luis Potosí.",
-    "fecha_publicacion": "2026-12-03T14:55:17Z",
-    "categoria": "residuos",
-    "categoria_nombre": "Residuos",
-    "categorias": [
-      "residuos"
-    ],
-    "estado": "San Luis Potosi",
-    "scrapeado_en": "2026-12-03T19:09:45.697244+00:00"
   }
 ]
