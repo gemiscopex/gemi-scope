@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-16T04:05 CDMX",
+  "actualizado": "2026-12-16T14:53 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -34,17 +34,17 @@
     "recursos": 3
    },
    {
-    "titulo": "Indicadores básicos del desempeño ambiental: disponibilidad del agua",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-16",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_disponibilidad_agua",
-    "recursos": 1
-   },
-   {
-    "titulo": "Indicadores básicos del desempeño ambiental: calidad del agua",
+    "titulo": "Indicadores básicos del desempeño ambiental: calidad del agua (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-16",
     "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_calidad_agua",
+    "recursos": 1
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: disponibilidad del agua (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_disponibilidad_agua",
     "recursos": 1
    },
    {
@@ -77,6 +77,13 @@
    }
   ],
   "Residuos": [
+   {
+    "titulo": "Emisiones de gases de efecto invernadero",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/emisiones_gases_efecto_invernadero",
+    "recursos": 1
+   },
    {
     "titulo": "Sustancias químicas",
     "org": "Instituto Nacional de Ecología y Cambio Climático (INECC)",
@@ -125,18 +132,11 @@
     "fecha": "2026-11-13",
     "url": "https://www.datos.gob.mx/dataset/acciones_inspeccion_industriales_materia_inspeccionada",
     "recursos": 3
-   },
-   {
-    "titulo": "Atención a Denuncias Ambientales en materia federal, por materia o recurso ambiental afectado",
-    "org": "Procuraduría Federal de Protección al Ambiente (PROFEPA)",
-    "fecha": "2026-11-12",
-    "url": "https://www.datos.gob.mx/dataset/atencion_denuncias_ambientales_materia_federal_materia_recurso_ambiental_afectado",
-    "recursos": 3
    }
   ],
   "Emisiones / Aire": [
    {
-    "titulo": "Emisiones a la atmósfera de contaminantes",
+    "titulo": "Emisiones a la atmósfera de contaminantes (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-16",
     "url": "https://www.datos.gob.mx/dataset/emisiones_atmosfera_contaminantes_sinea",
@@ -173,25 +173,32 @@
   ],
   "Medio Ambiente": [
    {
+    "titulo": "Áreas de Elegibilidad",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/areas_elegibilidad_conafor",
+    "recursos": 1
+   },
+   {
+    "titulo": "Indicadores clave: atmósfera (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_clave_atmosfera_historico",
+    "recursos": 0
+   },
+   {
+    "titulo": "Deforestación",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/deforestacion_conafor",
+    "recursos": 1
+   },
+   {
     "titulo": "Resumen del Diario Oficial de la Federación (DOF)",
     "org": "Servicio Nacional de Sanidad, Inocuidad y Calidad Agroalimentaria (SENASICA)",
     "fecha": "2026-12-12",
     "url": "https://www.datos.gob.mx/dataset/resumen_diario_oficial_federacion_dof",
     "recursos": 2
-   },
-   {
-    "titulo": "Alertamiento sobre fenómenos naturales (2026)",
-    "org": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
-    "fecha": "2026-12-09",
-    "url": "https://www.datos.gob.mx/dataset/alertamiento_fenomenos_naturales_2026",
-    "recursos": 11
-   },
-   {
-    "titulo": "Proyectos productivos de la población rural de la Secretaría de Desarrollo Social (SEDESOL)",
-    "org": "Secretaría de Desarrollo Social (SEDESOL)",
-    "fecha": "2026-11-27",
-    "url": "https://www.datos.gob.mx/dataset/proyectos_productivos_poblacion_rural_sedesol",
-    "recursos": 1
    }
   ],
   "Energía": [
@@ -294,27 +301,6 @@
     "fecha": "2026-03-25",
     "url": "https://www.datos.gob.mx/dataset/sanidad",
     "recursos": 4
-   },
-   {
-    "titulo": "Pagos por servicios ambientales",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-03-25",
-    "url": "https://www.datos.gob.mx/dataset/pagos_servicios_ambientales",
-    "recursos": 2
-   },
-   {
-    "titulo": "Padrón de beneficiarios",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-03-24",
-    "url": "https://www.datos.gob.mx/dataset/padron_beneficiarios_conafor",
-    "recursos": 1
-   },
-   {
-    "titulo": "Incendios forestales",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-03-24",
-    "url": "https://www.datos.gob.mx/dataset/incendios_forestales",
-    "recursos": 16
    }
   ]
  }
