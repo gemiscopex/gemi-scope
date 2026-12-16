@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-15T10:24 CDMX",
+  "actualizado": "2026-12-15T23:40 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -34,6 +34,20 @@
     "recursos": 3
    },
    {
+    "titulo": "Indicadores básicos del desempeño ambiental: disponibilidad del agua",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_disponibilidad_agua",
+    "recursos": 1
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: calidad del agua",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_calidad_agua",
+    "recursos": 1
+   },
+   {
     "titulo": "ENSANUT 2025",
     "org": "Instituto Nacional de Salud Pública (INSP)",
     "fecha": "2026-12-02",
@@ -60,20 +74,6 @@
     "fecha": "2026-11-20",
     "url": "https://www.datos.gob.mx/dataset/vigilancia_microbiologica_agua_consumo_humano",
     "recursos": 1
-   },
-   {
-    "titulo": "Agricultura protegida",
-    "org": "Servicio de Información Agroalimentaria y Pesquera (SIAP)",
-    "fecha": "2026-11-06",
-    "url": "https://www.datos.gob.mx/dataset/agricultura_protegida",
-    "recursos": 2
-   },
-   {
-    "titulo": "Rezago social",
-    "org": "Consejo Nacional de Evaluación de la Política de Desarrollo Social (CONEVAL)",
-    "fecha": "2026-11-02",
-    "url": "https://www.datos.gob.mx/dataset/rezago_social",
-    "recursos": 18
    }
   ],
   "Residuos": [
@@ -135,6 +135,13 @@
    }
   ],
   "Emisiones / Aire": [
+   {
+    "titulo": "Emisiones a la atmósfera de contaminantes",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/emisiones_atmosfera_contaminantes_sinea",
+    "recursos": 0
+   },
    {
     "titulo": "Concentraciones validadas de calidad del aire por entidad federativa",
     "org": "Instituto Nacional de Ecología y Cambio Climático (INECC)",
