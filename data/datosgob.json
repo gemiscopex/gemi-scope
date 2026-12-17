@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-16T14:53 CDMX",
+  "actualizado": "2026-12-16T21:01 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -136,6 +136,13 @@
   ],
   "Emisiones / Aire": [
    {
+    "titulo": "Inventario de sustancias agotadoras de la capa de ozono (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/inventario_sustancias_agotadoras_capa_ozono_historico",
+    "recursos": 1
+   },
+   {
     "titulo": "Emisiones a la atmósfera de contaminantes (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-16",
@@ -173,6 +180,13 @@
   ],
   "Medio Ambiente": [
    {
+    "titulo": "Indicadores clave del Sistema Nacional de Indicadores Ambientales (SNIA) (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_clave_snia_historico",
+    "recursos": 0
+   },
+   {
     "titulo": "Áreas de Elegibilidad",
     "org": "Comisión Nacional Forestal (CONAFOR)",
     "fecha": "2026-12-16",
@@ -180,25 +194,11 @@
     "recursos": 1
    },
    {
-    "titulo": "Indicadores clave: atmósfera (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-16",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_clave_atmosfera_historico",
-    "recursos": 0
-   },
-   {
     "titulo": "Deforestación",
     "org": "Comisión Nacional Forestal (CONAFOR)",
     "fecha": "2026-12-16",
     "url": "https://www.datos.gob.mx/dataset/deforestacion_conafor",
     "recursos": 1
-   },
-   {
-    "titulo": "Resumen del Diario Oficial de la Federación (DOF)",
-    "org": "Servicio Nacional de Sanidad, Inocuidad y Calidad Agroalimentaria (SENASICA)",
-    "fecha": "2026-12-12",
-    "url": "https://www.datos.gob.mx/dataset/resumen_diario_oficial_federacion_dof",
-    "recursos": 2
    }
   ],
   "Energía": [
