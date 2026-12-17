@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-16T21:01 CDMX",
+  "actualizado": "2026-12-17T11:46 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -78,6 +78,20 @@
   ],
   "Residuos": [
    {
+    "titulo": "Indicadores básicos del desempeño ambiental: residuos sólidos (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_residuos_solidos_historico",
+    "recursos": 0
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: residuos peligrosos (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_residuos_peligrosos_historico",
+    "recursos": 0
+   },
+   {
     "titulo": "Emisiones de gases de efecto invernadero",
     "org": "Comisión Nacional Forestal (CONAFOR)",
     "fecha": "2026-12-16",
@@ -117,20 +131,6 @@
     "org": "Procuraduría Federal de Protección al Ambiente (PROFEPA)",
     "fecha": "2026-11-13",
     "url": "https://www.datos.gob.mx/dataset/aprobaciones_cumplimiento_ambiental_laboratorios_prueba",
-    "recursos": 3
-   },
-   {
-    "titulo": "Resultados de visitas de inspección industriales",
-    "org": "Procuraduría Federal de Protección al Ambiente (PROFEPA)",
-    "fecha": "2026-11-13",
-    "url": "https://www.datos.gob.mx/dataset/resultados_visitas_inspeccion_industriales",
-    "recursos": 3
-   },
-   {
-    "titulo": "Acciones de inspección industriales, por materia inspeccionada",
-    "org": "Procuraduría Federal de Protección al Ambiente (PROFEPA)",
-    "fecha": "2026-11-13",
-    "url": "https://www.datos.gob.mx/dataset/acciones_inspeccion_industriales_materia_inspeccionada",
     "recursos": 3
    }
   ],
@@ -180,25 +180,25 @@
   ],
   "Medio Ambiente": [
    {
+    "titulo": "Áreas de Elegibilidad",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/areas_elegibilidad_conafor",
+    "recursos": 3
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: recursos forestales (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_recursos_forestales_historico",
+    "recursos": 0
+   },
+   {
     "titulo": "Indicadores clave del Sistema Nacional de Indicadores Ambientales (SNIA) (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-16",
     "url": "https://www.datos.gob.mx/dataset/indicadores_clave_snia_historico",
     "recursos": 0
-   },
-   {
-    "titulo": "Áreas de Elegibilidad",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-12-16",
-    "url": "https://www.datos.gob.mx/dataset/areas_elegibilidad_conafor",
-    "recursos": 1
-   },
-   {
-    "titulo": "Deforestación",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-12-16",
-    "url": "https://www.datos.gob.mx/dataset/deforestacion_conafor",
-    "recursos": 1
    }
   ],
   "Energía": [
@@ -267,6 +267,13 @@
    }
   ],
   "Forestal": [
+   {
+    "titulo": "Deforestación",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-16",
+    "url": "https://www.datos.gob.mx/dataset/deforestacion_conafor",
+    "recursos": 1
+   },
    {
     "titulo": "Inventario nacional forestal y de suelos (ciclo 2015-2020)",
     "org": "Comisión Nacional Forestal (CONAFOR)",
