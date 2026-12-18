@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-17T11:46 CDMX",
+  "actualizado": "2026-12-17T19:57 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -32,6 +32,13 @@
     "fecha": "2025-06-02",
     "url": "https://www.datos.gob.mx/dataset/estaciones_sistema_informacion_hidrologica",
     "recursos": 3
+   },
+   {
+    "titulo": "Indicadores de crecimiento verde: innovación, oportunidades económicas y políticas públicas (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_crecimiento_verde_innovacion_historico",
+    "recursos": 1
    },
    {
     "titulo": "Indicadores básicos del desempeño ambiental: calidad del agua (histórico)",
@@ -67,29 +74,22 @@
     "fecha": "2026-11-25",
     "url": "https://www.datos.gob.mx/dataset/indicadores_protocolo_san_salvador_secretaria_salud",
     "recursos": 51
-   },
-   {
-    "titulo": "Vigilancia de la calidad microbiológica del agua para uso y consumo humano",
-    "org": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
-    "fecha": "2026-11-20",
-    "url": "https://www.datos.gob.mx/dataset/vigilancia_microbiologica_agua_consumo_humano",
-    "recursos": 1
    }
   ],
   "Residuos": [
-   {
-    "titulo": "Indicadores básicos del desempeño ambiental: residuos sólidos (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-17",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_residuos_solidos_historico",
-    "recursos": 0
-   },
    {
     "titulo": "Indicadores básicos del desempeño ambiental: residuos peligrosos (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-17",
     "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_residuos_peligrosos_historico",
-    "recursos": 0
+    "recursos": 1
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: residuos sólidos (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_residuos_solidos_historico",
+    "recursos": 1
    },
    {
     "titulo": "Emisiones de gases de efecto invernadero",
@@ -136,18 +136,18 @@
   ],
   "Emisiones / Aire": [
    {
+    "titulo": "Emisiones a la atmósfera de contaminantes (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/emisiones_atmosfera_contaminantes_sinea",
+    "recursos": 1
+   },
+   {
     "titulo": "Inventario de sustancias agotadoras de la capa de ozono (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-17",
     "url": "https://www.datos.gob.mx/dataset/inventario_sustancias_agotadoras_capa_ozono_historico",
     "recursos": 1
-   },
-   {
-    "titulo": "Emisiones a la atmósfera de contaminantes (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-16",
-    "url": "https://www.datos.gob.mx/dataset/emisiones_atmosfera_contaminantes_sinea",
-    "recursos": 0
    },
    {
     "titulo": "Concentraciones validadas de calidad del aire por entidad federativa",
@@ -180,25 +180,39 @@
   ],
   "Medio Ambiente": [
    {
+    "titulo": "Inventario nacional forestal y de suelos (ciclo 2015-2020)",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-18",
+    "url": "https://www.datos.gob.mx/dataset/inventario_nacional_forestal_suelos_ciclo_2015_2020",
+    "recursos": 11
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: suelos (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-18",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_suelos_historico",
+    "recursos": 1
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: atmósfera (cambio climático) (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_atmosfera_historico",
+    "recursos": 1
+   },
+   {
     "titulo": "Áreas de Elegibilidad",
     "org": "Comisión Nacional Forestal (CONAFOR)",
     "fecha": "2026-12-17",
     "url": "https://www.datos.gob.mx/dataset/areas_elegibilidad_conafor",
-    "recursos": 3
+    "recursos": 15
    },
    {
     "titulo": "Indicadores básicos del desempeño ambiental: recursos forestales (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-17",
     "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_recursos_forestales_historico",
-    "recursos": 0
-   },
-   {
-    "titulo": "Indicadores clave del Sistema Nacional de Indicadores Ambientales (SNIA) (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-16",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_clave_snia_historico",
-    "recursos": 0
+    "recursos": 1
    }
   ],
   "Energía": [
@@ -273,13 +287,6 @@
     "fecha": "2026-12-16",
     "url": "https://www.datos.gob.mx/dataset/deforestacion_conafor",
     "recursos": 1
-   },
-   {
-    "titulo": "Inventario nacional forestal y de suelos (ciclo 2015-2020)",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-03-30",
-    "url": "https://www.datos.gob.mx/dataset/inventario_nacional_forestal_suelos_ciclo_2015_2020",
-    "recursos": 10
    },
    {
     "titulo": "Inventario nacional forestal y de suelos (ciclo 2009-2014)",
