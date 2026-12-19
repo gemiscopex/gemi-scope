@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-18T11:29 CDMX",
+  "actualizado": "2026-12-18T19:54 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -80,14 +80,14 @@
    {
     "titulo": "Indicadores básicos del desempeño ambiental: residuos peligrosos (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_residuos_peligrosos_historico",
     "recursos": 1
    },
    {
     "titulo": "Indicadores básicos del desempeño ambiental: residuos sólidos (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_residuos_solidos_historico",
     "recursos": 1
    },
@@ -180,27 +180,6 @@
   ],
   "Medio Ambiente": [
    {
-    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas acuáticos (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-18",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_acuaticos_historico",
-    "recursos": 0
-   },
-   {
-    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas terrestres (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-18",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_terrestres_historico",
-    "recursos": 0
-   },
-   {
-    "titulo": "Inventario nacional forestal y de suelos (ciclo 2015-2020)",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-12-18",
-    "url": "https://www.datos.gob.mx/dataset/inventario_nacional_forestal_suelos_ciclo_2015_2020",
-    "recursos": 11
-   },
-   {
     "titulo": "Indicadores básicos del desempeño ambiental: suelos (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-18",
@@ -208,18 +187,39 @@
     "recursos": 1
    },
    {
-    "titulo": "Indicadores básicos del desempeño ambiental: atmósfera (cambio climático) (histórico)",
+    "titulo": "Indicadores básicos del desempeño ambiental: recursos forestales (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-17",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_atmosfera_historico",
+    "fecha": "2026-12-18",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_recursos_forestales_historico",
     "recursos": 1
    },
    {
-    "titulo": "Áreas de Elegibilidad",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-12-17",
-    "url": "https://www.datos.gob.mx/dataset/areas_elegibilidad_conafor",
-    "recursos": 15
+    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas oceánicos (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-18",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_oceanicos_historico",
+    "recursos": 1
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas acuáticos (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-18",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_acuaticos_historico",
+    "recursos": 1
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas terrestres (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-18",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_terrestres_historico",
+    "recursos": 1
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Especies (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-18",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_especies_historico",
+    "recursos": 0
    }
   ],
   "Energía": [
@@ -288,6 +288,20 @@
    }
   ],
   "Forestal": [
+   {
+    "titulo": "Inventario nacional forestal y de suelos (ciclo 2015-2020)",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-18",
+    "url": "https://www.datos.gob.mx/dataset/inventario_nacional_forestal_suelos_ciclo_2015_2020",
+    "recursos": 11
+   },
+   {
+    "titulo": "Áreas de Elegibilidad",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-17",
+    "url": "https://www.datos.gob.mx/dataset/areas_elegibilidad_conafor",
+    "recursos": 15
+   },
    {
     "titulo": "Deforestación",
     "org": "Comisión Nacional Forestal (CONAFOR)",
