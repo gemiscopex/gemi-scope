@@ -1475,6 +1475,27 @@
       "scrapeado_en": "2026-10-29T17:07:17.134469+00:00"
     },
     {
+      "camara_origen": "Comisión Permanente",
+      "fecha_presentacion": "2026-10-27",
+      "legislatura": "LXVI",
+      "periodo": "1er Ordinario",
+      "presentador": "Gobierno de Durango",
+      "aspectos": "La dependencia remite, respuesta al Punto de Acuerdo signado por la Comisión Permanente relativo a la implementación de acciones para la prevención de riesgos y afectaciones a la salud de la población derivadas de las temperaturas naturales extremas.\n\nPara tal efecto el documento señala que la Secretaría de Salud y Servicios de Salud de Durango, fortalecen las actividades de información, orientación y comunicación de riesgos, con el propósito de que la población conozca las medidas preventivas para disminuir la posibilidad de presentar padecimientos asociados a la exposición prolongada a temperaturas elevadas. \n\nAgrega que entre las principales acciones se encuentran: 1) difusión de recomendaciones a la población para prevenir golpe de calor, agotamiento por calor, deshidratación y enfermedades gastrointestinales asociadas a las altas temperaturas; 2) promoción del consumo frecuente de agua simple, aun cuando no se tenga sensación de sed; 3) recomendaciones para evitar la exposición directa al sol durante las horas de mayor intensidad de calor; 4) orientación sobre el uso de ropa ligera, de colores claros y protección adecuada ante la exposición solar; 5) información dirigida a la población para identificar oportunamente los signos y síntomas de alarma relacionados con el golpe de calor y la deshidratación ; 6) recomendaciones para brindar especial atención a niñas y niños, personas adultas mayores y personas que realizan actividades al aire libre, por considerarse grupos con mayor riesgo ante las altas temperaturas; 7) promoción de medidas de higiene, manejo, conservación y consumo adecuado de alimentos y agua, con la finalidad de prevenir enfermedades gastrointestinales; 8) difusión de mensajes preventivos mediante los medios de comunicación y los canales institucionales disponibles; y, 9) orientación a la población para acudir oportunamente a las unidades de salud ante la presencia de signos o síntomas relacionados con la exposición a temperaturas elevadas.",
+      "ultimo_tramite": "Instrucciones de la Mesa Directiva: Se remitirán a las personas senadoras promoventes y se informará que se encuentran publicadas en la Gaceta.",
+      "ultimo_estatus": "Resuelto / Aprobado Aprobado 27/10/2026",
+      "asunto_id": "5174751",
+      "seguimiento": "5115080",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5115080&Asunto=5174751",
+      "categorias": [
+        "agua",
+        "energia_renovable"
+      ],
+      "categoria": "agua",
+      "categoria_nombre": "Agua",
+      "id": "aec5eaf346c4",
+      "scrapeado_en": "2026-12-21T20:00:54.204724+00:00"
+    },
+    {
       "camara_origen": "Cámara de Senadores",
       "camara_revisora": "Cámara de Diputados",
       "fecha_presentacion": "2026-10-27",
@@ -10758,35 +10779,13 @@
       "categoria_nombre": "Agua",
       "id": "8821cf1bfd8b",
       "scrapeado_en": "2026-06-09T16:28:34.778654+00:00"
-    },
-    {
-      "camara_origen": "Cámara de Diputados",
-      "camara_revisora": "Cámara de Senadores",
-      "fecha_presentacion": "2026-05-25",
-      "legislatura": "LXVI",
-      "periodo": "2do Receso",
-      "titulo": "Que reforma y adiciona diversas disposiciones de los artículos 4°, 9°, 14, 29 y 88 de la Ley de Aguas Nacionales.",
-      "presentador": "Dip. María Teresa Ealy Díaz (Morena)",
-      "aspectos": "La iniciativa tiene por objeto garantizar el derecho humano al agua mediante el establecimiento de parámetros claros, obligaciones institucionales y mecanismos de control y sanción. Para ello propone: 1) considerar que el derecho humano al agua deberá garantizar un mínimo vital de entre 50 y 100 litros diarios por persona, conforme a estándares Internacionales, para consumo personal y doméstico, en condiciones de calidad, continuidad y accesibilidad en los t6rmlnos de las disposiciones aplicables, 2) indicar que la autoridad del agua deberá garantizar el cumplimiento del derecho humano al agua, incluyendo el acceso al mínimo vital establecido, así como implementar mecanismos de medición, control y supervisión del uso y aprovechamiento de aguas nacionales, 3) convenir que la Conagua podrá crear, administrar y operar el Fondo Nacional de Agua como Instrumento financiero para contribuir a garantizar el acceso al agua potable y al saneamiento, con prioridad en las poblaciones en situación de vulnerabilidad, zonas rurales y áreas urbanas con infraestructura deficiente, en los términos de las disposiciones aplicables; 4) contemplar sanciones considerando el volumen de agua extraído ilegalmente, el daño ambiental ocasionado y la reincidencia del infractor; y, 5) agregar que podrán imponerse medidas de seguridad consistentes en clausura temporal de quince a ciento ochenta días, clausura definitiva en casos graves o de reincidencia, y la revocación de la concesión cuando exista afectación significativa al recurso hídrico o incumplimiento reiterado de las condiciones establecidas en el título correspondiente.",
-      "ultimo_tramite": "Se turnó a Comisión (es): Recursos Hidráulicos, Agua Potable y Saneamiento  de Cámara de Diputados. Dictamina. El turno se publicó en la Gaceta Parlamentaria de la Comisión Permanente del 25 de mayo de 2026, por acuerdo de la Mesa Directiva.",
-      "ultimo_estatus": "Pendiente en comisión(es) de origen Pendiente 25/05/2026",
-      "asunto_id": "5096074",
-      "seguimiento": "5101023",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Seguimiento=5101023&Asunto=5096074",
-      "categorias": [
-        "agua"
-      ],
-      "categoria": "agua",
-      "categoria_nombre": "Agua",
-      "id": "fd228a4dfdbe",
-      "scrapeado_en": "2026-06-09T16:28:47.527278+00:00"
     }
   ],
   "_meta": {
     "fuente": "SIL — Sistema de Información Legislativa (Gobernación)",
     "legislatura": "LXVI",
     "total": 500,
-    "nuevas": 66,
-    "actualizado": "2026-12-21T01:02:40Z"
+    "nuevas": 28,
+    "actualizado": "2026-12-21T20:02:10Z"
   }
 }
