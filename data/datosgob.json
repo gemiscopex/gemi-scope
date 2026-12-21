@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-20T19:49 CDMX",
+  "actualizado": "2026-12-21T14:54 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -32,6 +32,13 @@
     "fecha": "2025-06-02",
     "url": "https://www.datos.gob.mx/dataset/estaciones_sistema_informacion_hidrologica",
     "recursos": 3
+   },
+   {
+    "titulo": "Vigilancia de la calidad microbiológica del agua para uso y consumo humano",
+    "org": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
+    "fecha": "2026-12-21",
+    "url": "https://www.datos.gob.mx/dataset/vigilancia_microbiologica_agua_consumo_humano",
+    "recursos": 2
    },
    {
     "titulo": "Indicadores de crecimiento verde: innovación, oportunidades económicas y políticas públicas (histórico)",
@@ -67,13 +74,6 @@
     "fecha": "2026-11-30",
     "url": "https://www.datos.gob.mx/dataset/acciones_programa_desarrollo_zonas_prioritarias",
     "recursos": 1
-   },
-   {
-    "titulo": "Indicadores del Protocolo de San Salvador de la Secretaría de Salud",
-    "org": "Secretaría de Salud",
-    "fecha": "2026-11-25",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_protocolo_san_salvador_secretaria_salud",
-    "recursos": 51
    }
   ],
   "Residuos": [
@@ -180,6 +180,13 @@
   ],
   "Medio Ambiente": [
    {
+    "titulo": "Inventario de sitios contaminados y remediados",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-21",
+    "url": "https://www.datos.gob.mx/dataset/inventario_sitios_contaminados_remediados",
+    "recursos": 4
+   },
+   {
     "titulo": "Indicadores básicos del desempeño ambiental: suelos (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-18",
@@ -213,13 +220,6 @@
     "fecha": "2026-12-18",
     "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_terrestres_historico",
     "recursos": 1
-   },
-   {
-    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Especies (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-18",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_especies_historico",
-    "recursos": 0
    }
   ],
   "Energía": [
