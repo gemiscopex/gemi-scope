@@ -1,5 +1,755 @@
 [
   {
+    "id": "33540fc3d330",
+    "titulo": "Aguascalientes Tiene El Tercer Diésel Más Caro De México; Roza Los 28 Pesos Por Litro",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yNWIwVGdEeGhxc1h5SUE4c3hZbENBaDhnYTFqdmY0blptdWMxbVgxU3JUeXpiaWVMTTZ3cFo3ZGl5MmxwMWJKTDROWjl5N29vLWU1TkhPRk55NGdPb3ItR1Jtd1JwQUJnWUFXb0x4OXZERVRKcnR6M3JEOW5WUQ?oc=5",
+    "fuente": "JLMNoticias",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T17:06:23Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": "Aguascalientes",
+    "scrapeado_en": "2026-12-22T17:39:06.564268+00:00"
+  },
+  {
+    "id": "67514a6548c2",
+    "titulo": "Una base de datos mundial rastrea casi 5.000 proyectos de almacenamiento con baterías",
+    "url": "https://www.pv-magazine-mexico.com/2026/12/22/una-base-de-datos-mundial-rastrea-casi-5-000-proyectos-de-almacenamiento-con-baterias/",
+    "fuente": "PV Magazine MX",
+    "resumen": "La plataforma Battery Storage Projects de Blackridge Research realiza un seguimiento de 4,927 proyectos de almacenamiento con baterías a escala de red en 60 países, con información sobre especificaciones técnicas, inversiones, desarrolladores y estado de desarrollo de los proyectos.",
+    "fecha_publicacion": "2026-12-22T17:02:20Z",
+    "categoria": "biodiversidad",
+    "categoria_nombre": "Biodiversidad",
+    "categorias": [
+      "biodiversidad"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.400432+00:00"
+  },
+  {
+    "id": "3c9c28f1350c",
+    "titulo": "Pemex va por 450 mil barriles diarios con ayuda de privados",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYlQ1ZXlhb01MV2F1OE53b1lKbWlwdG5ycG5BR2g1MFNWQUZVRURPZXNFTnZsSkFnbXlycEoyT0VGNDFQMFdidDJBX2tiOVdUQ29yY3BTaEVlcXJyR2EwSGZVNFM4bkNRNnV1NG9uV2ZZT1dMdFJFdV83WDVqQjZrRUVCQ0pmQ05QZDVDRg?oc=5",
+    "fuente": "Energy21",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T16:55:05Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.524042+00:00"
+  },
+  {
+    "id": "3445fd230fdc",
+    "titulo": "Pemex va por 450 mil barriles diarios con ayuda de privados",
+    "url": "https://energy21.com.mx/pemex-va-por-450-mil-barriles-diarios-con-ayuda-de-privados/",
+    "fuente": "Energy21",
+    "resumen": "Petróleos Mexicanos (Pemex) busca incrementar su producción de hidrocarburos hasta en 450 mil barriles diarios hacia 2033 mediante una cartera de 21 proyectos de desarrollo mixto, de los cuales 10 contratos ya fueron formalizados, con la participación de empresas privadas que aportarán capital, tecnología y capacidad operativa, señala un análisis de Centla Energy. El esquema […] El cargo Pemex va por 450 mil barriles diarios con ayuda de privados apareció primero en Energy21 .",
+    "fecha_publicacion": "2026-12-22T16:55:05Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.269801+00:00"
+  },
+  {
+    "id": "4d3b8ee70ef2",
+    "titulo": "‘Dale más gasolina...si la encuentras’: Pemex descarta escasez, pero admite retrasos en distribución",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/22/dale-mas-gasolinasi-la-encuentras-pemex-descarta-escasez-de-combustible-pero-admite-retrasos/",
+    "fuente": "El Financiero",
+    "resumen": "Empresarios gasolineros denunciaron que hay problemas de desabasto de combustible.",
+    "fecha_publicacion": "2026-12-22T16:20:25Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.300064+00:00"
+  },
+  {
+    "id": "0e4281de1c87",
+    "titulo": "Thermion Energy, Oak Creek y Terralia concentran 40% de la capacidad eléctrica de los proyectos mixtos de CFE",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWRmZE05WGsyZlNxYkZZdjNxcUpIZ0taT3A1MENZMTk0YzVlR0lFN3l6cGZYbUVUWTNxUUY4ZzVTYUxPSHJMdWVEV25RNE5Ja1BrZF9kaTJlNHJyTFpZbzVmVlV3Yy1zRUZHNE8zamhQaFhTaXlRdTZ2dkxxbDZUOWJEOExaVzRXZHB4cVlMeHl1RmZYUThYYjFpOTkwVUNhWlpLTWszRQ?oc=5",
+    "fuente": "EL CEO",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T15:52:07Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:04.503747+00:00"
+  },
+  {
+    "id": "36bf95792e71",
+    "titulo": "¿Hay desabasto de gasolina verde? Pemex explica lo que está pasando en las estaciones de servicio",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ0JMckRWLVlQZzljYjk0SVBwUTdnZTRCQW5vV1NJWGxxX2ZpblpOZ3FJd1lzVEhsTUJKQUVFV3lfUFhSdk9tdXhjV0ZWX0VkM25YcUVwNDZoeEx0a0xYUlhWXzBIYU8zeGo4cjgyYmZnb1EtNVZYRDJVNS1fcjlNcld1SFFFeDNSZ0xFTFhnWUxjUVZMTTJEbzh4ejZsbzUxTWNvSDFjWUc3dXg0TWtZT24wZnFSQVJOaXM4RmM2S3JGWTFndERBMDA1bmZaWWxzcy0xTkF2a0Z3R2pWd0l6TGFOSkM?oc=5",
+    "fuente": "ABC Noticias",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T15:39:25Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.558435+00:00"
+  },
+  {
+    "id": "f7f3e406ca1d",
+    "titulo": "¿Cuánto gana un trabajador de Pemex a la quincena en 2026?",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX19mX2ZlQURWLWxCVk5iUUh6VkR0OUY2VE9kV3A2YlpHQnBxTTQ2RWp0YlFWaVpsVldtV0tsLTNacWVxU1BreDBUSGFqQ0dYNzhVQTZuRDZ6MUlWLW9xRDhvaThuU0V2UXJuc19LMGhBQlBIQjd6d0RvV09HdjVkS2M1RzZqeUk0VFpmejR0dzRNUGZoNjUzUnoxWF9CaVkzWS13RjdyMFhCUFdLMmd3SFR0SWxMWXRp0gG-AUFVX3lxTFBZYmpJQlNLX21QdkxPWWp5UERtR1FXSTBwbXZUQ1FuakxFaGdKeGlSNGFsSmw3OHFmTWtwemVZcjRRTDd3Vlp5TkpyajEtQ2JaYThMV29OSlZoY0JFa09FV0MtYlhnYVU5MUFUU3gyWWI1STlkcnRtYWI5cEhkNFA3TUZiSDJlVUNSa3lMeWJSLWZONWQwcWcwNllDR3lpQ29sM1FGaTBZVkRPdTg2b1VxcjFrODlEUHFSMER1S3c?oc=5",
+    "fuente": "Tus Buenas Noticias",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T15:39:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.532535+00:00"
+  },
+  {
+    "id": "11df4b1c4cee",
+    "titulo": "Pemex reconoce retrasos en la distribución de gasolina y diésel, pero descarta desabasto",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmkySV8wWDhoU01jTXJIZnNtNnlxOW13M3ZERlBmakFEbEoyQTU5WVFpUjNFRWFKMjFOQnhIcS1yLXBPX1htbm4ydXVkUkZKNkJiY2NINm51VGFITTQ5cWVORzM2M3BnQWttemtWTTFFMjBNT1ZCemdYMUd0SDZIUWo1RzZ1cUwtYjZTTGNJSEFBNm1kQkN5Q1hiYTBUZkNJcWllRTl2bndDMVV2em5XWFhGaU9lUQ?oc=5",
+    "fuente": "Revista TyT",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T15:38:30Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.548416+00:00"
+  },
+  {
+    "id": "c33795bcb0cc",
+    "titulo": "Finanzas sostenibles en México: cuánto dinero se mueve y qué viene en 2027",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc05tLV9TeGUwaUJ3Tl9oRloycExtVjFxQUFnQTJLT0c4dWFrbGJ1MUI0QWx1UWtlSWRuNlRvWTVleUI5cHdOcWpUeU1Mcld4T2o0ay1HbFNndjVMQmN4QnZwaElsMmR0a2FNQ0hsc25yNmxZdWlZc2E3NXlxdk92YlBUaFlJQXFuT3BjWERGVmJkQlU4WGVYSnpra2k3WlVWOGc?oc=5",
+    "fuente": "ExpokNews",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T15:35:58Z",
+    "categoria": "finanzas_sostenibles",
+    "categoria_nombre": "Finanzas Sostenibles",
+    "categorias": [
+      "finanzas_sostenibles"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:08.474816+00:00"
+  },
+  {
+    "id": "d4acb7525163",
+    "titulo": "SENER emite criterios de planeación vinculante para permisos y autorizaciones de biocombustibles en México",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZFlNckJzX1Bhd2tyb1d2VG1rbGhDZlRsTWR5WHFuclM1a0hZVFFNWnczMVNBdVM5WWtYd05idXVTdm8wUXAwWk1UbVRHOFBPNHp0TFk3RmtNSGludE9FLWlrNmZ5a2xYenJ5U05SZWFwbnhMRjVKNjE1aUZ3bllOUTkybFhNY1BTT21KVWtVd1FhRjNqRGRwcmE3MEl5SjJKdHRtUVhkeGlPNmduYXpEX1VZUDhzR1VvZWRpdkQ3U0Z3Zw?oc=5",
+    "fuente": "Global Energy",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T15:35:34Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable",
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:00.469335+00:00"
+  },
+  {
+    "id": "4be83b1948ae",
+    "titulo": "La última investigación estadounidense sobre baterías presenta una alta probabilidad de que se impongan aranceles o precios mínimos, según Intertek CEA",
+    "url": "https://www.pv-magazine-mexico.com/2026/12/22/la-ultima-investigacion-estadounidense-sobre-baterias-presenta-una-alta-probabilidad-de-que-se-impongan-aranceles-o-precios-minimos-segun-intertek-cea/",
+    "fuente": "PV Magazine MX",
+    "resumen": "La consultora especializada en cadenas de suministro Intertek CEA prevé la aplicación de aranceles y precios mínimos de importación a los sistemas de almacenamiento en baterías contenerizados a partir de principios de 2028.",
+    "fecha_publicacion": "2026-12-22T15:35:00Z",
+    "categoria": "biodiversidad",
+    "categoria_nombre": "Biodiversidad",
+    "categorias": [
+      "biodiversidad"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.401554+00:00"
+  },
+  {
+    "id": "cb161fcb0bff",
+    "titulo": "Regalos que cuidan el planeta.",
+    "url": "https://www.greenpeace.org/mexico/blog/66253/regalos-que-cuidan-el-planeta/",
+    "fuente": "Greenpeace MX",
+    "resumen": "¡Qué bonito es recibir regalitos en esta temporada! 🎄😍Ahora imagínate que esos regalos estén cargados de amor y cuidado para el medio ambiente. Esta Navidad queremos invitarte a dejar de…",
+    "fecha_publicacion": "2026-12-22T15:25:00Z",
+    "categoria": "biodiversidad",
+    "categoria_nombre": "Biodiversidad",
+    "categorias": [
+      "biodiversidad"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.224583+00:00"
+  },
+  {
+    "id": "ed603cdacec9",
+    "titulo": "Segob y Conagua acuerdan cuatro pozos propios para Nealtican",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRy1PLWtmNjBwMVdLOThrRmxyRmY0RDJ6NTBpVmpmVjJUcmRFd3V1ei1JLWxZdGNpTDVsTF9kUFBaZ1c0QWN6bXVrb3RERFQ4bDVBTGRPR01SYUI0ekRYakVRVmJzamd1NTJzZWJUUGpXZnBrbGVaVTVqUzdIamJKbW1tODhONVFtZXJyMzVoRmVVSzRsRVhldg?oc=5",
+    "fuente": "La Jornada de Oriente",
+    "autoridad": "CONAGUA",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T15:00:59Z",
+    "categoria": "agua",
+    "categoria_nombre": "Agua",
+    "categorias": [
+      "agua"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:55.271764+00:00"
+  },
+  {
+    "id": "2141eec8094a",
+    "titulo": "Un disolvente a base de urea elimina el EVA de los módulos fotovoltaicos al final de su vida útil en 10 minutos",
+    "url": "https://www.pv-magazine-mexico.com/2026/12/22/un-disolvente-a-base-de-urea-elimina-el-eva-de-los-modulos-fotovoltaicos-al-final-de-su-vida-util-en-10-minutos/",
+    "fuente": "PV Magazine MX",
+    "resumen": "Los investigadores afirman que un disolvente eutéctico profundo a base de urea y ácido láurico puede separar el encapsulante de EVA de los módulos de silicio cristalino a 62.3 °C en 10 minutos, aunque con un costo de procesamiento más de cuatro veces superior al de una alternativa más lenta a base de urea.",
+    "fecha_publicacion": "2026-12-22T15:00:00Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.402686+00:00"
+  },
+  {
+    "id": "d3e99fc183f5",
+    "titulo": "Pemex reconoce demoras en entrega de gasolina y diésel",
+    "url": "https://energy21.com.mx/pemex-reconoce-demoras-en-entrega-de-gasolina-y-diesel/",
+    "fuente": "Energy21",
+    "resumen": "Petróleos Mexicanos (Pemex) atribuyó los retrasos registrados en la distribución de combustibles en distintas regiones del país a la coincidencia de trabajos programados de mantenimiento en refinerías y ductos, así como a condiciones climatológicas adversas que provocaron cierres temporales de puertos en ambos litorales. En una tarjeta informativa la empresa reconoció que estos factores ocasionaron […] El cargo Pemex reconoce demoras en entrega de gasolina y diésel apareció primero en Energy21 .",
+    "fecha_publicacion": "2026-12-22T14:57:21Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.271240+00:00"
+  },
+  {
+    "id": "d3d49e784e98",
+    "titulo": "Retrasos de Pemex afectan suministro de gasolina en nueve estados; reportan cierres de gasolinerías",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUnhIbkZDQ2xXMWVEUzBVN2QxQU1weEI4a193YzE4VjhOWDV6UDhRcVhweEhEUlhMUHFuTjBWcmM2MUhfVE85MTZlSDhkc2pWZE5WREtfeGVYYWlGUVl3WFZyUExFTEZ1SDZoenlGeFdYbDRrTEJXR2tiQkhKQXUxRlZqM2tzTWx2U1lqNGxGeWtfWWptdUFCNkEzYUY1NHJHSVpQWWhuNG5VME8wVlZxV0JOSmRtZ1FmZmoydDRCTm5WT2RzUDNvTEtQcmIzQ0ZWcUFsM25aYw?oc=5",
+    "fuente": "Sociedad Noticias",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T14:25:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.555708+00:00"
+  },
+  {
+    "id": "6f89c5a884c9",
+    "titulo": "Pemex admite retrasos en el suministro de combustibles: ¿qué está pasando?",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOXJ2M1NPdEhSdE0ycjM2Nnlma1YwY1VVVmN0dGZ2WElsMEZaWlFybnlOLUs0Mm5DVHVuR2RvaWN2SGh3QTE5SzdkbWZidHlwV29uclZWU2dZWE5xU3FOYVhMSTQ4X3g1RGNzRFZGQmxjNlZSZHdXeU1EelhZZGFOcGZiekRTbm8wX1NIM2tKZS1qaXVFMFVBWjRTXzdwZ2hDckE5akpEeG8wSmdXSWlNYXh3TW5TbVZZcXotT2gwWQ?oc=5",
+    "fuente": "Industry & Energy Magazine",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T14:07:50Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.554888+00:00"
+  },
+  {
+    "id": "159b674fd22c",
+    "titulo": "Admite Pemex retrasos; descarta desabasto en Edomex -",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZTGp3UzFHbGg1ZUVjMC0yLUVvMGV2clVJa1U4Q1ZjZDF1MWxTU0VGM1hsanowUncxMEJLbFU0OGg4TVVpcnRTQVp6cjRiNDZTMnNic3Y5TlhYX2lZYjRIYXd0MA?oc=5",
+    "fuente": "AD Noticias",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T14:00:46Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": "Mexico",
+    "scrapeado_en": "2026-12-22T17:39:06.557689+00:00"
+  },
+  {
+    "id": "86c96c431ca6",
+    "titulo": "Pemex: ¿hay una ruta de recuperación, pero faltan hasta los sellos de seguridad?",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHNwRUlhRjg5cWFBWGVpYjhkQXJfTjdTZmw0b3ZzMW5FNHJRcmNpR0pJVGxHXzFLTkRjZ0FtSjNJWFA3TWlhMWZ6YUhwTU1OZldvSkZIUDJFXzlxM2s0anRvc29zc2RfMVkyYXpRU2tuNmNCLWN0czBsYW53dWN1WVh6cUhWdXZHcUhyVzNzV3Z0M3ZQWTcwdk5Md240Vnps?oc=5",
+    "fuente": "Forbes México",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T13:25:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.520053+00:00"
+  },
+  {
+    "id": "5756ad589384",
+    "titulo": "Mexicana CFE rechaza por segunda vez planta de hidrógeno verde de HDF",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcm1mX1luSE9QUElxbVkyTGlQSU5MdUZqNU03ZlRpem13WU9YN1NkWHd3bU55S3lrZnk2aEVxSm5UZzdJZ0VGdkRHdHlobHR4U0FxeHFoM0x3SkRMcXplcnJ4R1RXcHFxQnd2VXJra3h0SU1rUHl4MTJ6aDItZUMyNXhKMVBZaHhtVXVvNXpiR2IxOERXdEl6ZUtCWGtpdzZuSFNUYU5IU0ZidGg0?oc=5",
+    "fuente": "BNamericas",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T13:18:45Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:04.504976+00:00"
+  },
+  {
+    "id": "5af6a122df1c",
+    "titulo": "Revelan gasolineros que hay problemas de abastecimiento de combustibles",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOTJLV1FEaWNJZjNZbkVRSnk4UVB4cWs3d0NwRVlzbUtEWEI2eFRLSzFqV1Z2SFdnYnFEaU02LUIyTk9QNTdqRmNKejJELVdSV3V1cy1vdkJBV19qTUExUHR1UEw5WXRBS2tyQXRZT19vYW52Unlodk9GQWdJQ1dZcmltWlVVVmRtdUNwRE9RVWdzYWpKcWQ5ZFFyd2R0Z1NDc1Ywenhn?oc=5",
+    "fuente": "xeu.mx",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T13:00:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.565348+00:00"
+  },
+  {
+    "id": "f01dafc2e5db",
+    "titulo": "Protegen especies, restauran ecosistemas y defienden territorios: las mujeres que marcaron la conservación en Latinoamérica en 2026",
+    "url": "https://es.mongabay.com/2026/12/mujeres-protegen-biodiversidad-defienden-territorios-latinoamerica-2026/",
+    "fuente": "Mongabay Latam",
+    "resumen": "Desde los arrecifes del Caribe mexicano hasta los bosques de la Amazonía y los Andes, mujeres indígenas, científicas, campesinas y defensoras ambientales protagonizaron importantes historias de conservación en Latinoamérica durante 2026. Sus iniciativas contribuyen a conservar la biodiversidad y desafían estereotipos de género, fortalecen su autonomía e inspiran a nuevas generaciones. En Mongabay Latam destacamos […]",
+    "fecha_publicacion": "2026-12-22T12:58:34Z",
+    "categoria": "biodiversidad",
+    "categoria_nombre": "Biodiversidad",
+    "categorias": [
+      "biodiversidad"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.092654+00:00"
+  },
+  {
+    "id": "cec40b452467",
+    "titulo": "Gasolina HOY 22 de diciembre: Premium sube de precio, esto cuesta llenar el tanque en México",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQnRvMGJBSW1Ea0Vral9rT2tmbXNXRzE1ZXlfLUNFVFZEV0U0NXI2Z0x4ZjN2WE9iVWltTlJtc1NLV3lUbXJVRmRaVzc1d0U1dW13dkV1OWhiazByQTFlMXFuMHdvaG5WSFE2Qm4yOUVmdEdYdUtVY1lRWVhKYjlkTEs4NEVtdTJyY2lTbURaNTVyTUthUVlqb2RGMDhVOWFETjZfSnh5VDFTalg3al9JN282cm1oYjJoVGU5NTJsZ3hiYi1hT28zckxYd3VXZjhLME16OTBXeU9KR1pwd0FRTzVFX2tFcm8?oc=5",
+    "fuente": "El Heraldo de México",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T12:47:00Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.550562+00:00"
+  },
+  {
+    "id": "d19ecba8b47b",
+    "titulo": "Descarta Pemex riesgo de desabasto de combustibles en el país tras problemas con distribución",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQTN3T0lKRVllYlktOE1CenRKZFdJQl94RExDTXdIUFdic25UWTJONUl4M2J0N3JId0M1dlZBdXNQM29EWWV1ZEVJc3VMYjVCWWQ2SWFFamloSWJiWVUzanlBT0pUY1BsVVQ1bmh3akNqVS1Db3JNZmxSMHFoRGtrRkU5eENEZFlZUm5xR0dHaHBkNjY5MWRmZmlBUnJ0cjRLTVJFUFFtTFpIMjlhMVJQeHBOamItQ203bVZORHpMd3lsaTNmbk50OGJR?oc=5",
+    "fuente": "XEVT",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T12:36:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.551370+00:00"
+  },
+  {
+    "id": "b09e840b169c",
+    "titulo": "¿Tienes tanque de gasolina para tu empresa? Este es el trámite que debes hacer antes de 2027",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/22/tienes-tanque-de-gasolina-para-tu-empresa-este-es-el-tramite-que-debes-hacer-antes-de-2027/",
+    "fuente": "El Financiero",
+    "resumen": "El registro no constituye un permiso, sino un trámite para que los distribuidores y comercializadores puedan vender combustibles.",
+    "fecha_publicacion": "2026-12-22T11:54:09Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.312022+00:00"
+  },
+  {
+    "id": "86d473abca06",
+    "titulo": "Rectoría con socios: la ronda mixta de la CFE frente al mundo",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGNMamFPTjBLRFY5QW4xdVpBZHBGNHZQQ0ZpNF9OcDVoR1lid1dvQTcxRHJLNlZPTnJpdWg1cjhTZk96Ym1QbzN4T3pJRWZWOUV2Q2tWUjJ6Y1BBN2Vxa0NtM1JkVUR0Skg5ZHdyM3FadjNrYXNPRjZqY0RPdTdiZS03aVpSYlBQV2NlQmdZLUdPblM5azI5b3RoSkJiT2N5NzNYcw?oc=5",
+    "fuente": "El Soberano",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T10:19:00Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:04.506234+00:00"
+  },
+  {
+    "id": "c69329666fd4",
+    "titulo": "Pemex descarta un desabasto de combustibles",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYTcwVkVXX2l6NTlrdDAzdGxSbk1YTC04cUF1bWstX1BuMTVDNDJyZHFfc2wzUWIyMjhaZEZyX3o1UklpVmpoa0dwLXNQcURja0NVdkFtMDBIT0hfWVJuNkhHbGU1ajhXUXQyTUVaUnVQRE5CYmVtNHJVR293LU9qWW1ld3BOWWpQM0c0Zm9Pam5GMVdOOXhNTHUtZFMxMlJMNlpKRkE2a1RJMXZFQzA5NUF6Y28?oc=5",
+    "fuente": "El Heraldo de México",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T09:56:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.540602+00:00"
+  },
+  {
+    "id": "8a8077d147a6",
+    "titulo": "Pedro Sánchez indulta de forma parcial al ex fiscal general del Estado",
+    "url": "https://www.jornada.com.mx/2026/12/22/mundo/018n1mun?partner=rss",
+    "fuente": "La Jornada",
+    "resumen": "Madrid. El gobierno en funciones, del socialista Pedro Sánchez, aprobó ayer el indulto parcial al ex fiscal general del Estado, Álvaro García Ortiz, quien había sido condenado por el Tribunal Supremo por un delito de revelación de datos reservados, con una sanción de dos años de inhabilitación especial, una multa de 7 mil 200 euros y una indemnización de 10 mil euros al afectado.",
+    "fecha_publicacion": "2026-12-22T08:11:37Z",
+    "categoria": "biodiversidad",
+    "categoria_nombre": "Biodiversidad",
+    "categorias": [
+      "biodiversidad"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.150792+00:00"
+  },
+  {
+    "id": "49cb210bd120",
+    "titulo": "Miguel Pineda: Negocios  y empresas",
+    "url": "https://www.jornada.com.mx/2026/12/22/opinion/014o1eco?partner=rss",
+    "fuente": "La Jornada",
+    "resumen": "La energía se ha convertido en el cuello    de botella para la inteligencia artificial. Los centros de datos para procesar información utilizan electricidad equivalente a pequeñas ciudades. Algo semejante sucede con el agua, ya que para enfriar los servidores se consumen crecientes volúmenes de ese líquido vital. Por estas razones y por el deterioro ecológico, los países desarrollados comienzan a limitar la construcción de centros de datos. La buena noticia es que las inversiones se trasladan pa",
+    "fecha_publicacion": "2026-12-22T08:11:37Z",
+    "categoria": "agua",
+    "categoria_nombre": "Agua",
+    "categorias": [
+      "agua"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.177932+00:00"
+  },
+  {
+    "id": "361c73da13d7",
+    "titulo": "Suben petroprecios por guerra en Medio Oriente",
+    "url": "https://www.jornada.com.mx/2026/12/22/mundo/020n3mun?partner=rss",
+    "fuente": "La Jornada",
+    "resumen": "El petróleo mantuvo sus ganancias ayer, mientras la Reserva Estratégica de Petróleo de Estados Unidos anunció que cayó a otro mínimo histórico.",
+    "fecha_publicacion": "2026-12-22T08:11:37Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos",
+      "biodiversidad"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.181685+00:00"
+  },
+  {
+    "id": "3170a8855635",
+    "titulo": "“Madres adoptivas” libran a una especie de ave de la extinción",
+    "url": "https://www.jornada.com.mx/2026/12/22/ciencias/a06n1cie?partner=rss",
+    "fuente": "La Jornada",
+    "resumen": "Vejer de la Frontera., La puerta de la pajarera se abre, y 15 ibis calvos vuelan pletóricos hacia la vida salvaje. Ha llegado la hora de emanciparse, después de nueve meses al cuidado de sus “madres adoptivas”, Fabienne y Eszter, quienes no escatiman esfuerzos ni cariño.",
+    "fecha_publicacion": "2026-12-22T08:11:37Z",
+    "categoria": "biodiversidad",
+    "categoria_nombre": "Biodiversidad",
+    "categorias": [
+      "biodiversidad"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.202602+00:00"
+  },
+  {
+    "id": "79e3d56ad823",
+    "titulo": "Estefanía Ciro*: Se invoca  el TIAR",
+    "url": "https://www.jornada.com.mx/2026/12/22/politica/011a1pol?partner=rss",
+    "fuente": "La Jornada",
+    "resumen": "La doctrina del enemigo interno de Estados Unidos en medio de la guerra fría fue instalada en todos sus gobiernos y dictaduras satélite y declaró al comunismo como su objetivo político-militar, en donde proyectó a todo actor incómodo a sus intereses. Una de las estrategias fue la declaración del Tratado Interamericano de Asistencia Recíproca (TIAR) en 1947, o Tratado de Río, en la Conferencia Interamericana para el Mantenimiento de la paz y la seguridad del continente. El TIAR se invocaría desde",
+    "fecha_publicacion": "2026-12-22T08:11:37Z",
+    "categoria": "agua",
+    "categoria_nombre": "Agua",
+    "categorias": [
+      "agua"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.207411+00:00"
+  },
+  {
+    "id": "b8154965afec",
+    "titulo": "Detener proyectos industriales en la Cuenca del Alto Atoyac, exigen 40 ONG",
+    "url": "https://www.jornada.com.mx/2026/12/22/estados/021n1est?partner=rss",
+    "fuente": "La Jornada",
+    "resumen": "Puebla, Pue., Más de 40 organizaciones sociales, comunidades campesinas, parroquias y colectivos académicos de Puebla y Tlaxcala demandaron al gobierno federal y a las autoridades de dichas entidades decretar una moratoria inmediata a toda inversión industrial privada en la Cuenca del Alto Atoyac, con el argumento de que el saneamiento oficial de los ríos Atoyac y Zahuapan constituye un “acto de simulación” que no detiene la crisis sanitaria ni la devastación ecológica acumulada durante más de m",
+    "fecha_publicacion": "2026-12-22T08:11:37Z",
+    "categoria": "agua",
+    "categoria_nombre": "Agua",
+    "categorias": [
+      "agua"
+    ],
+    "estado": "Puebla",
+    "scrapeado_en": "2026-12-22T17:38:50.215375+00:00"
+  },
+  {
+    "id": "e3ec0cff7538",
+    "titulo": "Cambios a la Ley Minera detienen 43 mil millonres de dólares de inversión",
+    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/22/cambios-a-la-ley-minera-detienen-43-mil-millonres-de-dolares-de-inversion/",
+    "fuente": "El Financiero",
+    "resumen": "El Senado abrirá en enero de 2027 un diálogo para revisar la reforma de 2023.",
+    "fecha_publicacion": "2026-12-22T07:50:21Z",
+    "categoria": "mineria",
+    "categoria_nombre": "Minería",
+    "categorias": [
+      "mineria"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.320087+00:00"
+  },
+  {
+    "id": "7e725d13089a",
+    "titulo": "La inclusión laboral ya tiene renglón en el reporte de sostenibilidad",
+    "url": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/22/la-inclusion-laboral-ya-tiene-renglon-en-el-reporte-de-sostenibilidad/",
+    "fuente": "El Financiero",
+    "resumen": "Los criterios ESG y el uso de inteligencia artificial en los procesos de reclutamiento plantean nuevos retos para combatir la discriminación laboral en México.",
+    "fecha_publicacion": "2026-12-22T07:15:00Z",
+    "categoria": "finanzas_sostenibles",
+    "categoria_nombre": "Finanzas Sostenibles",
+    "categorias": [
+      "finanzas_sostenibles"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.322292+00:00"
+  },
+  {
+    "id": "f85daa1e2b12",
+    "titulo": "‘Dale más gasolina...si la encuentras’: Pemex descarta escasez de combustible pero admite retrasos",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTTFBWEpmbE5URXg1Qmd3d1dFNjNFMGZIeEZjNjdSMHBVZ0tvWGpGTXNXRExSc1lVcFNEOHU4azd6Slh1Q3hOX1JGRktJNXYtMnVtblQ1c2x1MlAwLW42ODdMdUt2TXJNcnZqR2YyaW81aWFNNTR1WXA1VkhIUlV4OGFHUzBMbFRlQkx0bkRkNmFqT19CZkg2VVZqVTdCQ1lRT1c3X2VtWGdZbVB3YlVpUFhXUHgya0hNOEdNTl9OVXgwemF3ZGRBVDhpNjdCQlZUS1htU25Vc25taGExRXc?oc=5",
+    "fuente": "El Financiero",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T07:09:44Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.546198+00:00"
+  },
+  {
+    "id": "48862873f1b9",
+    "titulo": "Pemex reinicia la unidad Coquizadora de la Refinería Miguel Hidal...",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTi1qdnZ4dm5XQlR6TkJWSE5JOE9tYWRNOVBuVWt1UVlIVG5TY0JkY0tmSV9XZUplTmdsRngxaXNWNXFpb0ZiQmdSLTFTTThFRXVLR0VGamhuOUJSVGQzbTIzdHpaWlFQRDNuNF9NWk9oUktRbzdrNlNSd3JHSklpWWdyUEFrWElvMUpPVHNTQlNwOERvWTdxZ2tlMUV6YmN2TkFYWkxCd3N3MEdXZlZ2RmVNMk84aHhPZFhPVkFMcjBzRGZ2cXp5Slg1ZUlpUDFCX3c0bjhreEpuUEk?oc=5",
+    "fuente": "Industrial Info Resources",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T06:16:04Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.524780+00:00"
+  },
+  {
+    "id": "075cff90eba6",
+    "titulo": "Pemex fortalece su cadena de suministro para garantizar el abasto oportuno",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/21/pemex-fortalece-su-cadena-de-suministro-para-garantizar-el-abasto-oportuno/",
+    "fuente": "El Financiero",
+    "resumen": "Pemex advirtió que aunque hubo retrasos en la distribución de algunos productos no hay escasez.",
+    "fecha_publicacion": "2026-12-22T04:53:19Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.323057+00:00"
+  },
+  {
+    "id": "2fa06dcb2ff2",
+    "titulo": "Pemex fortalece su cadena de suministro para garantizar el abasto oportuno",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblk4N280RWhVclZwTmp3cTV0MG5EenZ4RjhmZVJtRWhVbUlmLVRWbWplX3dDemM1VDhJUmZKNVJrVHdrUkNwMVFYdHFNOTB0bW1lMjB1SGtockZPa0xhSmpqa0lZaDZYaHpMRGpWMTRwNU5zanlieFRvcU5aYTVxbFBDRzE2OG5uRFJyUDNhY3U3SzFpRzVhQUVBaUVUQ3A5Znc5X0N0RzdQbHhYVWZoSmFsMTE2QTFQTzZEY19iTVlJd1E3YXc?oc=5",
+    "fuente": "El Financiero",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T04:50:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.522844+00:00"
+  },
+  {
+    "id": "efc678da48a9",
+    "titulo": "Pemex descarta desabasto de gasolina y diésel durante temporada navideña",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONl9KSW93akw5NU1FdFd2eS1JYVVzTWJBX1Z6RGpIU29CMWJqaDY1QnJHMGJvX2xscGlmd0E3NzNlTWd0V1pEdldCOVdYS2hZZ183blVLa1FLc3JyVzlNRWpRelI1aGdCalpyUlhvVm9yaGowNnRVX3pOdW1QWGdEUlBveTRTYWhubFN4OXRJRHp3Uk9JZ3k1UHEyczFmMERo0gGgAUFVX3lxTE42X0pJb3dqTDk1TUV0V3Z5LUlhVXNNYkFfVnpEakhTb0IxYmpoNjVCckcwYm9fbGxwaWZ3QTc3M2VNZ3RXWkR2V0I5V1hLaFlnXzduVUtrUUtzcnJXOU1FalF6UjVoZ0JqWnJSWG9Wb3JoajA2dFVfek51bVBYZ0RSUG95NFNhaG5sU3g5dElEendST0lneTVQcTJzMWYwRGg?oc=5",
+    "fuente": "Milenio",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T04:03:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.521964+00:00"
+  },
+  {
+    "id": "57e8d93975fc",
+    "titulo": "No hay escasez de gasolina ni desabasto en México, afirma Pemex",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUHVMTy1DX09CN3MyZzlOX2F1bVVuN08zSkladWtBd3Zfb2tPQ1hLRDlIZHBHVURMMGZvOGxKeE1PS3ZrQTJ4bVRIWkprc1pHQ081dWlGYmFLUUFHOG9GMDVyTG04bjNQTWpiQjJsQ2FmNEE2dV9nNEw0ZUVYYWdzRnZkcmx0enNHdlNNZ3I1LVdpNkdiUW5Mb1BLSzZ4WHBmbW1ySWFlWW5QZHJzUHpFTEh6MFNZOGg2dnc?oc=5",
+    "fuente": "MVS Noticias",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T03:54:05Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.531762+00:00"
+  },
+  {
+    "id": "74470daf4ae2",
+    "titulo": "Pemex admite retrasos en distribución de combustibles pero niega desabasto",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmFTTWlsWHBIZGt4a2drUGZHZk9ialBKQVZVM3FqWGNDWGJpMlZtM0twRmQ1MkNsN19EajVNdDhwbUhXQ1U2aGQ3OUxyX1ZTQkExekEzRHdjUjRxVFNDX0NieVdoYnR2cGQyUWFjcDNSV3RyVFptMmlwMFZuNkRYWTF6eFV5YWRUQzgzcWM3Z1VJZEhEUlZMTEpnQjBoa0pvZllfb0tiaEpXQW1mSHNfU1FWQlh4clBjbWY5R2t6MjRsUGlLMEHSAdoBQVVfeXFMTVdqY1BDeUdfZGttZUZ2R0JpcGVaXzdFOEZ0b0Rfekh6MXozTy1COW8zR0lHVFBDX0FWLVM5N0NVQkZUYTBFWVJmTTkwQ09kUjJDTG1JTHdvUExRazhpT1NnYWdISzBESVZlYjFKZ1djZ2FTNGdvdUgzNEp3ZnlJRHdUX3FjRG5paEhlck53VVM5QmRSeV9wWTN5UmVVb0pXNzI4MmJ6R0hBWU51aVBlMUt2REJoV05Nd3NEeVFwX1k5eTJaWkRqY05yVVg1cksyMTBKV2RFMTB6Mnc?oc=5",
+    "fuente": "Bloomberg Línea",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T03:47:12Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.545377+00:00"
+  },
+  {
+    "id": "58b90530a43a",
+    "titulo": "Reconoce Pemex retrasos en distribución de gasolinas",
+    "url": "https://energiaadebate.com/reconoce-pemex-retrasos-en-distribucion-de-gasolinas/",
+    "fuente": "Energia a Debate",
+    "resumen": "Los problemas de abasto registrados en por lo menos 9 estados de la República, Pemex asegura que se deben a trabajos de mantenimiento programados en refinerías y ductos, además de cuestiones climatológicas",
+    "fecha_publicacion": "2026-12-22T03:36:42Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.431105+00:00"
+  },
+  {
+    "id": "c8aa96d43aa1",
+    "titulo": "Conagua autorizó a Soapap extracción de agua en pozos de Nealtican hasta 2032",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3NMdlFNdGIwcWtZdV80THVZbkJSODZHWnRDTnR5WC04LUNGbWtxVUNYS0NwV2xucGM5ZXRYT2pEVEM3N0ZxRUx0cFFsZmk4YXVBLTBrNVBGQVdSOHlDaENDbnd1MDVtamE0NlA5dUhvRWdGNmJUamRuanA3eUxrYS1HUzJVT3RhTUdKRUFxdG5KMEJUQ1A2WndZSkZvd0VCTFRvVU81OTFFa015dDZBWkU5cV8ycE9UN2c?oc=5",
+    "fuente": "Ambas Manos",
+    "autoridad": "CONAGUA",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T03:29:26Z",
+    "categoria": "agua",
+    "categoria_nombre": "Agua",
+    "categorias": [
+      "agua"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:55.276862+00:00"
+  },
+  {
+    "id": "04fb6834253a",
+    "titulo": "Escasez de gasolina en México: Pemex enfrenta problemas de distribución en nueve estados",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa0p1bkoyUjBBSXY0bkJRTFZCQzBIYXNvc1JLeHc5dmV0d1VDVmxkZkxXSm5IT0txVGoxcnJhU2JTYjY0VXVuak5odmFwSzVlc2EtTlVIclhXTVBfbFZZMGd4VEltNGYyRWJrQ2NaODdjY25KWEtpVUxoVVhEanN5RHpCZ2FEdnNnOUdjcENZVksyWUxKbjl6eThBczcwTFNGbzhwQW56MHp6QTI2bGVJTFBmb3dtLWtzTk5wam4tLXdFeF9hdnFocHd5ZU53dw?oc=5",
+    "fuente": "ContraRéplica",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T03:11:26Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.567361+00:00"
+  },
+  {
+    "id": "61e3e33124a9",
+    "titulo": "Pemex aclara abasto y recuerda trámite obligatorio para instalaciones de autoconsumo",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZWpiTWhlMzVIMHBSdWtBZnNHaENyWGlNamh2VG8zZUQ2RDVrYjN4dklEeWlhTm5kUVpTNWRPNGpqZ2YzVWplTkdXR1lRRlZ2TjdjLUtOMDd6RExHY0l6V1NKUVdXaGY0aXJYNmptdWIwODR2Zm9DRmJCQ2kzcjNVN21vZEpVY0thd2NkNFhUd1BNQU5JVHRhU1BQZDllY1pWeThMaHA1Umxab0FwM3RnbVdzOGtUUUVkcHpHZWdIOEdfV0RyZ05FVWhXYTIyNDg4V1MtSHdoYi1feTdV0gHiAUFVX3lxTE03eVVHUXV1X0tGX2J0Z3RyNzhzXzlGYWotbkptSVh3NzdBVXBEUjdZTlJVY0NHem9OQXhiN0Zoci12UTFFWHV5Tk94ZThOa0VwZjA3NmJtVGpTNGN0VTJseTJlWERIbHItdDU2cXJxckxSTXdvdHJianF2aGZFclQtNzM2NWdhYVgxald5eWVRdGNUbmhpRGVmclB6YzliTmtpSXhFN3ZYWldPMTZUYTREOGQ2UW01TUtpZ01NRG1nQlBQX0ZhLXloVWNLcUhQWkxGMGFnRUlTLUI1anI1UEFoekE?oc=5",
+    "fuente": "Radio Fórmula",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T03:00:20Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.538578+00:00"
+  },
+  {
+    "id": "34c5be52c5a1",
+    "titulo": "Escasez de gasolina en Edoméx antes de Navidad: ¿qué municipios tienen problemas de abasto?",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0pSRmotQWZ2Q2FLZ21YNXh0cUFsaFJFcnpJUzktTjdfd3BYbXFrYUVPUmxhdHQ0WlhWYnhDQkhFZmFtbjVkam5YZDUxbVRHRFNUYmFfSlBFVlV4LUd5LWpwdkdDcXNjU0szelRqNGlzRzNqeHZrSkRlV3FIdnpLMHpMaXdxck5VenlHaFliaFk0TVNuNjdiNHhVci1GQzJVRDhCMnNBNXBDSV9OVGMweUNra2lMSXppVkN0MV9aQ1hzMzg?oc=5",
+    "fuente": "SéUnoNoticias",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T02:52:36Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": "Mexico",
+    "scrapeado_en": "2026-12-22T17:39:06.577550+00:00"
+  },
+  {
     "id": "5542751eae7c",
     "titulo": "Pemex descarta desabasto nacional de combustible y reporta regularización del suministro",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYW5DaEZyN3NlaHo4M1N5TnNIVXdsQkYzZ01mQ01kb1ZMcGpzUEZMUy1sVDRpLW9kZ2pwOEZsUWV4RXZsejJsdUc3dS1XN2wxX3JNQnRuTlQ4eVlQVV95alpsOTdQdkZweDVIUTFBdHk4aE9kREpid2RYZDFnMGJab2hBaHNhY2FLZEFOOU05aWlnM2JMY21CNkhzdFdQWGtmT2lDdF9oUVRjeVh1OENnZXNmWmJINV9Zc2tLRENvd2FSaUs1cmt1Q21tM0FvbVVnUEFnXzlR?oc=5",
@@ -14,6 +764,37 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-22T02:58:04.711293+00:00"
+  },
+  {
+    "id": "bf3a25d38422",
+    "titulo": "Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
+    "url": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles",
+    "fuente": "Expansion",
+    "resumen": "La petrolera atribuyó las demoras a trabajos programados y al cierre temporal de puertos, pero aseguró que cuenta con gasolina y diésel suficientes para atender el mercado nacional.",
+    "fecha_publicacion": "2026-12-22T02:44:09Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:50.238790+00:00"
+  },
+  {
+    "id": "5f56f7e1b92e",
+    "titulo": "Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHdhQTNHODRqeEZLSWFIZTduMXEwclNUQ2d1dHdsRklDcTdFX19EeEJ0aGwxYWRWMkVPZkNGYjlSYUFhMU9tVmFsWG1XV3JsM0l4Tjc0NVY1Zi03RExpYzA4QW84ZVhJdFl4UE9wc0g1MVpBMHdyTTlFSnNWUW1Nd09TdDJuaHV4bURITFdadElCbG1U0gGiAUFVX3lxTE1DS3BuV3hKYkhHaC16R3JnTHplM2ZPU2c4MnVuaHZYZ2JUT3hZUHMyM1ZMdFFQUTRpQURZX3BpRktGckhSdVFqaHVNb0p4M3hoQUE5TjdVcU1fNjdaN180cmZFMG4yTWprNFZNWEEwanNwZ1NKb09rVmQ3VjB1REZ0Skx5TERpSVVpbkZSajNmSkRYSUhUaGhoZXJfaFUzY3ZRZw?oc=5",
+    "fuente": "Expansión",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T02:44:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.547687+00:00"
   },
   {
     "id": "a5ebd90dff01",
@@ -45,6 +826,22 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-22T02:58:05.743422+00:00"
+  },
+  {
+    "id": "a8943429c5bf",
+    "titulo": "Pemex descarta desabasto de gasolina y diésel en el país",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWJKamNhQk9FUkVhdTZnSFNMek5TRTV6aU9sRVVHWlc5bFB5RndrNkFHa250Q1Z0LVAyZjUwNGVqT3cxWDdEelJCaTU3dkF4VFAtUHIzT1NfM1U3dlhVWHMxOU9DZ29RZU4xTHdzcUU3ZDh1N0VWZjBmVlIzVDhLOVotb3JCZkpwM0Y4QkgxSWVUa25pLVHSAZsBQVVfeXFMTjFXcDZwWmFHU3hYUm43V2daazRRTE96WnFQcW1qSnQtdVNwYWEwekh1VlJtR3QzX0ZSV2lVbXMxQW9ZNFVpQUpKYkY2V3pxc2R2VlpxQ19LNmlubEdRUlE1MWR6a3JVZ05QdU5uMW5ydGFMbWY4U2RaZzQwMWlEc0RjaThsSDB6N0c5dlVTRGpwUk5pU3VDbGxRQlE?oc=5",
+    "fuente": "CódigoQro",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-22T02:20:00Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:05.533350+00:00"
   },
   {
     "id": "05f7029ed77b",
@@ -189,6 +986,22 @@
     "scrapeado_en": "2026-12-22T02:58:05.748180+00:00"
   },
   {
+    "id": "06db3c25133e",
+    "titulo": "Retrasos en la distribución provocan falta de gasolina en Guanajuato; prevén normalizar el suministro esta semana",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWQ2p4ZW81NkpVd2RhZl9GQmVaQWl2WEhWSW9QbG5MSXlWQlZlNkRCejdaekcyTms4QnU4a1NIVTBPYjFqSHBoY1ZVOGR5dUg2T0FLWmNrY282UnpTSmliRV82TFpTUVZpeHo3dlhmVl8tTGxKSHBacjh5ajQ1Zw?oc=5",
+    "fuente": "ElPipilaMX",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-21T23:00:09Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": "Guanajuato",
+    "scrapeado_en": "2026-12-22T17:39:06.571314+00:00"
+  },
+  {
     "id": "cbaa9b3ceb12",
     "titulo": "Conagua plantea autorizar 4 pozos de uso exclusivo en Nealtican para resolver conflicto",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNakFQZDcwNEltNVZDUFJLeS0xX1pYVlJmOF9laE9EVHl1WGlBNmVtbW5xako0ZG5MZzcybVAyeTdYLVBHTGM0LXRWanA0bXZid2dNUUt5d2l3OUN3Vi1hWVVITEJIMVNfZ2NGeVNLczdQVDY4U3lHaGVxMl9GNGZwRFhUUUJETmNzY1RHV2N3eG1ZSWFxWHF0WTlkOVZHQnpPYmE1R2xaMHZiSHJjT0N5LTBHYVpIdy1kM28xWGp2NjN2aGNrOWlfbDB3aVJZeWJlX0VrQzFneEVrMHM?oc=5",
@@ -249,6 +1062,22 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-21T23:54:55.379971+00:00"
+  },
+  {
+    "id": "eb70aa26b56a",
+    "titulo": "Liga de Recirculación de Agua Industrial 2026",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPemJ2Y05mVDhVX293azNqX1ItNVVBLXotWUt5THZJa1JHTi1FZW5ZazRZZE9lNmozS2k1di1WQWRTR1dxc2I5Vk13Zm1sVjFKbktydEhJWG50MU56UlBEckhXa1Y0eU9nTXhGVjhPdGIyOFN6eF9rdDlNZGY4amZjeEhyam1jUE95Q2ZPOE1GVWk4UQ?oc=5",
+    "fuente": "Mexico Business News",
+    "autoridad": "CONAGUA",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-21T21:08:37Z",
+    "categoria": "agua",
+    "categoria_nombre": "Agua",
+    "categorias": [
+      "agua"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:58.211486+00:00"
   },
   {
     "id": "a6f12de63901",
@@ -360,6 +1189,37 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-21T23:55:11.340486+00:00"
+  },
+  {
+    "id": "c5f26eb50b2d",
+    "titulo": "CONAGUA autoriza cuatro pozos extraordinarios para Nealtican",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzRYZXRRWXl5dkZzNWFuejlrNGVCTjFEZFVRWHR2eFdpRGNFTGtpdno0SnVwVjQ0T1d4MVZ6dFdkMEdiMWVqVTJtQXVmd2V0bHNaeUJubnNhdnFmM19pNjB4T3FRMmswUVJ2Qm9mRkxsZlFrNkxuU09hVWJaeVU5OUJpTzBtSzdBVFpCN25xV2ttSUdjb2fSAZsBQVVfeXFMT1IxbExkWGNMMHBGdFJDaF9xTHQ2X1ZlUkFVZ2RXd1lpUXVUR0NwdDlvdnhGNGRCRlhrc3B6MERsanFxSjh3UFd2TlR4YU5XTTNhSUZSOWF3a2NHR3lmXy0zcldLd1JyRUlOcXVMcGFvNVd0TWtMWUVfVXFGbmM5M0hnM1VMekdkc1pEeUkzcElKVTBNdlBfTmNIQXc?oc=5",
+    "fuente": "Oronoticias Puebla",
+    "autoridad": "CONAGUA",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-21T19:53:54Z",
+    "categoria": "agua",
+    "categoria_nombre": "Agua",
+    "categorias": [
+      "agua"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:38:55.273383+00:00"
+  },
+  {
+    "id": "f6f4eb14994d",
+    "titulo": "Plantea gobierno cerrar sexenio con 1,632 mdp de impuesto ecológico - Diario de Querétaro",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRVhqQnJwc1RLMV84ZUZyeDJWMWNkZjlXTUVWd0RtMXBYMVZpYVF1UUstRVhtT1NMVWYwYzRFczNZVlVfWWNLc2JfazhkZnotM0dZMkJ1QWhYMmFsVjR6MDlTS2RPaWNjNmJzb2xYWG5Ud2FFUmxkZm5FRUZLbWNxSklXZjI2MkJDUW5JajRZQ3g5eDRaM0FtckRlMUxhZzdGMkstTlprNGV6THlSOE9zRkFMVW43eUo3WU44?oc=5",
+    "fuente": "El Sol de México",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-21T19:39:21Z",
+    "categoria": "fiscal_ambiental",
+    "categoria_nombre": "Impuestos Ambientales",
+    "categorias": [
+      "fiscal_ambiental"
+    ],
+    "estado": "Queretaro",
+    "scrapeado_en": "2026-12-22T17:39:13.667712+00:00"
   },
   {
     "id": "4e595aa5400d",
@@ -484,6 +1344,22 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-21T19:54:59.906004+00:00"
+  },
+  {
+    "id": "60c571ae44b7",
+    "titulo": "Diésel se mantiene por debajo de los 27 pesos y canasta básica registra precios desde 774 pesos",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeTFQVjZGVlhNbEhNeXg2N2Z1V3JpWExLRnM1QTBFNGJ5ZVNUbmRDLVl6WW5rLVdnWjlzQ2x3Snh4WVVCVm4ycUdfODR5akNRZ0IyNENLT0ItVFViOXRydVdGLVJLUzROdmN4VlV2Y2NIbDhvQ2g3Q2dibU90ZC1tM1VKc0RQNUhBZ0h4OTBwbnNTelFxUGZIeHhtTklTMzlqcFc4TmdFc2wyZTN4TzRzb3NfYUsxNS0yOGx1aHNMcHNURTRJZlQ1YUx3NC1ndXdzdDZyTHpyZ1dmSUFQT01r?oc=5",
+    "fuente": "El Mexicano",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-21T17:41:33Z",
+    "categoria": "energia_renovable",
+    "categoria_nombre": "Energía Renovable",
+    "categorias": [
+      "energia_renovable"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-22T17:39:06.591087+00:00"
   },
   {
     "id": "c9d463083ce5",
@@ -8491,875 +9367,5 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-15T07:54:08.324282+00:00"
-  },
-  {
-    "id": "7cd60212771b",
-    "titulo": "Los mejores reportajes ambientales de México 2026: de los defensores que resisten el crimen organizado a la fauna protegida a pesar del desfinanciamiento",
-    "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-mexico-2026-defensores-resisten-fauna-protegida-desfinanciamiento/",
-    "fuente": "Mongabay Latam",
-    "resumen": "La violencia no para de acechar a defensores ambientales en México, ya sea a través de la calumnia en redes sociales o del desplazamiento forzoso que ejercen en comunidades indígenas. En el camino, las industrias del turismo, del tequila y de los monocultivos tienen oportunidades de crecer frente a la reducida fiscalización de las autoridades, […]",
-    "fecha_publicacion": "2026-12-14T12:59:14Z",
-    "categoria": "biodiversidad",
-    "categoria_nombre": "Biodiversidad",
-    "categorias": [
-      "biodiversidad"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.687786+00:00"
-  },
-  {
-    "id": "a6c7dcd2eb73",
-    "titulo": "Se asoma el fantasma del desabasto de combustibles en Pemex",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZklhMl9aS3RkN0YxNHp0V09WRGZXNGZROF9nMDVGZGR4eXVjSG0yaWdCMmZpa3d1dzNTYU9pMEZGYWRlZDQ4S2JxbXVVZFVKNllKNXFfb0N4X09QeWQ0TnF3dFZWTDhJT2pxYnVYeFo5QVZMTzlEQ1E1V0t0cWlZZllfSEI0MTJXd2F2NEhxQVhiSmFxb1RDOHhwdzVWVU5kbjNYbHl0cjFyRGl6VTBGVG90dVNrbUxuQzU1Y1pkWFI4SVBQTnNB?oc=5",
-    "fuente": "El Financiero",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-14T12:51:42Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:54:09.280640+00:00"
-  },
-  {
-    "id": "4058f42feea3",
-    "titulo": "Se asoma el fantasma del desabasto de combustibles en Pemex",
-    "url": "https://www.elfinanciero.com.mx/opinion/atzayaelh-torres/2026/12/14/se-asoma-el-fantasma-del-desabasto-de-combustibles-en-pemex/",
-    "fuente": "El Financiero",
-    "resumen": "Junto con los regalos, villancicos y el arbolito navideño, la amenaza de desabasto de combustibles se está convirtiendo en una tradición decembrina que evidencia un problema permanente en el suministro en diferentes regiones del país.",
-    "fecha_publicacion": "2026-12-14T12:51:42Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.914318+00:00"
-  },
-  {
-    "id": "2506dd110ced",
-    "titulo": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
-    "url": "https://expansion.mx/empresas/2026/12/14/omv-alertan-riesgos-de-bait-y-cfe-en-altan",
-    "fuente": "Expansion",
-    "resumen": "La participación de Bait en la infraestructura y la presencia accionaria y comercial de CFE generan preocupación entre los OMV, que temen un acceso desigual a la capacidad y las tarifas mayoristas de la red de Altán.",
-    "fecha_publicacion": "2026-12-14T11:55:28Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.831919+00:00"
-  },
-  {
-    "id": "8092c188accb",
-    "titulo": "CFE y Pemex invertirán 8,157 mdp en transición energética: Ciep",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZDAwVjN3R2VfYURad0lVVkJ4ODFhTm53cnVuMkJPc3FwWHVlSlFnYTJYcU40QksySE9aa19DRV9pSlBLMjlYeWVwN0JEOXdCcEdWS0hMaW83VlRGNnFmZjhrakdtMzItTXlaRjNXTVB4MkI4V2FocDZ2cks5bDNGbkpYejkxRFZKLTNJOVZOdVh4MW9y0gGUAUFVX3lxTE9QYlVmUXUwbGlESTlQMEJoakM2SWdIa3VPRW5XZFAwUVNHTWxScjVnYWM1NG0xSHZJaXhCeXFXOHU3dEtnWWJXZS1YclZrUDVrdmNCeFFQS1BKYy14M1owaEdyRUV6YzdJRXhoR3h3WDJPZlVyaWVjX2d2Rm1PSkNRQmYya2VhdG9mVlpzTDlHQU92aG0?oc=5",
-    "fuente": "MILENIO",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-14T10:21:12Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable",
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:54:08.330514+00:00"
-  },
-  {
-    "id": "26a75465d21e",
-    "titulo": "Gasolina en Ciudad de México: precio de la Magna, Premium y Diésel este domingo 13 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWJhV2djNVY4U0N3OEhxOHZOSVo0Qnd2QUpPV3pjNjQxc0hCSFlua3dMV2twcEpvYjVyUlBwTVNGbnR5XzR6TkNsZHVCWGVCX296NFpiMXRJOWlPbDdoZFlZazgxaU8xbHdZZW9tOVNsb0lraFdDTEI3eldIYXRRaFNQN3VLdWpSUkV1aktwZGlWT3hzSFhONWtHc0lFS2xnMGFEUVlCdndpOXR4dkhBdVNIdGFsc1NyYldqT2dJZzRXNWQ2U0RjckhQN1JXRnNXUHfSAewBQVVfeXFMUGxLQ0JXeWx6dXRkSE5JemhSUTdNb3ZWLXNFbm1IcGl0NXRGMEk4Zy1qcVJhVkQ3alREZnBESDlkUVlULUEyVVY1eU95ZDRkS3QzcU40NzZXVGJIeWs1LVo5bGFDdElybjA1NkpLeUpIUXhlMlo2Y3JTSExuaF8wTm1VVVpaTmNCWnhqdjBTNmtZVUltUlRRVjdDRGw3Q29fQlV2Y0ZQOWJzWWY4WEUzU3QxZnRjeGxlQ0lYR3hzYXVMOUVHZGNTcnZOeHlrRzZ3RThnYm9TMzg5Mk5uTm1Hb3B5dF9fQzZRSUVVN1o?oc=5",
-    "fuente": "Infobae",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-14T10:16:00Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": "Ciudad de Mexico",
-    "scrapeado_en": "2026-12-15T07:54:10.282295+00:00"
-  },
-  {
-    "id": "b2b9073c1578",
-    "titulo": "Iván Restrepo: Inseguridad hídrica altera la vida cotidiana",
-    "url": "https://www.jornada.com.mx/2026/12/14/politica/014a1pol?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "Tres semanas después de    concluir con un fracaso la cumbre 31 sobre el cambio climático, terminó el jueves pasado en Abu Dabi la Conferencia de Naciones Unidas sobre el Agua. Fue corganizada por Emiratos Árabes Unidos y Senegal. Al inaugurarla, António Guterres, secretario general de la ONU, destacó dos temas muy vigentes: el uso del agua como arma de guerra, clara referencia a Israel, que la utiliza para agravar el genocidio que comete en Gaza. Y el otro, el papel del agua en la expansión de ",
-    "fecha_publicacion": "2026-12-14T09:50:11Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua",
-      "cambio_climatico"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.733579+00:00"
-  },
-  {
-    "id": "95641471b413",
-    "titulo": "Ana de Ita*: El campo se organiza por la soberanía alimentaria",
-    "url": "https://www.jornada.com.mx/2026/12/14/politica/015a1pol?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "El malestar recorre el campo.    Los campesinos y agricultores que producen granos básicos manifiestan la falta de rentabilidad en la que se encuentran y demandan que el gobierno intervenga, pues están en riesgo de no poder continuar produciendo.",
-    "fecha_publicacion": "2026-12-14T09:50:11Z",
-    "categoria": "transgenico",
-    "categoria_nombre": "Transgénico",
-    "categorias": [
-      "transgenico"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.735272+00:00"
-  },
-  {
-    "id": "7fa90f4ab1cd",
-    "titulo": "El festival internacional de cine  en La Habana, “un acto heroico”",
-    "url": "https://www.jornada.com.mx/2026/12/14/espectaculos/a07n1esp?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "Desde su fundación en 1979, el Festival Internacional del Nuevo Cine Latinoamericano de La Habana ha sido determinante para visibilizar las narrativas y producciones del continente frente al dominio de los grandes circuitos comerciales. Asimismo, se ha consolidado como un espacio fundamental para preservar la memoria cultural, propiciar el debate sobre la industria fílmica y acercar el séptimo arte a las comunidades. Críticos, especialistas e investigadores cinematográficos reflexionan sobre la ",
-    "fecha_publicacion": "2026-12-14T09:50:11Z",
-    "categoria": "biodiversidad",
-    "categoria_nombre": "Biodiversidad",
-    "categorias": [
-      "biodiversidad"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.749178+00:00"
-  },
-  {
-    "id": "9560cbe23607",
-    "titulo": "Precios del petróleo, con ligera subida",
-    "url": "https://www.jornada.com.mx/2026/12/14/mundo/022n3mun?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "El barril de petróleo se desplomó a su precio más bajo desde agosto al cierre de la semana pasada. No obstante, los riesgos en Medio Oriente podrían limitar la caída en estos días.",
-    "fecha_publicacion": "2026-12-14T09:50:11Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.758910+00:00"
-  },
-  {
-    "id": "adee60c62add",
-    "titulo": "Miguel Ángel Velázquez: Ciudad perdida",
-    "url": "https://www.jornada.com.mx/2026/12/14/opinion/030o1cap?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "Gente que regularmente mide bien    el pulso político de la Casa Blanca, allá en Washington, asegura que es muy alta la posibilidad de que el tratado de libre comercio entre Estados Unidos, Canadá y México no se firme en el marco de la reunión Mar-a-Lago del G-20 ni que se reúnan la PresidentA de México y Donald Trump.",
-    "fecha_publicacion": "2026-12-14T09:50:11Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.764138+00:00"
-  },
-  {
-    "id": "54db75f47751",
-    "titulo": "Con la ayuda del viento",
-    "url": "https://www.jornada.com.mx/2026/12/14/capital/028n3cap?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "En comparación con la semana previa, la calidad del aire en la mayor parte de la Ciudad de México mejoró notablemente tras los vientos con rachas fuertes que se presentaron después del mediodía de este domingo. Aunque por la mañana la Dirección de Monitoreo Atmosférico registró niveles elevados de partículas suspendidas PM10, ráfagas de viento dispersaron los contaminantes después de las 12 horas. La imagen fue captada desde un edificio en avenida Insurgentes Norte.",
-    "fecha_publicacion": "2026-12-14T09:50:11Z",
-    "categoria": "calidad_aire",
-    "categoria_nombre": "Calidad del Aire",
-    "categorias": [
-      "calidad_aire"
-    ],
-    "estado": "Ciudad de Mexico",
-    "scrapeado_en": "2026-12-15T07:53:54.791354+00:00"
-  },
-  {
-    "id": "998a08f643dc",
-    "titulo": "Opinión por Eleazar Rubio / Dos maneras de gestiona la riqueza petrolera en Pemex",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjNKcmNCeHdrVGpEcDRSUTkxc1BxSVBZdk5BdVhaOFZhRmp1QV9PV0ZQOHhhVEx3aE91YXMtTWpOZFFHVi1fbGNQVjkyWDEwTUI0TWJ6Z0o5Tl9PQzE2OWdfWE1Tb0xialRNckJqN3k5RUdMZmZFRFdYaHhjRmhRSmNneGp1WWJhd2lJU183UHV6eHl4YVpqOC1sU3JuT2hhUU5DMGdfcURRQmNMeEg2UVRQWGQzcUl0UE14YWpVUFJFRGhM?oc=5",
-    "fuente": "El Sol de México",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-14T09:17:41Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T09:47:27.635844+00:00"
-  },
-  {
-    "id": "03fe3a0bf1cd",
-    "titulo": "Pemex logra cifra récord desde 2022 por venta de gasolinas; supera los 485,000 mdp",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT01HcU9YYUR4UkZ3d0lQZTBGTktzTFdIc1JsdDV0dlRWZFR2T0dWV1l2a1FmQWozZkVsT1VqUzZZaEFxSWU2YlZQQm1QUVZVekRqS2FsYTh2QlZybVdWbWRKRTZ4MVlRMWtJUGl3cDliY3R1QXR5UERUX1RGQmJqS3YtODlCXzl2aERBNGd2aEtJZ2Yza2o0?oc=5",
-    "fuente": "EL CEO",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-14T08:13:51Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T09:47:27.634331+00:00"
-  },
-  {
-    "id": "38dfa856c1e3",
-    "titulo": "La CFE firma contratos para tres centrales eléctricas de ciclo co...",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNXJlTHpqcG1Bb3V2eXB3UFZ0LWxxQU1oWV9FLW5pQm5WQ2RSdENrNGFuRURMMGw2eTV1R0tERFZsb0NsVEszUjE3ZEtpWDhtX0w2OEVMZ2JmNmEtTUtLeExaMndYamNmZ2NINXRPRHdtdWk5UzZmZWZHN1hNekplMzduOVBrZjJHYWFtM1gyNk5rcEtoM1pUeVhndzhMc1NuV1Y1QS1LbkxvM1R2ZVV3T2R0eFQzY3ZFVWFYNm1FcDdCOVZhV3JaMUxoZG55UmUyUmdJaGhhX2lkRk5iei1FTnB6MXl1TjA?oc=5",
-    "fuente": "Industrial Info Resources",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-14T06:36:13Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T07:16:59.523566+00:00"
-  },
-  {
-    "id": "43373581c09f",
-    "titulo": "¿Subió el gas LP en Morelos? Consulta cuánto cuesta del 13 al 19 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3l3QTl2Nkw0dmVYejJlUnlqbXRpZ0FBSHBMSUM2TWg2N1I0R0MtSlppRjFTWlpjUlhvWjlYRlMzdWdHS2swTHJpQXQwb2YyakRjQzJFWE9nNEo0d0FuVEtueDF6eEpYdFZsczlrUUlDSUdHUW54NnQ1aWotdHdHNnRGT3B1c1Z3NERJdDhiRWREdUZzVEFUSTJxVE5acENqQk5PVUxyaHpvN3p1MjRRSm1GTTUyZEEtOEptbnMxX3NQX01pV1E?oc=5",
-    "fuente": "El Sol de México",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-14T05:57:57Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": "Morelos",
-    "scrapeado_en": "2026-12-14T07:17:01.735349+00:00"
-  },
-  {
-    "id": "47ec98cb38ec",
-    "titulo": "CFE proyecta construir nueva central eléctrica en Altamira en 2027; operaría hasta 2029",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHlFOFNLclZFcHdFMWZjREJnYmRTYzJ4VFpybllXOUl5SDFtek5OdE9MdW9SUkdja3ZwZXZiRkJOLVRhRzZ6SG1qeDZiQngtLVFBZWExX0R2TWlwM19SY1BzN0Uxd2RrVVpWc0xhWEtDUHBvUzJMSG1rRnVaalp3RDB4ZkJzVFMxS1IyYVhtMERWRjhmTUJ5SzFhWWV1Zi1Db2JXbWFQYTktVGN0UW9KdjdUeVY0S2M1QTRGLS1STQ?oc=5",
-    "fuente": "El Mercurio de Tamaulipas -",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T23:43:30Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:19.461303+00:00"
-  },
-  {
-    "id": "f757d298da9b",
-    "titulo": "CFE firma contrato para megaplanta de Altamira: ¿cuándo comenzará la construcción?",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ2dCaTFnNjY4VG9LTGp6WUhpU1htYXJTRG0wUmNyT0lxQ01reU5ZcXhCc3ExSnJmTk9GTldQNVlQbXJlYU5SOVB2dkJVc3JuemFFVTRObzBZT3B5d0QxQlZuWTV5OHBqVnIwdUVlU3dwZTRDWkJEMmExd2hsc3Rzc3l3Zjh5TTFCS0xLRXJUMFBnVk9WNlNqSEhiSVVnbWFuS2preFVyN25Zd1Z3UFkwbHc5Nmh0OHB4M1V6M2RublhTMGxkR3A0?oc=5",
-    "fuente": "El Sol de México",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T23:37:35Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:19.462125+00:00"
-  },
-  {
-    "id": "0e48ce544a64",
-    "titulo": "Precio del gas LP en Puebla sube hasta 437 pesos por cilindro",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnFkcEk2ZnhFeUlqamdqVUFGTXhWbV81VVB2NjI1U25ULUo5TmNkdGxFeTB1NmNVa1pIV0lfWEFnU19hQVh6a0NjZFJSeTRuYXMtUG1maEFoNHF1OGlzUkVLbkJSRTJFdS1WemkyWUU1c2VjMFNQSkw3eVdYTkdwWGVMVHBpbWVqd2FjLUJBWGlLOEdGbWtKemg4cjh0QQ?oc=5",
-    "fuente": "e-consulta.com",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T22:45:07Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": "Puebla",
-    "scrapeado_en": "2026-12-14T02:08:21.528445+00:00"
-  },
-  {
-    "id": "34b148640ca9",
-    "titulo": "Los inversores suben su apuesta por la energía solar en México",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSzJ6M2UyNW02NmlPYXZ5eGRrNVYycmRNdG5IQ1ctUFYxS2FwU0N1eXAzUU5DZDE3LTduSmJWZHlBV3FDT0U5ejZHXy1rWDRhckpEUVlqMHEtQXZBbk9zVVFxb2czTDExSmQtRDhleVRHanphZzZBRnJNTzBZZndpazNKQk4ySmQtUS1xRlRYQ3FkUmk1Sm42dTdWdjAzX1JPZmJfVGluMTNBS0FhcF9KRFR30gGyAUFVX3lxTE1LMnozZTI1bTY2aU9hdnl4ZGs1VjJyZE10bkhDVy1QVjFLYXBTQ3V5cDNRTkNkMTctN25KYlZkeUFXcUNPRTl6NkdfLWtYNGFySkRRWWowcS1BdkFuT3NVUXFvZzNMMTFKZC1EOGV5VEdqemFnNkFGck1PMFlmd2lrM0pCTjJKZC1RLXFGVFhDcWRSaTVKbjZ1N1Z2MDNfUk9mYl9UaW4xM0FLQWFwX0pEVHc?oc=5",
-    "fuente": "Expansión",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T22:12:16Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:16.597840+00:00"
-  },
-  {
-    "id": "5ccdbddc4afa",
-    "titulo": "Helax suspende proyecto millonario de hidrógeno verde en Oaxaca",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeVhWdVlPZEdGUVo2RDdMZ0FIaWZrRGlSSjJOSXpKS0I1R1RKbFNsTHlCX1NHVDJHMm95OGRtVTM4aS1MZXFCUWxQX2pNUU5nYmxubmFycjFKMEdsQ1hmNnZGczJkQ2t0VEhEWE1JYUxBWXJKOVE5aWFTZzdXTFN0blFlTTNfSHZaazVLUTMyZjl0bnBiekZmQWEyNEwwR20yR0RtQngtWmpvNzVfR0hVaVpRRWNRdTRjaEVweGhxdnVYZlJVYXgxMkpsaTFMTTlhRFpFODJMeW4zRnFnNm1oQm03bnFCcmpiWEJhc1hpVVnSAYQCQVVfeXFMTk5kbmdRNC15ajlaWXBVb3BUTGFsVm1QUE9OVlZOUkt1TjM4UWlRN1pNcy1FZkYzTzZmM3FQa1ZuOGs4MUY4bDl0c25kZEFSX1FSaTh3bGVBN1pzbTdZRDFWRDVCN2Vhd254NWU4Zl96Q2Y3NDZmR0RjVlJ3a0Zvd0hseGpXc3lsRVExR0Z6ZnVGVFZRR0g2T214Z3FVd0lNOElHYmZjdHVhckhydk4yZm1yTk1lSDBfSmdNQjdCeHhSY0VGdzZaSjF1ZmljU0RtOWtrUDg5eXVyNjdKTDRmUnhZNHRweWJHclhvbG5LYzVSc2ZjaFA2N0ViTmd0ZUczTjFQekU?oc=5",
-    "fuente": "El Universal Oaxaca",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T19:51:14Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": "Oaxaca",
-    "scrapeado_en": "2026-12-14T02:08:18.444964+00:00"
-  },
-  {
-    "id": "b16459ea30ca",
-    "titulo": "Precio del gas LP en la CDMX del 13 al 19 de diciembre: cilindro de 20 kilos sigue en 421.20",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBOVNMQXBUX2R2dlFpbGM4YVZHWFNUM2RENVQ4RnVLSkRBNHZCYmZtMDZ1LThNb2VVQUp2bVdfVnRnWDRXNFBVU2dDYi1PeUVNSkJoSmg3LWY5SmYxbXU5WGFWMWYtVkFfcHpwRDBpczRkc2xLd1E?oc=5",
-    "fuente": "Maya Comunicación",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T19:40:31Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": "Ciudad de Mexico",
-    "scrapeado_en": "2026-12-14T02:08:21.527553+00:00"
-  },
-  {
-    "id": "4572276d554c",
-    "titulo": "Exhortan a Sader y Conagua a implementar acciones preventivas ante sequía y fenómeno “El Niño”",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNajVXV0xDbnhrT3F5R3k3WHF6OV9sX3FIU0EzYkNPTU9Tam9Sb21VTEo0eHUxZ29YRDk2TnpEek9HTnhGNWx0b0czMVF1SHVRSmYwQW1PNmFXRkNDTUxOOURmSzAzaVlsUk5zdVFPdlJQR2YzT3h4dXNadlBLZXBsbEhXOTY2TFJPaE9DdG1IVU1Pb3JOcFhHcTRCaWhhVUV4TEczRzJUTlZMYTJxbUhfUG9taXZ4T0JJc1FBOGFibzI4b0Nl?oc=5",
-    "fuente": "Talla Politica",
-    "autoridad": "CONAGUA",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T18:58:59Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:12.315993+00:00"
-  },
-  {
-    "id": "845568d89bb5",
-    "titulo": "Precio de la gasolina premium aumenta en Guanajuato ¿cuáles son los costos de esta semana?",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSmdXRzlhZkNnOGtMNjA3NGRIclUzSmIzNW9IU2w1R3pOS3p0X1YzSVpBV2hsSjVYSkJzdWFwV2F0VXNCY2k3RUthbXVLWUpqcnY0UndPVTN6WkhQR2ZVS1A4bS00cjFsSTc5NnM1YzBzMms4NFhveldkUmhBODZVaHFpZHRMVGd1NWk2MHV4bDYxdWNlX0NaSTNHTVVyVTk0eGZVYXAzM0xZdndOd0JvT3hBU1pzRVl1V0RDR0pSSTBfYV9UcUVvaXJ2ZUJJNHZ1dld6elFTTGNTRTkyYVB5Q0tHa1RhWnlFdURidtIB8gFBVV95cUxPbDJSTWI1X2stSmxURk1iMzBYRXZkUUxvNk1pMkpVOU9zbFZRTURKR3VDT0VYWjVZbEQxdmxPMkFhNmZuazhrdmRSSzhvaHJHTHFHdzNRdmR3OG84T2ZiaU9zc0FDejd4dktaeFhLZzZTV0RBekJtSnYwalpfY09sOGFINVE3cHdBRmJiYWFTUi1tVFlodHZSVTRValNJM3BvWDkya1lWYUR3M1ZNczY4aVA0dXhlQWYwaTNZc1g5RXE1TlBEY2RrNzlWRUtUSU0yRXIwcHpxT2ZpN1NHVW5Ta0wxWHZKd2NNMndQV1M4Uk1rUQ?oc=5",
-    "fuente": "Periódico Correo",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T18:52:56Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": "Guanajuato",
-    "scrapeado_en": "2026-12-16T04:50:43.441895+00:00"
-  },
-  {
-    "id": "da07cfdabd2b",
-    "titulo": "Organizaciones de sociedad civil y colectivos territoriales rechazan la aprobación acelerada de la nueva ley de protección ambiental. Solicitan a la Presidenta revisar retrocesos",
-    "url": "https://cemda.org.mx/organizaciones-de-sociedad-civil-y-colectivos-territoriales-rechazan-la-aprobacion-acelerada-de-la-nueva-ley-de-proteccion-ambiental-solicitan-a-la-presidenta-revisar-retrocesos/",
-    "fuente": "CEMDA",
-    "resumen": "La nueva Ley General de Protección Ecológica y Justicia Ambiental (LGPEJA) fue aprobada por el Senado de la República mediante un proceso acelerado que no responde a la actual emergencia... La entrada Organizaciones de sociedad civil y colectivos territoriales rechazan la aprobación acelerada de la nueva ley de protección ambiental. Solicitan a la Presidenta revisar retrocesos se publicó primero en CEMDA .",
-    "fecha_publicacion": "2026-12-13T16:13:01Z",
-    "categoria": "biodiversidad",
-    "categoria_nombre": "Biodiversidad",
-    "categorias": [
-      "biodiversidad"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.946517+00:00"
-  },
-  {
-    "id": "6e8691d6235c",
-    "titulo": "La minería ilegal desplaza a comunidades de Colombia, Ecuador y Perú",
-    "url": "https://es.mongabay.com/podcast/2026/12/la-mineria-ilegal-desplaza-a-comunidades-de-colombia-ecuador-y-peru/",
-    "fuente": "Mongabay Latam",
-    "resumen": "En distintas zonas de Colombia, Ecuador y Perú, la expansión de la minería ilegal de oro está dejando una huella que va más allá de la destrucción de los bosques y la contaminación de los ríos. También está obligando a familias y comunidades enteras a abandonar sus territorios. Mongabay Latam analizó lo que ocurre en […]",
-    "fecha_publicacion": "2026-12-13T15:43:16Z",
-    "categoria": "mineria",
-    "categoria_nombre": "Minería",
-    "categorias": [
-      "mineria"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:53:54.691597+00:00"
-  },
-  {
-    "id": "cf3afb294ef5",
-    "titulo": "S&P contradice a Sheinbaum: Pemex seguirá dependiendo del Gobierno hasta 2029 -",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaVhjYl8xM1dtTTJ1RmVOd1M5aVphYzRPLVppWGtqS29MMTlYU0ZyeW1RTVI5SF9OeVVMZkIyOGlVc25qaUpfZ1c4N012dDMyV1FLUjJ6Q0prRzM0eF9kcmFXVWxvUFItWWRDVXZ1eDRXdjZhRHBLeFlrTExsTFNQVnNUYjFqMnlETHhsVnhfSktfR0NPbVVhVS1Ea3dDMnZ5bUJkLVlia3RLZ0hpeFNpbVN3RQ?oc=5",
-    "fuente": "Petróleo y Energía",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T15:36:03Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:20.465199+00:00"
-  },
-  {
-    "id": "d9fc48f53689",
-    "titulo": "Precio del gas LP del 13 al 19 de diciembre: ¿cuánto costará llenar tu tanque esta semana?",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFBJZU9LNS1Yd3NCakxnRVJxLTcxX0NvZHVUcHlvazVBTkhYRzdJd3dHRmY2WGxZMmtIc0wzNm5EcVJHb09VZEh5bjhOdEVOZHgzZWU4dmU4TVRBOEF3eU11U2FFZ1VsaXNLQk9YOXhGTlRkN0JmNG11VUVuOXlYcmtiSXJRQmJkcG04YU9TUzFPTDF5R3JnYlVDTkRqVDNCM1ROX1BpZXhfZkk0TWdxYU1ZRjQ5aTYzc0gwa1BQSzBPYWt6OVlRVNIBzgFBVV95cUxPR01SZ2Jwc1hfMWc4ZjZGRTdrQWZUb251VEp4WXdsdE56VUo2SXd0ZFNENTFDSjA3TGxUQjNVTkdzTEd1TUhQNnJpdGRSakhxVWMyM3VkVFYtV3gwbDNzV3BOSFlaT2stdERaek8xT2N4OG5rSzZodDJROGJDTHF4OUR1bktGbkV3Y0ZMT2IyY3hNdlp1dkF1SU45SUlmcnNWcG11VGlMdy1wRGszd0taSGRENTFKaFFLU0RwOXZ6YjBpTnhmS2ZXQXFCQnBNQQ?oc=5",
-    "fuente": "PostaMx",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T15:06:00Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:54:10.285332+00:00"
-  },
-  {
-    "id": "6a7db220d183",
-    "titulo": "Precio del Gas LP hoy 13 al 19 de diciembre 2026: A cuánto está el tanque en México",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ0IwQlRYSnRaTUhUMTV0TWFfY3IwTTFLeWk4eWNLQndaUWdLRmVQS185bmljRFh3cThJQVRLUDVrM09FYVgxMGVrWnNfZllaOWJ2YzY2Q0J3bFF1WWhqeTRKbHVjSV9lUHAwSzNGSUlHcmg3RDc5SVlXeG1NNnN5bTNIUXkxRlRqU0s5WDVvTThIWlBaOGFIT0RjOXRuMXI0d2s2a0VrSm9aeW1HMVQzNkJuS3NFb1dUZ24zcHZZOGc0aHlabnZyajFOdzVGYzJCQjZB?oc=5",
-    "fuente": "TV Azteca",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T14:52:56Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:21.530169+00:00"
-  },
-  {
-    "id": "e25b0262ee32",
-    "titulo": "Para no caer con otra Marilyn Cote: Así es la regulación de la publicidad en redes sociales para médicos",
-    "url": "https://www.elfinanciero.com.mx/salud/2026/12/13/para-no-caer-con-otra-marilyn-cote-asi-es-la-regulacion-de-la-publicidad-en-redes-sociales-para-medicos/",
-    "fuente": "El Financiero",
-    "resumen": "Los médicos y personas que ofrecen servicios de salud en redes sociales deben cumplir con una serie de trámites ante Cofepris.",
-    "fecha_publicacion": "2026-12-13T14:29:30Z",
-    "categoria": "residuos",
-    "categoria_nombre": "Residuos",
-    "categorias": [
-      "residuos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:05.074808+00:00"
-  },
-  {
-    "id": "3117a6330643",
-    "titulo": "¡Prepara el bolsillo! Así se venderá el gas LP del 13 al 19 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3h2a0NIRGYwUWJScC1xYk55NmMzUVk4QXhERE83S0EzZnAwUVRlY0JCYVZFVzdhOHY0c3JZSmhVLU9jSTJZZVljS0d1alg1UENkWlFzRm1pemhyX3NibmdlZnNETTFUZ1M1OTdOUDF2VHBYbXhKZ1phNE5URm1acDRQbFV6T3l5d09GTm55Skp4b0t0QmpsRXppZzROeUJoZ0xRWA?oc=5",
-    "fuente": "UnoTV",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T14:08:00Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:21.526723+00:00"
-  },
-  {
-    "id": "cc9c8c5bdd45",
-    "titulo": "Diésel: el IEPS pasa de $2.10 a $3.48; si el precio no se mueve, quien acredita recupera más",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDZua3ZTY3ZQX3h6T2k0Z2szX3FoVEtyX20tTEdQTHR2UFdzemhyMVFmdG9kNXNqbmNsbGpVTFlqdzJGRzY2MXdfMEh3MVl0NmRndmNuazFPUE14WEVNYXl2SWhqLTg0NGxVRlcxaUNOdkw3X0ZYdW04RjNYYlpjQUJZeF9JWVl6X1MwX1p2R0hTREpiY04wMnZaT0VhaWM?oc=5",
-    "fuente": "Transporte.mx",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T14:00:00Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:21.535426+00:00"
-  },
-  {
-    "id": "765a35e6844d",
-    "titulo": "Precio de la gasolina en Xalapa: esto costará del 13 al 20 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnU2M05NMTQwMFBRWGl0YXUxeWlXaVdSZFRmVk1HeUNaT19LVkliVGx0QlJkVGJoTjI2bnFrX0VhNTNEaWhJa3JsMzRyUnNPeVVYMDBvUkJNdHBRNjJxUktNVzNxSVJMSERSVmx0WTlhcHMtVEdNWVNRT2FGYzhFcG5uQkEwZmVsa1NaZ1AtT01icm9zOVloOGR5Y0dFaFlqamNDUzRGaGRFRlNKMlBKaW1iZ9IBuAFBVV95cUxQdEhZc3VKamY2X0hqaTdRZkQ5SFZGbXFfd3pNcEV2Y1BPbFoxSk9aLXNPV1NkYzE1ZVF3RzVZUE5HVUlkalZaR3FDUUkyQzNCNnNUbFE1MmdDV1lqLVQxeEo4Yk5SY1pjSTlZT1dpV3pleUhhd1U4M3d4UDVPOEpubFdKSndRR1FieVFSc3ZTMEl1V2xBNXNpdlFxclNDemtJRDZwa0ZFT0d6cTBIc1FTWGU0SnpsSjlG?oc=5",
-    "fuente": "Imagen del Golfo",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T13:33:19Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": "Veracruz",
-    "scrapeado_en": "2026-12-15T07:54:10.295500+00:00"
-  },
-  {
-    "id": "8e605435a754",
-    "titulo": "Teherán ya  no venderá  crudo a Pekín, afirma Bessent",
-    "url": "https://www.jornada.com.mx/2026/12/13/mundo/018n2mun?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "El secretario del Tesoro estadunidense, Scott Bessent, afirmó que Irán ya no exportará petróleo a China debido al bloqueo naval de Washington.“El exitoso aislamiento ha cortado efectivamente las exportaciones de crudo iraní al país asiático, que alguna vez fue su mayor cliente. Mientras tanto, las importaciones de Pekín de crudo aumentaron 20 por ciento en noviembre a su nivel más alto este año”, agregó el funcionario en X. “El régimen ya descubrió cuán remplazable es realmente su combustible”, ",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:04.894256+00:00"
-  },
-  {
-    "id": "b3157046e603",
-    "titulo": "José Antonio Rojas Nieto: Estrategia energética: la primera",
-    "url": "https://www.jornada.com.mx/2026/12/13/economia/014a1eco?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "¿Cuánta electricidad necesitará México en 2040? ¿En 2050? ¿En 2060? Esperamos que cada día menos para atender sus requerimientos. En realidad depende, entre otras cosas, de cuántos camiones puedan recorrer nuestras carreteras con baterías, de cuánto vapor industrial pueda producirse con electricidad y de cuántos hogares puedan cocinar o calentar agua con equipos eléctricos.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:04.901657+00:00"
-  },
-  {
-    "id": "0e1ba2e1d43e",
-    "titulo": "Recupera Lago de Pátzcuaro 500 hectáreas de agua perdidas en más de 30 años",
-    "url": "https://www.jornada.com.mx/2026/12/13/estados/022n1est?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "Morelia, Mich., Los trabajos realizados en la ribera del Lago de Pátzcuaro durante tres años, acompañados de dos buenos periodos de lluvias, propiciaron la recuperación de unas 500 hectáreas de agua de superficie que se habían perdido en más de tres décadas, informaron autoridades ambientales de Michoacán.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": "Michoacan",
-    "scrapeado_en": "2026-12-14T02:08:04.903234+00:00"
-  },
-  {
-    "id": "5de62e3c5575",
-    "titulo": "Poblanos destinan 2.3 horas de la semana para acarrear agua",
-    "url": "https://www.jornada.com.mx/2026/12/13/estados/020n3est?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "En Puebla, el acarreo y almacenamiento de agua representa un promedio de 2.3 horas de trabajo a la semana, de acuerdo con la Encuesta Nacional sobre Uso del Tiempo 2024, retomada en un estudio de la Comisión Nacional de Vivienda (Conavi). Según la medición de pobreza multidimensional, del Instituto Nacional de Estadística y Geografía (Inegi), 387 mil 410 personas carecen del recurso hídrico.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": "Puebla",
-    "scrapeado_en": "2026-12-14T02:08:04.906512+00:00"
-  },
-  {
-    "id": "44d55a70ba3d",
-    "titulo": "Batán Viejo o El Maestro: donde las historias y leyendas se mezclan",
-    "url": "https://www.jornada.com.mx/2026/12/13/capital/025n1cap?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "En los límites de La Magdalena Contreras se extiende una franja de terreno a lo largo de la Barranca Texcalatlaco, donde aún se puede ver la corriente del río que lleva el mismo nombre y que fue parte de la antigua hacienda El Batán. Un punto entre pendientes, laderas y cerradas que conforman la colonia El Maestro, conocida durante muchos años como Batán Viejo.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:04.909735+00:00"
-  },
-  {
-    "id": "3aff9f0ec136",
-    "titulo": "Condecora España a los nietos de Lázaro Cárdenas del Río",
-    "url": "https://www.jornada.com.mx/2026/12/13/politica/009n2pol?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "El gobierno de España condecoró con la Orden del Mérito Civil, en grado de Encomienda de Número a Lázaro Cárdenas Batel, jefe de la Oficina de la Presidencia, y a su hermano Cuauhtémoc. Ambos son nietos del ex presidente Lázaro Cárdenas del Río, quien dio refugio a miles de republicanos españoles tras la Guerra Civil.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:04.910899+00:00"
-  },
-  {
-    "id": "42434edaddba",
-    "titulo": "Club sudafricano vence al Palmeiras; va con PSG a la final de la Intercontinental",
-    "url": "https://www.jornada.com.mx/2026/12/13/deportes/a10n3dep?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "Al Rayyan, Qatar. El Mamelodi Sundowns sudafricano sorprendió al mundo: venció ayer en penales 5-4 al Palmeiras en Qatar, después de un empate 0-0 en el tiempo reglamentario, y jugará la final de la Copa Intercontinental 2026 contra el bicampeón de Europa, el París Saint-Germain.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "cambio_climatico",
-    "categoria_nombre": "Cambio Climático",
-    "categorias": [
-      "cambio_climatico"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:04.919932+00:00"
-  },
-  {
-    "id": "05d746daf8ae",
-    "titulo": "Exige ONG a Jalisco aceptar recomendación de CNDH",
-    "url": "https://www.jornada.com.mx/2026/12/13/estados/020n1est?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "El Centro de Justicia para la Paz y el Desarrollo (Cepad) exigió a las autoridades del estado de Jalisco que acepten en su totalidad la recomendación emitida por la Comisión Nacional de los Derechos Humanos (CNDH) sobre los actos de tortura contra 33 personas, detenciones arbitrarias y uso excesivo de la fuerza perpetrados en la megamarcha por agua limpia, el 11 de octubre pasado en Guadalajara, Jalisco.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": "Jalisco",
-    "scrapeado_en": "2026-12-14T02:08:04.925514+00:00"
-  },
-  {
-    "id": "0939fe6d3b44",
-    "titulo": "Alia Lira Hartmann: Desde otras ciudades",
-    "url": "https://www.jornada.com.mx/2026/12/13/opinion/024o1cap?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "Al noreste de Alemania, a 200 kilómetros de Berlín, se halla Leipzig, con más de 600 mil habitantes y una tradición musical unida a la figura de uno de los más grandes maestros: Johann Sebastian Bach (1685-1750). Es considerado una especie de arquitecto de la música, pues estructuró el lenguaje con un nivel de sofisticación geométrica y matemática que no ha sido posible igualar. Su legado fue tal que incluso Mozart, Beethoven o Chopin estudiaban concienzudamente sus trabajos.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "biodiversidad",
-    "categoria_nombre": "Biodiversidad",
-    "categorias": [
-      "biodiversidad"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:04.927820+00:00"
-  },
-  {
-    "id": "16dc45cc8e17",
-    "titulo": "Familia de jaguares es captada en Sierra Gorda de Guanajuato",
-    "url": "https://www.jornada.com.mx/2026/12/13/estados/022n2est?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "Victoria, Gto., Especialistas del centro de conservación, investigación científica y ecoturismo Rancho La Onza documentaron por primera vez una familia completa de jaguares en la Reserva de la Biosfera de la Sierra Gorda de Guanajuato, lo que, consideraron, “representa un logro histórico para la conservación de la biodiversidad del estado”.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "biodiversidad",
-    "categoria_nombre": "Biodiversidad",
-    "categorias": [
-      "biodiversidad"
-    ],
-    "estado": "Guanajuato",
-    "scrapeado_en": "2026-12-14T02:08:04.939395+00:00"
-  },
-  {
-    "id": "e33e2baf5862",
-    "titulo": "El Correo Ilustrado",
-    "url": "https://www.jornada.com.mx/2026/12/13/opinion/002a2cor?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "Rechazamos la eliminación de la obligación de la Secretaría de Medio Ambiente y Recursos Naturales de impedir la importación de plaguicidas prohibidos en su lugar de fabricación, consumada en el artículo 220 de la nueva Ley General de Protección Ecológica y Justicia Ambiental tras su aprobación en la Cámara de Diputados y ayer, 10 de diciembre, en el Senado.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "transgenico",
-    "categoria_nombre": "Transgénico",
-    "categorias": [
-      "transgenico"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:04.940576+00:00"
-  },
-  {
-    "id": "cfea51e23223",
-    "titulo": "Congreso local rechaza cambio de uso de suelo para hotel y restaurante",
-    "url": "https://www.jornada.com.mx/2026/12/13/capital/024n1cap?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "El Congreso de la Ciudad de México desechó dos cambios de uso de suelo, ambos para hotel y restaurante con venta de bebidas alcohólicas, en predios que están ubicados en Turín 41, en la colonia Juárez, alcaldía Cuauhtémoc, y Alfonso Reyes 203 de la colonia Hipódromo Condesa, en la misma demarcación.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "deforestacion",
-    "categoria_nombre": "Forestal",
-    "categorias": [
-      "deforestacion"
-    ],
-    "estado": "Ciudad de Mexico",
-    "scrapeado_en": "2026-12-14T02:08:04.946102+00:00"
-  },
-  {
-    "id": "3b70f2a103e3",
-    "titulo": "Aumentarán apoyos económicos para medallistas de la CDMX",
-    "url": "https://www.jornada.com.mx/2026/12/13/deportes/a11n1dep?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "El segundo semestre de 2026 fue el mejor en la carrera deportiva de la taekwondoín Nadia Ferreira. No sólo se llevó la medalla de oro en el Campeonato Panamericano que se celebró en Río de Janeiro, Brasil, también se coronó en los Juegos Centroamericanos y del Caribe en Santo Domingo.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": "Ciudad de Mexico",
-    "scrapeado_en": "2026-12-14T02:08:04.951188+00:00"
-  },
-  {
-    "id": "61c9e03c4f58",
-    "titulo": "Plan de Justicia en San Quintín: construyen planta desaladora",
-    "url": "https://www.jornada.com.mx/2026/12/13/estados/020n2est?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "En el marco del Plan de Justicia para los trabajadores agrícolas de San Quintín, la Secretaria de Medio Ambiente y Recursos Naturales (Semarnat) anunció el inicio de la construcción de la planta desaladora San Simón en este municipio, ubicado en Baja California.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "biodiversidad",
-    "categoria_nombre": "Biodiversidad",
-    "categorias": [
-      "biodiversidad"
-    ],
-    "estado": "Baja California",
-    "scrapeado_en": "2026-12-14T02:08:04.956700+00:00"
-  },
-  {
-    "id": "d3c2609c5a09",
-    "titulo": "Va tercera subasta de pasaporte electrónico",
-    "url": "https://www.jornada.com.mx/2026/12/13/politica/006n4pol?partner=rss",
-    "fuente": "La Jornada",
-    "resumen": "Cuatro consorcios presentaron propuestas en la tercera licitación de la Secretaría de Relaciones Exteriores (SRE) para contratar los servicios de apoyo para la emisión del pasaporte electrónico hasta 2030, con montos que van de 3 mil 322 a 3 mil 987 millones de pesos, sin IVA.",
-    "fecha_publicacion": "2026-12-13T11:23:10Z",
-    "categoria": "calidad_aire",
-    "categoria_nombre": "Calidad del Aire",
-    "categorias": [
-      "calidad_aire"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:04.969787+00:00"
-  },
-  {
-    "id": "0c8bfa2da22a",
-    "titulo": "Gasolina en Puebla: precio de la magna, premium y diésel este domingo 13 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSHVid0c2TGppWFVKZjlCby1VRUR1c3RpUkN4dzIydkFfX3FaTW45bFRGN3NWTDlvbmY2Z3JpRnFzRm80Y0xXTUQ0Mnh6LVdDRGY4SGoyb1BLUkVzV2M4WWVvVWkwMnhiLXRzOVJIZ09zNGtaMExSVGpQbDBEZTBtbnJqaGVLM0ROZUQzMEJ0VndMelV3ZmtTSGpHUHhpeUp0ZktxaFc2Y3NGU2JwSEkzZnlzMWdxTzN2anNYT0g2Q1drMnhz0gHfAUFVX3lxTE1hbmx5SVQ4X1VkMk4wdjRXWkVhLUZfeVlybVd3RXVjUjZ0UkNYSUw1NVdZVmx5aDl0V1VWSTJOV0NaSjZLb1BrbURLVi04MHh5ZXd5WnJyM3RmRkU1UU1tTDJTTkVUSlFpRy1mVzd6UE9fUWszcGF5bWFocWtpTEk4aHZKVnREc1g5R2U2SnNNdlNQYW5iLThYa3lCeFJXamppYzhUdWhoSHZNVUh1MTJkSXhYSHJ2ZnJSMDFMYkFuclUydlZIWU93bF9ORHBzZFRIWGg3V3lKc2tHUlliZ1k?oc=5",
-    "fuente": "Infobae",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T11:16:00Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": "Puebla",
-    "scrapeado_en": "2026-12-14T02:08:21.531111+00:00"
-  },
-  {
-    "id": "975d4c020883",
-    "titulo": "Va Chivas por la hazaña  y Cruz Azul por el bicampeonato",
-    "url": "https://www.reforma.com/va-chivas-por-la-hazana-y-cruz-azul-por-el-bicampeonato/ar3332326",
-    "fuente": "Reforma",
-    "resumen": "Las Chivas, que buscan acabar con su sequía de más de 9 años, y Cruz Azul, que anhela el bicampeonato, chocan en la Final del Apertura 2026.",
-    "fecha_publicacion": "2026-12-13T11:00:51Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-14T02:08:05.051515+00:00"
-  },
-  {
-    "id": "0afc527bc60a",
-    "titulo": "Precio del gas LP: Esto costará en Xalapa y todo Veracruz del 13 al 19 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1N5UzRxTlk0bU15SVdDdXZPaGU0cDBuUk54a1ZFbnMwWFJnWUt6YUlNOFFuYjAwQU5OZ2xLM2VNcnZRSGsyXzNyT3huRy1sY2hGRUd5N1djREdHeFZOUnN2NWV0b0tUYmp2RTkzb0ZPWG9kNVVtb09pVXI4MGl5TmhxaklaeHV3dlI4YlJXOVFXT0RaUnZfOUZDclBLTzJJT3JraVRhTnlsNktOYVNZT01hR180a19OdlBydnIwMXhWSWUtTWZMX3BNVUNpTnlIWkE?oc=5",
-    "fuente": "Imagen del Golfo",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T11:00:02Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": "Veracruz",
-    "scrapeado_en": "2026-12-15T07:54:10.300734+00:00"
-  },
-  {
-    "id": "36cfc4650df4",
-    "titulo": "Peregrinos: entre volcanes y asfalto",
-    "url": "https://piedepagina.mx/peregrinos-entre-volcanes-y-asfalto/",
-    "fuente": "Pie de Pagina",
-    "resumen": "Del Paso de Cortés al Bordo de Xochiaca, miles de personas recorren caminos históricos para llegar a la Basílica de Guadalupe. Sus peregrinaciones son parte de la memoria viva del país, pero también revelan el abandono de las rutas, la falta de infraestructura para caminar el espacio público y el escaso reconocimiento de nuestro patrimonio cultural The post Peregrinos: entre volcanes y asfalto appeared first on Pie de Página .",
-    "fecha_publicacion": "2026-12-13T08:20:42Z",
-    "categoria": "biodiversidad",
-    "categoria_nombre": "Biodiversidad",
-    "categorias": [
-      "biodiversidad"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-13T09:23:14.217288+00:00"
-  },
-  {
-    "id": "1ba6523d4328",
-    "titulo": "Precios del Gas LP del 13 al 19 de diciembre de 2026",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUQzclhlTkFGbjREUlBTU1Z3TlNrYmNNWFdpOXRTYnN4T3BVSHMyUlJQSVdzZzYwdWZjYXplYUVQcDMzd1UzcURhQUFZTXlVWTVsSl9rSlpBeUZLTm9oY1A3b1daeG9ZeWRvRXdMUmRLQjhtRktwX0Z3bWV2RUh4Z1BTVmhCaWt1LUcwTTVfaHoxMW8?oc=5",
-    "fuente": "La Jornada Estado de México",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T08:00:00Z",
-    "categoria": "energia_renovable",
-    "categoria_nombre": "Energía Renovable",
-    "categorias": [
-      "energia_renovable"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-15T07:54:10.290069+00:00"
-  },
-  {
-    "id": "4c59840e7852",
-    "titulo": "Alerta ambiental en Yucatán: Reserva de Celestún pierde 7 mil 688 metros cuadrados de manglar",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/12/alerta-ambiental-en-yucatan-reserva-de-celestun-pierde-7-mil-688-metros-cuadrados-de-manglar/",
-    "fuente": "El Financiero",
-    "resumen": "Profepa detectó daños en la Reserva de la Biosfera Ría Celestún por actividades agropecuarias irregulares que provocaron la pérdida de manglar.",
-    "fecha_publicacion": "2026-12-13T03:56:17Z",
-    "categoria": "biodiversidad",
-    "categoria_nombre": "Biodiversidad",
-    "categorias": [
-      "biodiversidad",
-      "deforestacion"
-    ],
-    "estado": "Yucatan",
-    "scrapeado_en": "2026-12-13T07:12:14.911416+00:00"
-  },
-  {
-    "id": "df2105a695df",
-    "titulo": "Banxico alerta sobre más problemas para Pemex en 2027: sin recursos para nuevos proyectos en minería petrolera",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRFRrZTRsS0FyNUtSOUk4MzExVjQxUjBTVzQ4anpJdWlZdkdCQ1N3alBra08wdXlqcmY1MmdUWGlTZGtLZlVNTm90MUtmV2pIUG9uaVJGcFFFd3pJRm5aT3lXeHhKRkVXdEl2dEFLdVJlY2VTVTNjbmRkUEtwT0xGVzJjUUtiWHhHcWhQdXhFR2YtendkaTlGdXN6NlI0UnliaWw4b2M0d3J5SjNNUmd1MTR6bm5LYW1PckRhb0R6bkcxUHRTaUQtWlgtZzdYcF9ZMS1lYUQtVFdCSHdmcFlvODI1bF9vU2vSAYICQVVfeXFMTkk1azgtZmY4NlpaWHFxLXZObXlNQWFHRVJJNjJPUzhDWE40dzdDdFUwZU1jRGZfdDJyVE1UcTZmNnJjZHBPeW1uMlRRNi1xVkRIRVNtQ1EyR3NORy1BV091TUdoRUF3T2lEMk5GR21PTGtvV2dmemk2czBITlJuMUdwOTExSzh2T3M2Z3dFcWdnUWxjbnpkYkJxYzF4NmVvOU52QVlBZGc0UUM2N1k0b3IzVXdDYjhxZHR0bUtKMW5WWXhzN2VqQmlGSndKTENVVHVNVE96LTdZOHNxYUlmdXFSWXdTdkcyNkJWV2ZWTE9JS2pRaXU2TzMzcDNCVWdyc0xR?oc=5",
-    "fuente": "Infobae",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T03:39:00Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos",
-      "mineria"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-13T07:12:28.837377+00:00"
-  },
-  {
-    "id": "ef79128d668d",
-    "titulo": "Pemex reduce su deuda, pero se mantiene a costa de los contribuyentes: expertos",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUdkak1CNkN0dDFUeG5VREF5cDQwa2Q1dVhGUF91T2tkOGtnaEZBTllvOElyTGMtRjV6Z3lGdnd6VURNenQzQXA3VHM2ZDc5aVMybERGUkdMSk55aTdETk05OE5mYlJhWUYxT1FYOTc2VlRzMFFqLWNzUGtLaU5LbW5tNF9UNnJXQ3NHQldhZGJGWmt6TGpITjQtZzdfZUFKOVU5UnMzTm9nNkdtckhYVEVRZFRvM0d2SEc0R3dVdzV4dFNWSHFOLVNvd9IB0AFBVV95cUxPSkU2NVc5TWRrYWZvM3JqVFJkYTFXVWt6dzBXWDBzcEd0bHAyd3VfSUg5Wm1BWXlaOWtBUGFzTEtKcVJoTlVteFY0M1UwRjRRU1RuUkI2Nzh6aGdVVXFNTXZmd2ttWjhqZmNocUZiZEYydzRhWGJMYTJKMWNGOV82VUhnLVhpdFF3eVBXN2RMaEpnZzRid0RLaW5uMEQzNXZDNnRadFRMeVF6RU5HWmZSVFAyLWhoYzNOMzFOODVSS0luRmtVUlJmQkY5WktXOUpu?oc=5",
-    "fuente": "El Informador",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-13T02:50:47Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-13T07:12:28.837858+00:00"
   }
 ]
