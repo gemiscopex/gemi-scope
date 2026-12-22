@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-21T21:41 CDMX",
+  "actualizado": "2026-12-22T12:53 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -78,6 +78,13 @@
   ],
   "Residuos": [
    {
+    "titulo": "Sustancias químicas",
+    "org": "Instituto Nacional de Ecología y Cambio Climático (INECC)",
+    "fecha": "2026-12-22",
+    "url": "https://www.datos.gob.mx/dataset/sustancias_quimicas",
+    "recursos": 34
+   },
+   {
     "titulo": "Indicadores básicos del desempeño ambiental: residuos peligrosos (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-18",
@@ -96,13 +103,6 @@
     "org": "Comisión Nacional Forestal (CONAFOR)",
     "fecha": "2026-12-16",
     "url": "https://www.datos.gob.mx/dataset/emisiones_gases_efecto_invernadero",
-    "recursos": 1
-   },
-   {
-    "titulo": "Sustancias químicas",
-    "org": "Instituto Nacional de Ecología y Cambio Climático (INECC)",
-    "fecha": "2026-11-25",
-    "url": "https://www.datos.gob.mx/dataset/sustancias_quimicas",
     "recursos": 1
    },
    {
@@ -212,13 +212,6 @@
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-18",
     "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_acuaticos_historico",
-    "recursos": 1
-   },
-   {
-    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas terrestres (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-18",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_terrestres_historico",
     "recursos": 1
    }
   ],
