@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-23T21:01 CDMX",
+  "actualizado": "2026-12-24T12:25 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -34,18 +34,18 @@
     "recursos": 3
    },
    {
+    "titulo": "Vigilancia de la calidad microbiológica del agua para uso y consumo humano",
+    "org": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
+    "fecha": "2026-12-24",
+    "url": "https://www.datos.gob.mx/dataset/vigilancia_microbiologica_agua_consumo_humano",
+    "recursos": 2
+   },
+   {
     "titulo": "Indicadores de crecimiento verde: innovación, oportunidades económicas y políticas públicas (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-23",
     "url": "https://www.datos.gob.mx/dataset/indicadores_crecimiento_verde_innovacion_historico",
     "recursos": 1
-   },
-   {
-    "titulo": "Vigilancia de la calidad microbiológica del agua para uso y consumo humano",
-    "org": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
-    "fecha": "2026-12-21",
-    "url": "https://www.datos.gob.mx/dataset/vigilancia_microbiologica_agua_consumo_humano",
-    "recursos": 2
    },
    {
     "titulo": "Indicadores básicos del desempeño ambiental: calidad del agua (histórico)",
@@ -180,6 +180,20 @@
   ],
   "Medio Ambiente": [
    {
+    "titulo": "Áreas de Elegibilidad",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-24",
+    "url": "https://www.datos.gob.mx/dataset/areas_elegibilidad_conafor",
+    "recursos": 15
+   },
+   {
+    "titulo": "Inventario nacional forestal y de suelos (ciclo 2015-2020)",
+    "org": "Comisión Nacional Forestal (CONAFOR)",
+    "fecha": "2026-12-24",
+    "url": "https://www.datos.gob.mx/dataset/inventario_nacional_forestal_suelos_ciclo_2015_2020",
+    "recursos": 11
+   },
+   {
     "titulo": "Inventario de sitios contaminados y remediados",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-21",
@@ -191,20 +205,6 @@
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-18",
     "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_suelos_historico",
-    "recursos": 1
-   },
-   {
-    "titulo": "Indicadores básicos del desempeño ambiental: recursos forestales (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-18",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_recursos_forestales_historico",
-    "recursos": 1
-   },
-   {
-    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas oceánicos (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-18",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_oceanicos_historico",
     "recursos": 1
    }
   ],
@@ -274,20 +274,6 @@
    }
   ],
   "Forestal": [
-   {
-    "titulo": "Inventario nacional forestal y de suelos (ciclo 2015-2020)",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-12-18",
-    "url": "https://www.datos.gob.mx/dataset/inventario_nacional_forestal_suelos_ciclo_2015_2020",
-    "recursos": 11
-   },
-   {
-    "titulo": "Áreas de Elegibilidad",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-12-17",
-    "url": "https://www.datos.gob.mx/dataset/areas_elegibilidad_conafor",
-    "recursos": 15
-   },
    {
     "titulo": "Deforestación",
     "org": "Comisión Nacional Forestal (CONAFOR)",
