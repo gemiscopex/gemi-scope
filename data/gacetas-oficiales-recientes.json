@@ -1,14 +1,20 @@
 {
  "_meta": {
-  "ultima_actualizacion": "2026-12-25T20:08:55 CDMX",
+  "ultima_actualizacion": "2026-12-26T10:47:39 CDMX",
   "estados_con_actividad": 2,
   "por_estado": {
    "Yucatán": 14,
-   "Colima": 4
+   "Colima": 5
   },
   "nota": "Ediciones oficiales recientes raspadas por estado (etapa 1: estados con portal accesible). No es cobertura nacional completa."
  },
  "items": [
+  {
+   "estado": "Colima",
+   "fecha": "2026-12-26",
+   "titulo": "Periódico Oficial del Estado",
+   "url": "https://periodicooficial.col.gob.mx/p/26122026/p26122601.pdf"
+  },
   {
    "estado": "Yucatán",
    "fecha": "2026-12-23",
