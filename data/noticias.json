@@ -1,5 +1,20 @@
 [
   {
+    "id": "a6aa68a141d9",
+    "titulo": "Apestosa Navidad: Empleados de Ensenada lanzan basura frente a alcaldía porque no les pagaron aguinaldo",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/25/apestosa-navidad-empleados-de-ensenada-lanzan-basura-frente-a-alcaldia-porque-no-les-pagaron-aguinaldo/",
+    "fuente": "El Financiero",
+    "resumen": "Los empleados del municipio reclamaron a la alcaldesa Claudia Agatón Muñiz el pago de su aguinaldo, cuya fecha de pago límite era el 15 de diciembre.",
+    "fecha_publicacion": "2026-12-25T23:12:34Z",
+    "categoria": "residuos",
+    "categoria_nombre": "Residuos",
+    "categorias": [
+      "residuos"
+    ],
+    "estado": "Baja California",
+    "scrapeado_en": "2026-12-26T01:57:28.318501+00:00"
+  },
+  {
     "id": "0ff2dde62d09",
     "titulo": "Gobierno de Chile demanda a empresa británica Anglo American por contaminación del río Mapocho",
     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/25/gobierno-de-chile-demanda-a-empresa-britanica-anglo-american-por-contaminacion-del-rio-mapocho/",
@@ -13,6 +28,22 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-25T22:18:29.451743+00:00"
+  },
+  {
+    "id": "b71ad0640d7d",
+    "titulo": "Pemex y nueve estados enfrentan reportes de retrasos en gasolina",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNkdBU0lxSFlFbTFSZkFyQXVJczlVMWVwY2VnZXF1dXdyVDNCbTFUOXZiVV9mZFpFdllQUnVYWFJHdmtXQkQ0NE4za0tFZlZNb0Vhc1A4TG9tRGJuaGlibS1OeEJIZ0lQY3cyUV84YkJqa3FFUXA4YVRZUHdvTDlTdVdkdGxkck5Ga0E?oc=5",
+    "fuente": "Novedades de Campeche",
+    "autoridad": "SENER/CNE",
+    "resumen": "",
+    "fecha_publicacion": "2026-12-25T19:35:02Z",
+    "categoria": "hidrocarburos",
+    "categoria_nombre": "Hidrocarburos",
+    "categorias": [
+      "hidrocarburos"
+    ],
+    "estado": null,
+    "scrapeado_en": "2026-12-26T01:57:42.179821+00:00"
   },
   {
     "id": "2506dd110ced",
@@ -9372,37 +9403,5 @@
     ],
     "estado": null,
     "scrapeado_en": "2026-12-16T23:38:32.247270+00:00"
-  },
-  {
-    "id": "04edd8b13fee",
-    "titulo": "Las refinerías de Pemex tendrán capacidad para procesar más crudo del que México podrá extraer en 2027",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR3hUY242ajdxZ1hta1h5aFh6YlVUckdwZlVyRlFHekp1QjRZdkJYS3IxS19vXzdrdGlUdzZiVDF5RkQteG9YVG1NUGhUalVzanRvNlFQZGM0VzVLT0RwRHlfUG16UVhPWVhnY3V2UW5qLV9zLTdGZU05b0hUQUFXME4zaEdSNzFZSnhvWlJROWJkeGEwSm9oSlpoRWdyOC1OMnfSAa8BQVVfeXFMT3hrZU9UTlF5cS1yRWprcTR3YVRXb1RyaGJNcUllQzQxdWdibVRGdDNaV2NXY0h3b2JUQzdGMUxvR014cXgtMFNYVE5ONmMxUVQzQWotNnBRMHBpTHFkRExyMVhJaFRZakdTa0YtNG44MVJ1dTlxMGJKQ2ZPM0ZKWm81YXpyb0xYR2M3VXUxWFBsVXpXeTRDNGxjRnpZR21RSW85Q21BaUtWY3NVZExtSQ?oc=5",
-    "fuente": "Expansión",
-    "autoridad": "SENER/CNE",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-16T20:49:00Z",
-    "categoria": "hidrocarburos",
-    "categoria_nombre": "Hidrocarburos",
-    "categorias": [
-      "hidrocarburos"
-    ],
-    "estado": null,
-    "scrapeado_en": "2026-12-16T23:38:47.272072+00:00"
-  },
-  {
-    "id": "7ed6734033ff",
-    "titulo": "Moderniza Conagua estaciones meteorológicas en Chihuahua y 3 estados",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSWMyUE5hNE92TmEwYlBQYlJGRmtnMllfTHYxSWlkZVZsRExOWnFiNjNiaVQzU25QU2VyTzU3Smh0bjdNdy1tUkItQ3JDMU1rLV8zMEo4eW96TC1pMmNhVm9GVzlZQmd0dDA4Z3JpTkdvV1dXOF9mejVJZjBLaGtiSkFVYnNZaFpkRWFjZjEzMFBrQ2N4Z21xUTg2ZDQzUE5Hc0RJTkNMdTJ3Zw?oc=5",
-    "fuente": "Tiempo La Noticia Digital",
-    "autoridad": "CONAGUA",
-    "resumen": "",
-    "fecha_publicacion": "2026-12-16T20:36:33Z",
-    "categoria": "agua",
-    "categoria_nombre": "Agua",
-    "categorias": [
-      "agua"
-    ],
-    "estado": "Chihuahua",
-    "scrapeado_en": "2026-12-16T23:38:38.074343+00:00"
   }
 ]
