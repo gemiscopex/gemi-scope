@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-27T20:40 CDMX",
+  "actualizado": "2026-12-28T16:06 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -34,18 +34,32 @@
     "recursos": 3
    },
    {
+    "titulo": "Acciones del Programa para el Desarrollo de Zonas Prioritarias",
+    "org": "Secretaría de Desarrollo Social (SEDESOL)",
+    "fecha": "2026-12-28",
+    "url": "https://www.datos.gob.mx/dataset/acciones_programa_desarrollo_zonas_prioritarias",
+    "recursos": 5
+   },
+   {
+    "titulo": "Indicadores de crecimiento verde: innovación, oportunidades económicas y políticas públicas (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-28",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_crecimiento_verde_innovacion_historico",
+    "recursos": 4
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas acuáticos (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-28",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_acuaticos_historico",
+    "recursos": 3
+   },
+   {
     "titulo": "Vigilancia de la calidad microbiológica del agua para uso y consumo humano",
     "org": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
     "fecha": "2026-12-24",
     "url": "https://www.datos.gob.mx/dataset/vigilancia_microbiologica_agua_consumo_humano",
     "recursos": 2
-   },
-   {
-    "titulo": "Indicadores de crecimiento verde: innovación, oportunidades económicas y políticas públicas (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-23",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_crecimiento_verde_innovacion_historico",
-    "recursos": 1
    },
    {
     "titulo": "Indicadores básicos del desempeño ambiental: calidad del agua (histórico)",
@@ -59,20 +73,6 @@
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
     "fecha": "2026-12-16",
     "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_disponibilidad_agua",
-    "recursos": 1
-   },
-   {
-    "titulo": "ENSANUT 2025",
-    "org": "Instituto Nacional de Salud Pública (INSP)",
-    "fecha": "2026-12-02",
-    "url": "https://www.datos.gob.mx/dataset/ensanut_2025",
-    "recursos": 15
-   },
-   {
-    "titulo": "Acciones del Programa para el Desarrollo de Zonas Prioritarias",
-    "org": "Secretaría de Desarrollo Social (SEDESOL)",
-    "fecha": "2026-11-30",
-    "url": "https://www.datos.gob.mx/dataset/acciones_programa_desarrollo_zonas_prioritarias",
     "recursos": 1
    }
   ],
@@ -125,13 +125,6 @@
     "fecha": "2026-11-13",
     "url": "https://www.datos.gob.mx/dataset/certificados_cumplimiento_ambiental_empresas_vehiculos",
     "recursos": 3
-   },
-   {
-    "titulo": "Aprobaciones de cumplimiento ambiental emitidos por la PROFEPA a laboratorios de Prueba",
-    "org": "Procuraduría Federal de Protección al Ambiente (PROFEPA)",
-    "fecha": "2026-11-13",
-    "url": "https://www.datos.gob.mx/dataset/aprobaciones_cumplimiento_ambiental_laboratorios_prueba",
-    "recursos": 3
    }
   ],
   "Emisiones / Aire": [
@@ -180,6 +173,34 @@
   ],
   "Medio Ambiente": [
    {
+    "titulo": "Nuevos proyectos de cooperación de oferta de medio ambiente",
+    "org": "Agencia Mexicana de Cooperación Internacional para el Desarrollo (AMEXCID)",
+    "fecha": "2026-12-28",
+    "url": "https://www.datos.gob.mx/dataset/proyectos_cooperacion_oferta_medio_ambiente",
+    "recursos": 3
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas terrestres (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-28",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_terrestres_historico",
+    "recursos": 4
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas oceánicos (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-28",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_oceanicos_historico",
+    "recursos": 11
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Especies (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-28",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_especies_historico",
+    "recursos": 2
+   },
+   {
     "titulo": "Áreas de Elegibilidad",
     "org": "Comisión Nacional Forestal (CONAFOR)",
     "fecha": "2026-12-24",
@@ -192,20 +213,6 @@
     "fecha": "2026-12-24",
     "url": "https://www.datos.gob.mx/dataset/inventario_nacional_forestal_suelos_ciclo_2015_2020",
     "recursos": 11
-   },
-   {
-    "titulo": "Inventario de sitios contaminados y remediados",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-21",
-    "url": "https://www.datos.gob.mx/dataset/inventario_sitios_contaminados_remediados",
-    "recursos": 4
-   },
-   {
-    "titulo": "Indicadores básicos del desempeño ambiental: suelos (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-18",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_suelos_historico",
-    "recursos": 1
    }
   ],
   "Energía": [
@@ -301,13 +308,6 @@
     "fecha": "2026-03-26",
     "url": "https://www.datos.gob.mx/dataset/zonificacion_forestal",
     "recursos": 1
-   },
-   {
-    "titulo": "Sanidad",
-    "org": "Comisión Nacional Forestal (CONAFOR)",
-    "fecha": "2026-03-25",
-    "url": "https://www.datos.gob.mx/dataset/sanidad",
-    "recursos": 4
    }
   ]
  }
