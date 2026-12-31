@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "actualizado": "2026-12-30T21:25 CDMX",
+  "actualizado": "2026-12-31T13:39 CDMX",
   "fuente": "datos.gob.mx · CKAN API"
  },
  "temas": {
@@ -34,11 +34,25 @@
     "recursos": 3
    },
    {
+    "titulo": "Indicadores básicos del desempeño ambiental: disponibilidad del agua (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-31",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_disponibilidad_agua",
+    "recursos": 10
+   },
+   {
+    "titulo": "Indicadores básicos del desempeño ambiental: calidad del agua (histórico)",
+    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
+    "fecha": "2026-12-31",
+    "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_calidad_agua",
+    "recursos": 11
+   },
+   {
     "titulo": "Indicadores clave del Sistema Nacional de Indicadores Ambientales (SNIA) (histórico)",
     "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "url": "https://www.datos.gob.mx/dataset/indicadores_clave_snia_historico",
-    "recursos": 11
+    "recursos": 12
    },
    {
     "titulo": "Acciones del Programa para el Desarrollo de Zonas Prioritarias",
@@ -60,20 +74,6 @@
     "fecha": "2026-12-29",
     "url": "https://www.datos.gob.mx/dataset/indicadores_basicos_desempenio_ambiental_suelos_historico",
     "recursos": 4
-   },
-   {
-    "titulo": "Indicadores básicos del desempeño ambiental: Biodiversidad - Ecosistemas acuáticos (histórico)",
-    "org": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT)",
-    "fecha": "2026-12-28",
-    "url": "https://www.datos.gob.mx/dataset/indicadores_desempenio_ambiental_biodiversidad_acuaticos_historico",
-    "recursos": 3
-   },
-   {
-    "titulo": "Vigilancia de la calidad microbiológica del agua para uso y consumo humano",
-    "org": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
-    "fecha": "2026-12-24",
-    "url": "https://www.datos.gob.mx/dataset/vigilancia_microbiologica_agua_consumo_humano",
-    "recursos": 2
    }
   ],
   "Residuos": [
@@ -110,13 +110,6 @@
     "org": "Procuraduría Federal de Protección al Ambiente (PROFEPA)",
     "fecha": "2026-11-13",
     "url": "https://www.datos.gob.mx/dataset/acciones_revision_verificacion_puertos_aeropuertos_fronteras",
-    "recursos": 3
-   },
-   {
-    "titulo": "Emergencias ambientales asociadas a sustancias químicas ocurridas en la República Mexicana",
-    "org": "Procuraduría Federal de Protección al Ambiente (PROFEPA)",
-    "fecha": "2026-11-13",
-    "url": "https://www.datos.gob.mx/dataset/emergencias_ambientales_sustancias_quimicas",
     "recursos": 3
    }
   ],
@@ -168,9 +161,9 @@
    {
     "titulo": "Nuevos proyectos de cooperación de oferta de medio ambiente",
     "org": "Agencia Mexicana de Cooperación Internacional para el Desarrollo (AMEXCID)",
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "url": "https://www.datos.gob.mx/dataset/proyectos_cooperacion_oferta_medio_ambiente",
-    "recursos": 6
+    "recursos": 7
    },
    {
     "titulo": "Indicadores básicos del desempeño ambiental: recursos forestales (histórico)",
