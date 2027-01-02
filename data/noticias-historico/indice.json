@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "actualizado": "2027-01-01T20:35:39-06:00",
+  "actualizado": "2027-01-02T11:13:30-06:00",
   "nota": "Archivo acumulado de noticias (nacional y estatal). Append-only: no se descarta por antigüedad.",
-  "total": 25204
+  "total": 25246
  },
  "meses": {
   "2025-08": {
@@ -86,14 +86,14 @@
    "estatal": 2352
   },
   "2026-12": {
-   "total": 4156,
-   "nacional": 1933,
+   "total": 4159,
+   "nacional": 1936,
    "estatal": 2223
   },
   "2027-01": {
-   "total": 62,
-   "nacional": 30,
-   "estatal": 32
+   "total": 101,
+   "nacional": 49,
+   "estatal": 52
   }
  }
 }
